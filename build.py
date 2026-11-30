@@ -84,6 +84,34 @@ def md_blocks(text: str) -> str:
     return "".join(f"<p>{md_inline(p)}</p>" for p in parts)
 
 
+def md_inline_ctx(text: str) -> str:
+    """Inline markdown for clinical_context: allows relative in-site links."""
+    if not text:
+        return ""
+    s = html.escape(text)
+
+    def repl_link(m):
+        href = html.unescape(m.group(2))
+        return f'<a href="{html.escape(href, quote=True)}">{m.group(1)}</a>'
+
+    s = re.sub(r"\[([^\]]+)\]\(((?:https?://|\.\./)[^)\s]+)\)", repl_link, s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+    s = s.replace("\n", "<br>")
+    return s
+
+
+def render_clinical_context(entry: dict) -> str:
+    text = (entry.get("clinical_context") or "").strip()
+    if not text:
+        return ""
+    parts = [p.strip() for p in text.split("\n\n") if p.strip()]
+    body = "".join(f"<p>{md_inline_ctx(p)}</p>" for p in parts)
+    return f"""<section class="clinical-context" aria-labelledby="clinical-context-h" id="clinical-context">
+  <h2 id="clinical-context-h">临床对照</h2>
+  {body}
+</section>"""
+
+
 def date_key(s):
     parts = (str(s) + "-01-01").split("-")[:3]
     return tuple(int(x) for x in parts)
@@ -244,6 +272,7 @@ def nav_html(prefix: str, current: str, site: dict, toc_launch: bool = False) ->
         ("index.html", "首页", "home", ""),
         ("pipeline.html", guide_label, "pipeline", "nav-guide"),
         ("entries/index.html", "条目", "entries", ""),
+        ("diseases/index.html", "疾病", "diseases", ""),
         ("daily/index.html", "每日动态", "daily", ""),
         ("about.html", "关于", "about", ""),
     ]
@@ -1046,6 +1075,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
   </header>
   {status_html}
   <section class="summary">{md_blocks(summary_body)}{render_corrections(summary_notes)}</section>
+  {render_clinical_context(entry)}
   {toc_html}
   <ol class="timeline" id="timeline">
 {''.join(timeline_html)}
@@ -1105,6 +1135,7 @@ def entries_index(entries, site, layout=None):
                 " ".join(e.get("drugs", [])),
                 " ".join(e.get("indications", [])),
                 " ".join(e.get("aliases", [])),
+                e.get("clinical_context", ""),
             ]
         )
         updated = e.get("updated") or site.get("source_as_of", "2026-11-10")
@@ -1368,6 +1399,17 @@ def home(entries, dailies, site, layout=None):
 {situation_block}
 {list_block}
 {banner_html}
+<section class="disease-entry" aria-labelledby="disease-entry-h">
+  <div class="section-h is-quiet">
+    <h2 id="disease-entry-h"><a href="diseases/index.html">疾病</a></h2>
+  </div>
+  <p class="disease-entry-lede">条目讲的是已核的管线更新。这里把访谈里已经讲清楚的适应症路径写下来，接到对应条目。</p>
+  <ul class="disease-entry-list">
+    <li><a href="diseases/lung.html">肺癌</a></li>
+    <li><a href="diseases/gastric.html">胃癌</a></li>
+    <li><a href="diseases/lupus.html">红斑狼疮</a></li>
+  </ul>
+</section>
 {up_block}
 </div>
 """
@@ -1397,7 +1439,7 @@ def about_page(site):
   <p class="lede">「管线动态」整理生物医药成药、管线与竞品的已核更新。覆盖范围以康方生物已公布的全部成药、管线和平台技术为底盘，再延伸到全球能与之形成竞争或合作的具体管线与药物。影响相关合作或商务发展的政策、交易规则，核实后也会单独成条收入。不把再鼎、亚盛、金斯瑞、百济、信达、恒瑞、君实、荣昌等公司的整条管线无差别并入，也不把与康方不构成竞争或合作的全球公司整线搬进来，只收与康方已公布成药、管线或平台相关的具体品种。本站覆盖仍在按已核材料补全，不表示已经穷尽。</p>
 </header>
 <div class="read">
-  <p>阅读时可先看首页的最近一条完整动态和局面图，再进入「管线与竞争」按品种展开已挂上的试验、竞争与合作。「即将到来」在首页收成一条日期轨道。条目时间线仍是完整正文。</p>
+  <p>阅读时可先看首页的最近一条完整动态和局面图，再进入「管线与竞争」按品种展开已挂上的试验、竞争与合作。「即将到来」在首页收成一条日期轨道。条目时间线仍是完整正文。也可以从「疾病」阅读肺癌、胃癌和红斑狼疮里已经讲清楚的诊疗路径。</p>
   <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。每日动态页只作索引，指回这些条目。</p>
   <p>数字都带来源和日期。公司或会议上不同时点给出的口径，写成轨迹：哪一天怎么说、后来改成了什么、现在以哪一版为准。没有头对头比较时，不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
   <p>来源分成四类，条目里会看得见：</p>
@@ -1570,7 +1612,7 @@ def main():
         OUT / "robots.txt",
         f"User-agent: *\nAllow: /\nSitemap: {site['base_url']}/sitemap.xml\n",
     )
-    urls = ["/", "/briefing.html", "/pipeline.html", "/about.html", "/entries/", "/daily/", "/feed.xml"]
+    urls = ["/", "/briefing.html", "/pipeline.html", "/about.html", "/entries/", "/diseases/", "/diseases/lung.html", "/diseases/gastric.html", "/diseases/lupus.html", "/daily/", "/feed.xml"]
     urls += [f"/entries/{e['slug']}.html" for e in entries]
     urls += [f"/daily/{d['date']}.html" for d in dailies]
     sm = ["<?xml version='1.0' encoding='UTF-8'?>", '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

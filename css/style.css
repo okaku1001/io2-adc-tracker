@@ -245,6 +245,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     "news situation"
     "list situation"
     "banner situation"
+    "diseases diseases"
     "track track";
   column-gap: 2.4rem;
   row-gap: 1.4rem;
@@ -255,6 +256,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .situation-board { grid-area: situation; min-width: 0; }
 .upcoming-track { grid-area: track; min-width: 0; }
 .home-board > .banner { grid-area: banner; }
+.disease-entry { grid-area: diseases; min-width: 0; }
 .catalog { min-width: 0; }
 
 .banner {
@@ -616,6 +618,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     "header"
     "status"
     "summary"
+    "clinical"
     "toc"
     "timeline"
     "impact"
@@ -628,6 +631,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .entry-header { grid-area: header; margin: 0 0 1.15rem; }
 .status-box { grid-area: status; }
 .entry-layout > .summary { grid-area: summary; }
+.clinical-context { grid-area: clinical; }
 .toc-slot { grid-area: toc; }
 .timeline { grid-area: timeline; }
 .impact { grid-area: impact; }
@@ -676,6 +680,25 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 .summary p { margin: 0 0 0.9rem; }
 .summary p:last-child { margin-bottom: 0; }
+
+.clinical-context {
+  margin: 0 0 1.6rem;
+  padding: 0;
+}
+.clinical-context h2 {
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  font-weight: 650;
+  margin: 0 0 0.45rem;
+}
+.clinical-context p {
+  margin: 0 0 0.8rem;
+  font-size: 1.02rem;
+  line-height: 1.8;
+}
+.clinical-context p:last-child { margin-bottom: 0; }
 
 .toc {
   margin: 0 0 1.4rem;
@@ -907,6 +930,7 @@ table.data th { background: var(--chip); font-weight: 600; }
       "header toc"
       "status toc"
       "summary toc"
+      "clinical toc"
       "timeline toc"
       "impact toc"
       "related toc"
@@ -934,6 +958,7 @@ table.data th { background: var(--chip); font-weight: 600; }
       "situation"
       "list"
       "banner"
+      "diseases"
       "track";
     row-gap: 1.5rem;
   }
@@ -1593,6 +1618,52 @@ table.data th { background: var(--chip); font-weight: 600; }
   color: var(--ink-soft);
   font-weight: 500;
 }
+
+.disease-entry {
+  margin-top: 0.15rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--line);
+}
+.disease-entry .section-h {
+  border-bottom: 0;
+  margin-bottom: 0.35rem;
+  padding-bottom: 0;
+}
+.disease-entry .section-h h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+.disease-entry .section-h h2 a:hover { color: var(--accent); }
+.disease-entry-lede {
+  margin: 0 0 0.55rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  max-width: 42rem;
+}
+.disease-entry-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.disease-entry-list li {
+  flex: 0 1 auto;
+  padding: 0.15rem 1.2rem 0.15rem 0;
+}
+.disease-entry-list li + li {
+  padding-left: 1.2rem;
+  border-left: 1px solid var(--line);
+}
+.disease-entry-list a {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+.disease-entry-list a:hover { color: var(--accent); }
 
 @media (max-width: 699px) {
   .situation-grid { grid-template-columns: 1fr; }
