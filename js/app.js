@@ -531,3 +531,40 @@
     });
   });
 })();
+
+
+(function () {
+  const bar = document.querySelector("[data-feed-filter]");
+  if (!bar) return;
+  const buttons = bar.querySelectorAll(".filter-btn");
+  const items = document.querySelectorAll("[data-feed-item]");
+  const sections = document.querySelectorAll("[data-feed-section]");
+  const empty = document.getElementById("feed-filter-empty");
+  if (!buttons.length || !items.length) return;
+
+  let group = "全部";
+
+  function apply() {
+    let shown = 0;
+    items.forEach(function (el) {
+      const ok = group === "全部" || el.getAttribute("data-group") === group;
+      el.classList.toggle("hidden", !ok);
+      if (ok) shown += 1;
+    });
+    sections.forEach(function (sec) {
+      const any = sec.querySelector("[data-feed-item]:not(.hidden)");
+      sec.classList.toggle("hidden", !any);
+    });
+    if (empty) empty.classList.toggle("hidden", shown > 0);
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      group = btn.getAttribute("data-val") || "全部";
+      buttons.forEach(function (b) {
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      apply();
+    });
+  });
+})();

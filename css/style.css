@@ -1813,3 +1813,25 @@ body.briefing-js .briefing-overview-panel {
   body.briefing-js .briefing-beat { padding: 1rem 1rem 2rem; }
   .briefing-title { font-size: clamp(1.4rem, 6.5vw, 1.85rem); }
 }
+
+
+.feed-filters { margin: 0.2rem 0 0.9rem; }
+.day-group { margin: 1.6rem 0 0; }
+.day-group > h2 {
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  margin: 0 0 0.15rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line);
+}
+.day-group .day-item:last-child { border-bottom: 0; }
+.day-open { font-size: 0.95rem !important; }
+.guide-lookup {
+  margin: 0.9rem 0 0;
+  padding: 0.95rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.guide-lookup .guide-mod-name { margin: 0.2rem 0 0.45rem; }

@@ -363,6 +363,55 @@ def entry_url(slug: str, prefix: str = "") -> str:
     return rel_to(prefix, f"entries/{slug}.html")
 
 
+def layout_group_labels(layout=None):
+    layout = layout or {}
+    return layout.get("group_labels") or {
+        "ivo": "依沃西",
+        "cado": "卡度尼利",
+        "akeso-other": "康方其他品种与平台",
+        "partner": "合作与联用",
+        "competitor": "竞争与对照",
+        "policy": "政策与规则",
+    }
+
+
+def item_group(it, entries_by_slug):
+    slug = it.get("entry")
+    if slug and slug in entries_by_slug:
+        return entries_by_slug[slug].get("group") or ""
+    return it.get("group") or ""
+
+
+def item_href(it, date, prefix):
+    slug = it.get("entry")
+    if slug:
+        return entry_url(slug, prefix)
+    if it.get("pipeline_id"):
+        return rel_to(prefix, f"pipeline.html#{it['pipeline_id']}")
+    if it.get("href"):
+        return it["href"]
+    if date:
+        return rel_to(prefix, f"daily/{date}.html")
+    return rel_to(prefix, "daily/index.html")
+
+
+def render_group_filter_bar(layout, heading="按管线查看"):
+    labels = layout_group_labels(layout)
+    buttons = [
+        '<button class="filter-btn" type="button" data-key="group" data-val="全部" aria-pressed="true">全部</button>'
+    ]
+    for key, label in labels.items():
+        buttons.append(
+            f'<button class="filter-btn" type="button" data-key="group" data-val="{html.escape(key)}" aria-pressed="false">{html.escape(label)}</button>'
+        )
+    return (
+        f'<div class="filters feed-filters" data-feed-filter>'
+        f'<p class="filter-label">{html.escape(heading)}</p>'
+        f'<div class="filter-row">{"".join(buttons)}</div>'
+        "</div>"
+    )
+
+
 def layout_item_map(layout: dict) -> dict:
     found = {}
     for section in layout.get("sections", []):
@@ -753,6 +802,34 @@ def render_latest_meta(iso: str) -> str:
     return f'<time datetime="{html.escape(iso)}">最新 {html.escape(fmt_date(iso))}</time>'
 
 
+def render_section_lookups(section: dict, prefix: str) -> str:
+    """Render layout lookups that have no dedicated entry page."""
+    blocks = []
+    for note in section.get("lookups") or []:
+        nid = note.get("id") or ""
+        title = note.get("title") or ""
+        body = note.get("body") or ""
+        kicker = note.get("kicker") or "备查"
+        url = note.get("url") or ""
+        label = note.get("source_label") or "打开原页"
+        src = ""
+        if url:
+            src = (
+                f'<p class="guide-open-entry"><a href="{html.escape(url)}" '
+                f'rel="noopener noreferrer">{html.escape(label)}</a></p>'
+            )
+        attr_id = f' id="{html.escape(nid)}"' if nid else ""
+        blocks.append(
+            f'<div class="guide-lookup"{attr_id}>'
+            f'<p class="kicker">{html.escape(kicker)}</p>'
+            f'<p class="guide-mod-name">{html.escape(title)}</p>'
+            f'<p class="guide-status">{html.escape(body)}</p>'
+            f"{src}"
+            "</div>"
+        )
+    return "".join(blocks)
+
+
 def render_guide_index(layout: dict, entries, prefix: str) -> str:
     """Compact home directory: section modules link to the full guide."""
     by_slug = {e["slug"]: e for e in entries}
@@ -792,6 +869,7 @@ def render_guide(layout: dict, entries, prefix: str, compact: bool = False) -> s
         for hub in hubs:
             entry = hub["entry"]
             slug = entry["slug"]
+            open_href = html.escape(entry_url(slug, prefix))
             clusters_html = []
             for title, children in hub["clusters"]:
                 rows = [f"<li>{render_guide_row(child, prefix, False)}</li>" for child in children]
@@ -801,6 +879,17 @@ def render_guide(layout: dict, entries, prefix: str, compact: bool = False) -> s
                     f'<ul class="catalog-list">{"".join(rows)}</ul>'
                     f"</div>"
                 )
+            item = hub.get("item") or {}
+            for cluster in item.get("clusters") or []:
+                slugs = cluster.get("slugs") or []
+                if slugs and all(s == slug for s in slugs):
+                    title = cluster.get("title") or ""
+                    clusters_html.append(
+                        f'<div class="guide-cluster">'
+                        f"<h4>{html.escape(title)}</h4>"
+                        f'<p class="guide-status">已核的研究者发起试验与病例见<a href="{open_href}">本条时间线</a>。</p>'
+                        f"</div>"
+                    )
             status = entry_status_line(entry)
             status_html = f'<p class="guide-status">{html.escape(status)}</p>' if status else ""
             child_n = len(hub["children"])
@@ -811,7 +900,6 @@ def render_guide(layout: dict, entries, prefix: str, compact: bool = False) -> s
             hub_latest = render_latest_meta(latest_among([entry] + hub["children"]))
             kicker = html.escape(entry.get("kicker", ""))
             kicker_html = f'<span class="kicker">{kicker}</span>' if kicker else ""
-            open_href = html.escape(entry_url(slug, prefix))
             hub_html.append(
                 f'''<details class="guide-mod is-hub" id="{html.escape(slug)}">
   <summary class="guide-mod-head">
@@ -834,6 +922,7 @@ def render_guide(layout: dict, entries, prefix: str, compact: bool = False) -> s
   </summary>
   <div class="guide-mod-body">
     {"".join(hub_html)}
+    {render_section_lookups(section, prefix)}
   </div>
 </details>'''
         )
@@ -1062,29 +1151,72 @@ def entries_index(entries, site, layout=None):
     return page("条目", "../", "entries", site, body, body_class="page-entries")
 
 
-def daily_page(day, entries_by_slug, site):
-    items = []
+
+def daily_page(day, entries_by_slug, site, layout=None):
+    layout = layout or {}
+    labels = layout_group_labels(layout)
+    date = day.get("date") or ""
+    grouped = {key: [] for key in labels}
+    other = []
     for it in day.get("items", []):
-        slug = it.get("entry")
-        href = f"../entries/{slug}.html" if slug else ""
-        title = it.get("headline") or (entries_by_slug.get(slug, {}) or {}).get("title", "")
+        group = item_group(it, entries_by_slug)
+        if group in grouped:
+            grouped[group].append(it)
+        else:
+            other.append((group, it))
+    sections = []
+    for key, label in labels.items():
+        bucket = grouped[key]
+        if not bucket:
+            continue
+        articles = []
+        for it in bucket:
+            href = item_href(it, date, "../")
+            title = it.get("headline") or (entries_by_slug.get(it.get("entry"), {}) or {}).get("title", "")
+            grades = "".join(badge(g) for g in it.get("grades", []))
+            if href:
+                link_label = "打开该条目" if it.get("entry") else "查看备查位置"
+                link = f'<a href="{html.escape(href)}">{html.escape(title)}</a>'
+                open_p = f'<p class="day-open"><a href="{html.escape(href)}">{link_label}</a></p>'
+            else:
+                link = html.escape(title)
+                open_p = ""
+            articles.append(
+                f'<article class="day-item" data-feed-item data-group="{html.escape(item_group(it, entries_by_slug))}">'
+                f"<h2>{link}</h2>"
+                f'<p class="day-grades">{grades}</p>'
+                f"{md_blocks(it.get('blurb', ''))}"
+                f"{open_p}"
+                "</article>"
+            )
+        sections.append(
+            f'<section class="day-group" data-feed-section data-group="{html.escape(key)}">'
+            f"<h2>{html.escape(label)}</h2>"
+            f"{''.join(articles)}"
+            "</section>"
+        )
+    for group, it in other:
+        href = item_href(it, date, "../")
+        title = it.get("headline") or ""
         grades = "".join(badge(g) for g in it.get("grades", []))
-        link = f'<a href="{href}">{html.escape(title)}</a>' if href else html.escape(title)
-        items.append(
-            f"""<article class="day-item">
-  <h2>{link}</h2>
-  <p class="day-grades">{grades}</p>
-  {md_blocks(it.get('blurb', ''))}
-</article>"""
+        link = f'<a href="{html.escape(href)}">{html.escape(title)}</a>' if href else html.escape(title)
+        sections.append(
+            f'<article class="day-item" data-feed-item data-group="{html.escape(group)}">'
+            f"<h2>{link}</h2>"
+            f'<p class="day-grades">{grades}</p>'
+            f"{md_blocks(it.get('blurb', ''))}"
+            "</article>"
         )
     note = md_blocks(day.get("note", ""))
     extra = f'<div class="empty-note">{note}</div>' if day.get("note") else ""
-    if not items and extra:
+    if not sections and extra:
         content = extra
-    elif not items:
+    elif not sections:
         content = '<div class="empty-note"><p>本日无新增重大临床动态。</p></div>'
     else:
-        content = extra + "".join(items)
+        filt = render_group_filter_bar(layout)
+        empty = '<p id="feed-filter-empty" class="empty-note hidden">没有符合筛选的动态。</p>'
+        content = extra + filt + "".join(sections) + empty
     body = f"""<article class="brief">
   <header class="brief-header">
     <p class="kicker">每日动态</p>
@@ -1140,22 +1272,26 @@ def home(entries, dailies, site, layout=None):
     future = [u for u in upcoming if not u.get("passed")]
     past = [u for u in upcoming if u.get("passed")]
 
+    by_slug_home = {e["slug"]: e for e in entries}
     recent_items = []
+    latest_with_items = next((d for d in dailies if d.get("items")), None)
+    # Show the newest day in full so the group filter can be used; then fill from older days.
+    cap = max(8, len((latest_with_items or {}).get("items") or []))
     for d in dailies:
         for it in d.get("items", []):
-            slug = it.get("entry")
-            href = f"entries/{slug}.html" if slug else f"daily/{d['date']}.html"
             recent_items.append(
                 {
                     "date": d["date"],
-                    "href": href,
+                    "href": item_href(it, d["date"], ""),
                     "headline": it.get("headline", ""),
                     "blurb": it.get("blurb", ""),
+                    "group": item_group(it, by_slug_home),
+                    "open_label": "打开该条目" if it.get("entry") else "查看备查位置",
                 }
             )
-            if len(recent_items) >= 8:
+            if len(recent_items) >= cap:
                 break
-        if len(recent_items) >= 8:
+        if len(recent_items) >= cap:
             break
 
     lead_html = ""
@@ -1164,7 +1300,7 @@ def home(entries, dailies, site, layout=None):
         lead = recent_items[0]
         blurb = lead.get("blurb") or ""
         blurb_html = f'<p class="lead-blurb">{typographic_html(blurb)}</p>' if blurb else ""
-        lead_html = f"""<a class="lead" href="{html.escape(lead['href'])}">
+        lead_html = f"""<a class="lead" data-feed-item data-group="{html.escape(lead.get('group') or '')}" href="{html.escape(lead['href'])}">
   <p class="lead-date">{html.escape(lead['date'])}</p>
   <h3 class="lead-title">{lock_tokens(lead.get("headline") or "")}</h3>
   {blurb_html}
@@ -1173,7 +1309,7 @@ def home(entries, dailies, site, layout=None):
         for it in recent_items[1:]:
             extra = f'<p class="story-blurb">{html.escape(it["blurb"])}</p>' if it.get("blurb") else ""
             rest.append(
-                f"""<li>
+                f"""<li data-feed-item data-group="{html.escape(it.get('group') or '')}">
   <a class="story-item" href="{html.escape(it['href'])}">
     <time datetime="{html.escape(it['date'])}">{html.escape(it['date'])}</time>
     <span class="story-title">{html.escape(it['headline'])}</span>
@@ -1190,12 +1326,16 @@ def home(entries, dailies, site, layout=None):
         brief_link = ""
         if dailies and (dailies[0].get("items") or []):
             brief_link = '<a class="briefing-entry" href="briefing.html">今日简报</a>'
+        filt = render_group_filter_bar(layout or {})
+        empty = '<p id="feed-filter-empty" class="empty-note hidden">没有符合筛选的动态。</p>'
         news_block = f"""<section class="briefing-news" aria-labelledby="recent-h">
   <div class="section-h">
     <h2 id="recent-h">最近动态</h2>
     <p class="section-links">{brief_link}<a href="daily/index.html">全部日期</a></p>
   </div>
+  {filt}
   {lead_html}
+  {empty}
 </section>"""
     list_block = f'<div class="briefing-list">{list_html}</div>' if list_html else ""
 
@@ -1309,8 +1449,8 @@ def briefing_page(dailies, site):
         "</section>"
     )
     for i, it in enumerate(items, start=1):
-        slug = it.get("entry")
-        href = f"entries/{slug}.html" if slug else f"daily/{date}.html"
+        href = item_href(it, date, "")
+        open_label = "打开该条目" if it.get("entry") else "查看备查位置"
         blurb = it.get("blurb") or ""
         blurb_html = f'<p class="briefing-blurb">{typographic_html(blurb)}</p>' if blurb else ""
         beats.append(
@@ -1318,7 +1458,7 @@ def briefing_page(dailies, site):
             f'<p class="kicker">{html.escape(date)} · {i} / {len(items)}</p>'
             f'<h2 class="briefing-title">{typographic_html(it.get("headline") or "")}</h2>'
             f"{blurb_html}"
-            f'<p class="briefing-open"><a href="{html.escape(href)}">打开该条目</a></p>'
+            f'<p class="briefing-open"><a href="{html.escape(href)}">{open_label}</a></p>'
             "</section>"
         )
     end_i = len(items) + 1
@@ -1368,8 +1508,8 @@ def rss(dailies, entries_by_slug, site):
     items = []
     for d in dailies:
         for it in d.get("items", []):
-            slug = it.get("entry")
-            link = f"{site['base_url']}/entries/{slug}.html" if slug else f"{site['base_url']}/daily/{d['date']}.html"
+            href = item_href(it, d["date"], "")
+            link = href if href.startswith("http") else f"{site['base_url']}/{href}"
             title = it.get("headline") or ""
             desc = html.escape(it.get("blurb") or "")
             items.append(
@@ -1423,7 +1563,7 @@ def main():
         write(OUT / "entries" / f"{e['slug']}.html", render_entry(e, site, layout, entries))
     write(OUT / "daily" / "index.html", daily_index(dailies, site))
     for d in dailies:
-        write(OUT / "daily" / f"{d['date']}.html", daily_page(d, by_slug, site))
+        write(OUT / "daily" / f"{d['date']}.html", daily_page(d, by_slug, site, layout))
     write(OUT / "feed.xml", rss(dailies, by_slug, site))
     write(OUT / "favicon.svg", favicon())
     write(

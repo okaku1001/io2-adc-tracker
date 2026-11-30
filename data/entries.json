@@ -583,8 +583,8 @@
       "LBA8",
       "BTC"
     ],
-    "updated": "2026-11-17",
-    "status": "期中分析 OS、PFS、ORR 均达到。康方 2026-11-17 宣布，一线局部晚期或转移性胆道癌 sNDA 已获 NMPA 受理；此前该适应症已纳入优先审评。公司稿称这是依沃西申报上市的第 4 项适应症。受理号与 美国确认路径是 EA2251。",
+    "updated": "2026-11-30",
+    "status": "期中分析 OS、PFS、ORR 均达到。康方 2026-11-17 宣布，一线局部晚期或转移性胆道癌 sNDA 已获 NMPA 受理；此前该适应症已纳入优先审评。公司稿称这是依沃西申报上市的第 4 项适应症。受理号与 美国确认路径是 EA2251。 亚洲年会（ESMO Asia Congress 2026）将于 2026-12-05 11:33–11:43 作 HARMONi-GI1 的 Highlights 回顾；截至 2026-11-30，官方目录未见新摘要正文，也未见新的临床数字。",
     "summary": "HARMONi-GI1（NCT06591520 / CTR20243164，AK112-309）是双盲研究，入组 682 人（依沃西 340 / 度伐 342）。公众号文章曾误写 632，已更正。这是依沃西第一个肺癌以外、对现行 PD-L1 标准方案的 OS 阳性 III 期，但是仅中国人群、且为期中分析。",
     "timeline": [
       {
@@ -696,6 +696,26 @@
           {
             "label": "康方英文官网（署 2026-11-16）",
             "url": "https://www.akesobio.com/en/media/akeso-news/261117/",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 Highlights 将回顾 HARMONi-GI1，未见新摘要正文或新数字",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026（2026-12-04 至 12-06，新加坡新达城）官方目录将 HARMONi-GI1 排在 2026-12-05（周六）「ESMO 2026 Highlights session I」（10:45–12:25，Hall 406），本条报告 11:33–11:43，讲者 Xiaoyong Huang（Shanghai, China）。目录 id 3091，未见 Presentation Number。官方目录卡片没有摘要正文，因此本次看不到新的疗效或安全性数字。专场名称表明这是对马德里 ESMO Congress 2026 的回顾，不是亚洲年会的新读出。马德里 LBA8 的已核数字仍以本条目既有时间线为准，此处不重抄，以免写成新结果。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方目录 HARMONi-GI1 Highlights（目录 id 3091；专场 2026-12-05；2026-11-30 打开，未见正文）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/3091",
+            "grade": "一手"
+          },
+          {
+            "label": "ESMO Asia Congress 2026 Highlights session I 日程（2026-11-30 打开）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/show/session/76",
             "grade": "一手"
           }
         ]
@@ -1744,8 +1764,8 @@
   },
   {
     "slug": "ivonescimab-esmo-2026",
-    "title": "依沃西与卡度尼利：ESMO 2026 早期研究",
-    "subtitle": "2026-10-23 已对照会议官方摘要逐项核对。LBA 级读出见各自条目。",
+    "title": "依沃西与卡度尼利：ESMO Congress 2026（马德里）早期研究",
+    "subtitle": "本条只收 2026 年 10 月 23–27 日马德里 ESMO Congress 2026 的早期研究，不含 12 月 4–6 日新加坡 ESMO Asia Congress 2026。2026-10-23 已对照会议官方摘要逐项核对。LBA 级读出见各自条目。",
     "kicker": "会议数据",
     "group": "ivo",
     "priority": 14,
@@ -1776,9 +1796,9 @@
       "1266P",
       "2649P"
     ],
-    "updated": "2026-10-26",
+    "updated": "2026-11-30",
     "status": "官方摘要已核对。iTHYM 会上数字与摘要一致。LBA8 HARMONi-GI1 见单独条目。",
-    "summary": "下列数字来自 ESMO 2026 官方摘要（2026-10-23 从会议在线日程抄录）。康方两篇前瞻公众号与其中大多数对得上；消化道「下篇」始终未找到。时间换算：2026-10-25 马德里已回到欧洲中部时间，北京比马德里早 7 小时。",
+    "summary": "本条只收 2026 年 10 月 23–27 日马德里 ESMO Congress 2026 的早期研究，不含 12 月 4–6 日新加坡 ESMO Asia Congress 2026。下列数字来自 ESMO 2026 官方摘要（2026-10-23 从会议在线日程抄录）。康方两篇前瞻公众号与其中大多数对得上；消化道「下篇」始终未找到。时间换算：2026-10-25 马德里已回到欧洲中部时间，北京比马德里早 7 小时。",
     "timeline": [
       {
         "date": "2026-10-23",
@@ -2165,8 +2185,8 @@
       "NCT06762080",
       "NCT05063916"
     ],
-    "updated": "2026-11-26",
-    "status": "三个适应症已获批。2026 年版国家医保药品目录载明三项支付范围：含铂化疗失败后的复发或转移性宫颈癌，一线持续、复发或转移性宫颈癌（联合紫杉醇和铂类，可加或不加贝伐珠单抗），以及一线局部晚期不可切除或转移性胃或胃食管结合部腺癌（联合含氟尿嘧啶类和铂类化疗）。协议期 2027-01-01 至 2028-12-31。COMPLUS-5 的登记页预计主要完成日期在 2026-11，计划日期不等于读出。NCT06341335 状态为招募中，登记页最后更新为 2024-06-24，预计主要完成仍写 2026-11。",
+    "updated": "2026-11-30",
+    "status": "三个适应症已获批。2026 年版国家医保药品目录载明三项支付范围：含铂化疗失败后的复发或转移性宫颈癌，一线持续、复发或转移性宫颈癌（联合紫杉醇和铂类，可加或不加贝伐珠单抗），以及一线局部晚期不可切除或转移性胃或胃食管结合部腺癌（联合含氟尿嘧啶类和铂类化疗）。协议期 2027-01-01 至 2028-12-31。COMPLUS-5 的登记页预计主要完成日期在 2026-11，计划日期不等于读出。NCT06341335 状态为招募中，登记页最后更新为 2024-06-24，预计主要完成仍写 2026-11。 ESMO Asia Congress 2026 官方摘要（2026-11-30 可见）有两项研究者发起 II 期结果：CCGLC-011（320P）和二线胃癌 1069P，另有单例病例 YO30，详见时间线；都不是新的注册性读出。",
     "summary": "卡度尼利（AK104，商品名开坦尼）是 PD-1/CTLA-4 四价双抗，IgG1 Fc-null。公司称在两靶点共表达处亲合力约高 10 倍。定位是另一条 IO2.0 骨架，主攻冷肿瘤或 PD-L1 低表达，与依沃西的「免疫加抗血管」互补。两项关键 III 期的人群都在中国。COMPASSION-15 期中和最终的中位 OS（14.1 和 13.9 个月）低于 2024 年 AACR 口头报告（15.0 对 10.8），以已发表数据为准。阿斯利康 volrustomig 在官方管线（截至 2026-10-30）中的机制表述为 PD-1/CTLA-4 双特异性单抗，详见独立条目。两者是同类机制上的竞争，无头对头数据，不写优劣。",
     "timeline": [
       {
@@ -2324,6 +2344,61 @@
             "label": "NCT06341335",
             "grade": "一手",
             "url": "https://clinicaltrials.gov/study/NCT06341335"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 320P：CCGLC-011 转化治疗 II 期，转化成功 38/42（90.5%）",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 壁报 320P（目录 id 2446；海报展示 2026-12-04 17:15–18:15，Poster area）。讲者 Han Gao（Wuhan, China）。方案为 FOLFOX 方案肝动脉灌注化疗（HAIC）联合仑伐替尼和卡度尼利，用于初始不可切除肝细胞癌的转化治疗。试验号 CCGLC-011 / NCT06187961。官方摘要写这是前瞻、开放、单中心、单臂 II 期。主要终点：完整分析集中，由肝胆外科多学科评估的转化成功，且 R0 切除、根治性消融或肝移植资格维持至少 2 个月（除非更早接受治疗）。申办法人为同济医院；资助为 Akeso Biopharma Co., Ltd.。\n\n数据截止 2026-07-20。42 例治疗患者均可评估。大血管侵犯 23 例（54.8%），Vp3/Vp4 门静脉癌栓 16 例（38.1%），肝外转移 4 例（9.5%）。转化成功 38/42（90.5%；95% CI 77.4–97.3）。接受根治性治疗 28 例（66.7%；95% CI 50.5–80.4）：27 例手术（100% R0 切除），1 例消融。其余成功病例中，7 例拒绝手术，2 例等待手术，1 例等待移植。ORR：RECIST 1.1 为 83.3%，mRECIST 为 100%。27 例切除者中，病理完全缓解（pCR）10/27（37.0%），主要病理缓解（MPR，肿瘤坏死 ≥90%）12/27（44.4%）。任何级别 / 3 级及以上全因不良事件分别发生在 41/42（97.6%）和 35/42（83.3%）。常见 3 级及以上不良事件：淋巴细胞计数降低 42.9%，AST 升高 40.5%，ALT 升高 28.6%，血小板降低 19.0%，中性粒细胞降低 16.7%。摘要未给中位总生存或无进展生存。结论原文写该策略达到了预先设定的转化终点，还需要多中心验证和更成熟的生存、安全性数据。\n\n2026-11-30 查 ClinicalTrials.gov API v2：NCT06187961 为 II 期、干预性、招募中，申办 Tongji Hospital，实际开始 2023-12-30，最后发布 2026-08-26。本次接口未返回入组人数，42 例以官方摘要为准。这不是注册性 III 期读出。本站原条目未见此项。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方摘要 320P（目录 id 2446；数据截止 2026-07-20；2026-11-30 打开正文）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/2446",
+            "grade": "一手"
+          },
+          {
+            "label": "ClinicalTrials.gov NCT06187961（2026-11-30 查 API v2）",
+            "url": "https://clinicaltrials.gov/study/NCT06187961",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 1069P：呋喹替尼联合卡度尼利和白蛋白紫杉醇二线胃癌，全体 RR 53.3%，中位 PFS 6.1 个月",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 壁报 1069P（目录 id 1764；海报展示 2026-12-04 17:15–18:15）。讲者 Jieyun Zhang（Shanghai, China）。开放、两队列 II 期（NCT06406426）：呋喹替尼联合卡度尼利和白蛋白紫杉醇，用于 HER2 阴性、一线失败的晚期胃或胃食管结合部腺癌。队列 A 既往未接受免疫治疗，队列 B 一线曾接受免疫治疗。给药：呋喹替尼 3 mg，第 1–28 天；卡度尼利 6 mg/kg，第 1、15 天；白蛋白紫杉醇 100 mg/m²，第 1、8、15 天；每 4 周。主要终点 ORR。法人写 The authors，资助写 Has not received any funding。有二手预告曾把摘要号写成 1068P，官方目录是 1069P。本项与本条目已记录的 NCT07920224（计划 59 例、同类联合的另一项二线胃癌 II 期）不是同一登记号，不合并。\n\n数据截止 2026-07-01。入组 45 例（队列 A 13 例，队列 B 32 例）。印戒细胞癌在队列 A 为 23%、队列 B 为 25%；腹膜转移在队列 A 为 69%、队列 B 为 47%。全体：RR 53.3%（摘要此处用词为 RR，不是 ORR），DCR 84.4%，中位 PFS 6.1 个月（95% CI 5.7–12.0）。两队列各 1 例完全缓解（CR）。队列 A：ORR 61.5%，DCR 100%，中位 PFS 6.6 个月。队列 B：ORR 50%，DCR 78.1%，中位 PFS 5.8 个月。队列 B 探索性分析：无腹膜转移者中位 PFS 8.6 个月，有腹膜转移者 4.9 个月。摘要写 OS 数据不成熟。方案总体可耐受；大多 TEAE 为 1–2 级；3 级及以上主要为血液学：中性粒细胞降低 53%，白细胞降低 31%。摘要未给这些百分比的例数分母，此处不补。\n\n2026-11-30 查 ClinicalTrials.gov API v2：NCT06406426 标题相符，II 期，状态为 UNKNOWN，开始日 2024-05-01（估计），最后发布 2024-05-09。登记页明显落后于摘要中的 2026-07-01 数据截止，不能用登记页否定或改写摘要数字。这不是注册性 III 期读出。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方摘要 1069P（目录 id 1764；数据截止 2026-07-01；2026-11-30 打开正文）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/1764",
+            "grade": "一手"
+          },
+          {
+            "label": "ClinicalTrials.gov NCT06406426（2026-11-30 查 API v2；状态 UNKNOWN，最后发布 2024-05-09）",
+            "url": "https://clinicaltrials.gov/study/NCT06406426",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 YO30：胃肝样腺癌转化治疗单例达病理完全缓解（病例报告，非队列结果）",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 壁报 YO30（目录 id 1627；海报展示 2026-12-04 17:15–18:15）。讲者 Yarong Li（Taiyuan, China）。这是单例患者报告，不是注册性试验，也不能当成队列疗效。官方摘要规程写 YO Patient case studies 不收入 Abstract Book；本次正文来自官方目录卡片，不是增刊页（增刊本次未打开）。\n\n69 岁男性，晚期胃肝样腺癌（HAS）。摘要写 HER2 表达不均一（腺癌成分 C-erbB-2 3+，肝样成分 0），pMMR，PD-L1 中度表达（未给具体评分）。临床分期 cT3N2M1（IV 期）。PET-CT：肝脏病灶 SUVmax 14.83，贲门 SUVmax 28.29，胃周淋巴结 SUVmax 14.56。方案为 SOX 化疗联合曲妥珠单抗和卡度尼利。五周期后行近端胃切除、食管胃吻合、D2 清扫及肝脏 IVa 段部分楔形切除。术后病理 ypT0N0M0，摘要称为病理完全缓解（pCR），并写原发灶和肝转移均达 pCR。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方目录 YO30（目录 id 1627；2026-11-30 打开卡片正文；YO 病例按规程不进 Abstract Book）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/1627",
+            "grade": "一手"
           }
         ]
       }
@@ -3377,8 +3452,8 @@
       "NCT07226999",
       "NCT07392892"
     ],
-    "updated": "2026-11-27",
-    "status": "辉瑞全球关键试验见 2026-11-03 管线材料（数据截至当日）。一线尿路上皮癌 III 期 NCT07954882（Symbiotic-GU-07）于 2026-11-24 首次登记，尚未招募，估计 2026-12-03 开始。Symbiotic-GYN-18（NCT07578649）已于 2026-11-05 实际开始，招募中。三生中国 III 期 NCT06980272 对照帕博利珠单抗（K药）单药，登记页于 2026-11-18 改为已终止（Sponsor decided）；实际入组 3 例，实际主要完成日 2026-02-01。此前登记的计划入组为 420 人、计划主要完成日 2026-07-30，与当前实际入组、已终止的状态并列，不是读出。 现登记的估计主要完成日：Symbiotic-GYN-18 为 2029-09-29，Symbiotic-GI-03 为 2030-02-23，Symbiotic-GU-07 为 2031-05-01。",
+    "updated": "2026-11-30",
+    "status": "辉瑞全球关键试验见 2026-11-03 管线材料（数据截至当日）。一线尿路上皮癌 III 期 NCT07954882（Symbiotic-GU-07）于 2026-11-24 首次登记，尚未招募，估计 2026-12-03 开始。Symbiotic-GYN-18（NCT07578649）已于 2026-11-05 实际开始，招募中。三生中国 III 期 NCT06980272 对照帕博利珠单抗（K药）单药，登记页于 2026-11-18 改为已终止（Sponsor decided）；实际入组 3 例，实际主要完成日 2026-02-01。此前登记的计划入组为 420 人、计划主要完成日 2026-07-30，与当前实际入组、已终止的状态并列，不是读出。 现登记的估计主要完成日：Symbiotic-GYN-18 为 2029-09-29，Symbiotic-GI-03 为 2030-02-23，Symbiotic-GU-07 为 2031-05-01。 ESMO Asia Congress 2026 官方摘要 1016TiP 写 Symbiotic-Lung-01（NCT07222566）已入组 144 例；该数字仅见于官方摘要，2026-11-30 查登记页接口未返回入组人数，未能复核。527TiP 为 Symbiotic-GYN-18 的进行中设计壁报，不是 III 期读出。",
     "summary": "交易为首付 12.5 亿美元，另加 1 亿美元股权，里程碑最高 48 亿美元；中国权益期权最高 1.5 亿美元。这不是与依沃西的头对头。",
     "timeline": [
       {
@@ -3540,6 +3615,46 @@
             "grade": "一手"
           }
         ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 1016TiP：Symbiotic-Lung-01 官方摘要写已入组 144 例（登记页未能复核）",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 进行中试验壁报 1016TiP（目录 id 1005；海报展示 2026-12-04 17:15–18:15）。讲者 David Planchard（Villejuif, France）。官方摘要标题作 Symbiotic -lung-01。这是设计壁报，不是 III 期疗效读出。试验为全球、随机、双盲 III 期（NCT07222566）：PF-08634404（摘要简称 PF’4404）对照帕博利珠单抗，均联合含铂化疗，用于既往未经治疗、不可切除 IIIB/IIIC 或 IV 期 NSCLC，不限 PD-L1；有已批准一线治疗的驱动基因改变者排除。申办 Pfizer。医学写作由 Nucleus Global 提供、辉瑞资助。\n\n两个平行部分：Part 1 约 640 例鳞癌，1:1 接受 PF’4404 或帕博利珠单抗，联合卡铂 + 研究者选择的紫杉醇或白蛋白紫杉醇，4 周期后维持至最多 35 周期。Part 2 约 770 例非鳞癌，联合卡铂 + 培美曲塞，维持期可继续培美曲塞。分层：地区、脑转移、PD-L1 表达。双主要终点：BICR PFS（RECIST 1.1）和总生存；关键次要终点为 BICR 确认 ORR。摘要原文写 “144 pts have been enrolled”。约 640 与约 770 之和与本条目已记录的计划 1410 例相符；「已入组 144 例」和这两段组织学人数拆分此前未见。\n\n2026-11-30 查 ClinicalTrials.gov API v2：NCT07222566 为 III 期、干预性、招募中，申办 Pfizer，实际开始 2026-01-06，最后发布 2026-11-20。本次接口未返回入组人数字段，144 例只见于官方摘要，登记页未能复核。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方摘要 1016TiP（目录 id 1005；2026-11-30 打开正文）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/1005",
+            "grade": "一手"
+          },
+          {
+            "label": "ClinicalTrials.gov NCT07222566（2026-11-30 查 API v2；接口未返回入组人数）",
+            "url": "https://clinicaltrials.gov/study/NCT07222566",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 527TiP：Symbiotic-GYN-18 给药表与入组标准，摘要写正在入组",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 进行中试验壁报 527TiP（目录 id 1009；海报展示 2026-12-04 17:15–18:15）。讲者 Jung-Yun Lee（Seoul, Republic of Korea）。合作号 GOG-3145 / ENGOT-EN37 / APGOT-EN6 / LACOG 0426-EVA。这是设计壁报，不是 III 期读出。试验为 PF-08634404 联合化疗，对照帕博利珠单抗联合化疗，用于晚期或复发、错配修复完善（pMMR）子宫内膜癌（NCT07578649；摘要写 registered May 5, 2026）。医学写作由 Nucleus Global 提供、辉瑞资助。本条目已记录该试验计划 600 例、2026-11-05 实际开始、招募中。\n\n摘要按 amendment 2、截至 2026-06-04 写入组标准：新诊断 FIGO 2023 III 期（需有 RECIST 1.1 可测量病灶），或 IV 期 / 复发（可有或无可测量病灶）；须为 pMMR 且已知 p53 状态；除复发前 6 个月以上的辅助化疗外，未接受过系统治疗。约 600 例 1:1 随机；分层：地区（Asia vs rest of world）、既往化疗、p53 状态。给药表：卡铂 + 紫杉醇每 3 周共 6 周期，同时 PF-08634404 10 mg/kg 每 3 周，随后维持 2 年；对照为帕博利珠单抗 200 mg 每 3 周，维持改为 400 mg 每 6 周，共 2 年。主要终点：BICR PFS；次要终点含总生存、研究者 PFS、ORR、缓解持续、安全性、药代、免疫原性和患者报告结局。摘要写 “The study is currently open for enrollment.” 2026-11-30 查登记页仍为招募中，与本条目 2026-11-05 条一致。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方摘要 527TiP（目录 id 1009；2026-11-30 打开正文）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/1009",
+            "grade": "一手"
+          },
+          {
+            "label": "ClinicalTrials.gov NCT07578649（2026-11-30 查 API v2，与本条目 2026-11-05 条一致）",
+            "url": "https://clinicaltrials.gov/study/NCT07578649",
+            "grade": "一手"
+          }
+        ]
       }
     ],
     "impact": {
@@ -3579,8 +3694,8 @@
       "LBA66",
       "TroFuse-015"
     ],
-    "updated": "2026-11-20",
-    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。",
+    "updated": "2026-11-30",
+    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群结果将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25）报告；截至 2026-11-30，官方目录未见摘要正文，因此没有可写的疗效或安全性数字。",
     "summary": "这是「用 ADC 替掉化疗、搭在 K药上」的路径，和依沃西代表的「换掉 K药本身」不是同一件事，但抢的是 ADC2.0 组合里的免疫骨架位置。科伦博泰还在中国进行 CR-001（SKB118）联合 sac-TMT 的多项 II 期，读出时点见 Crescent 条目，不在本页重复。",
     "timeline": [
       {
@@ -3621,6 +3736,51 @@
             "label": "默沙东新闻稿（2026-11-20）",
             "grade": "一手",
             "url": "https://www.merck.com/news/merck-announces-trofuse-015-trial-evaluating-sacituzumab-tirumotecan-sac-tmt-met-primary-endpoint-of-overall-survival-os-in-third-line-or-later-locally-advanced-unresectable-or-metastatic-gastroes/"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 LBA5：将于 12 月 4 日报告 TroFuse-005 亚洲入组人群结果，正文未见",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 LBA5（目录 id 1911）安排在 2026-12-04 14:15–14:25，Hall 407，专场为 Proffered Paper session: Gynaecological cancers（14:15–15:45）。讲者 Kosei Hasegawa（Hidaka, Japan）。官方标题为 TROFUSE-005 / ENGOT-EN23 / GOG-3095：sacituzumab tirumotecan（SAC-TMT）对照医生选择治疗（TPC），用于既往接受过化疗和免疫治疗的子宫内膜癌；副标题为 “Results for PTS enrolled in Asia”。同场有 “Invited Discussant 467O, 468O and LBA5”。\n\n截至 2026-11-30，官方目录卡片没有摘要正文，因此没有可写的疗效或安全性数字。按官方摘要规程，摘要以外的完整数据应等到该报告所在官方专场开始才能公开。12 月 4 日专场后再核正文或公司稿。这不是已经读出。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方目录 LBA5（目录 id 1911；专场 2026-12-04；2026-11-30 打开，未见正文）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/1911",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 1017TiP：sac-TMT 联合阿美替尼一线 EGFR 突变且 PD-L1 TPS≥50% 的 NSCLC，计划 20 例，未见疗效数字",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 进行中试验壁报 1017TiP（目录 id 1362；海报展示 2026-12-04 17:15–18:15）。讲者 Yanhong Shang（Baoding, China）。单臂 II 期：sacituzumab tirumotecan 联合阿美替尼，用于不可手术或放疗根治的 IIIB/IIIC 或 IV 期 NSCLC，须有 EGFR 19 外显子缺失或 21 外显子 L858R，且 PD-L1 TPS≥50%。先 6 例安全导入，计划共 20 例。给药：sac-TMT 4 mg/kg 静脉每 2 周，联合阿美替尼 110 mg 每日口服。主要终点研究者 ORR（RECIST v1.1）。登记号 ChiCTR2600128212，摘要写 Release date: 2026-07-15。ChiCTR 原文本次未打开。摘要未见本试验的疗效数字。背景中关于 Trop-2 表达比例等文献引述，本次未回源，不作为已核数据写入。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方摘要 1017TiP（目录 id 1362；2026-11-30 打开正文；ChiCTR 原文未打开）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/1362",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 707TiP：sac-TMT 联合塔吉妥单抗一线 KRAS 突变 NSCLC，计划 54 例，未见疗效数字",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 进行中试验壁报 707TiP（目录 id 1251；海报展示 2026-12-04 17:15–18:15）。讲者 Fangqi Li（Shanghai, China）。单臂多中心 II 期：sac-TMT 联合塔吉妥单抗（tagitanlimab），一线治疗 KRAS 突变晚期 NSCLC；须无 EGFR、ALK、ROS1 等其他驱动基因改变，既往未接受系统治疗。给药：sac-TMT 4 mg/kg + tagitanlimab 900 mg，每 2 周第 1 天静脉给药；塔吉妥单抗最多 24 个月。主要终点研究者 ORR。Simon 两阶段（单侧 α=0.05，效能 80%）：第一阶段 15 例，缓解 ≤7 例则因无效停止；否则扩至共 48 例，缓解 ≥28 例视为有前景。按 10% 脱落，计划总入组 54 例。登记号 ChiCTR2600126215，原文本次未打开。摘要未见本试验的疗效数字。背景中「历史 ORR 约 46%、假设联合方案 65%」以及 KRAS 突变发生率 25–30%，是设计假设或文献引述，不是本试验读出。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方摘要 707TiP（目录 id 1251；2026-11-30 打开正文；ChiCTR 原文未打开）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/1251",
+            "grade": "一手"
           }
         ]
       }
@@ -3809,8 +3969,8 @@
       "1240O",
       "DUBHE-C-301"
     ],
-    "updated": "2026-11-11",
-    "status": "一线宫颈癌补充申请已于 2026-05 获 CDE 受理。NSCLC、鼻咽癌、局限期小细胞肺癌等 III 期进行中。齐鲁 2026-11-10 稿称两项三阴性乳腺癌 II 期将在 SABCS 2026-12-10 报告，完整数据将于大会期间发布，尚无读出。",
+    "updated": "2026-11-30",
+    "status": "一线宫颈癌补充申请已于 2026-05 获 CDE 受理。NSCLC、鼻咽癌、局限期小细胞肺癌等 III 期进行中。齐鲁 2026-11-10 稿称两项三阴性乳腺癌 II 期将在 SABCS 2026-12-10 报告，完整数据将于大会期间发布，尚无读出。 ESMO Asia Congress 2026 官方摘要 486P 为局部晚期宫颈癌新辅助探索（ChiCTR2500105737）：16 例入组，13 例完成 3 个周期并手术，pCR 38.5%，ORR 100%；摘要写试验仍在入组和随访。登记页本次未打开。",
     "summary": "QL1706 是 MabPair 形式的 PD-1 加 CTLA-4 组合抗体，不是双抗分子，但在宫颈癌一线和二线与卡度尼利正面竞争。一线 III 期的总生存数字，第 3 期周报曾只见到二手报道并标为未核实；后来用齐鲁制药 2026-10-27 新闻（披露 ESMO 2026 口头报告）补上对照、中位值和风险比，属于核实升级，不是数字打架。",
     "timeline": [
       {
@@ -3880,6 +4040,21 @@
             "label": "齐鲁制药官网新闻（2026-11-10）",
             "grade": "一手",
             "url": "https://www.qilu-pharma.com/news_details/737.html"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "ESMO Asia 2026 486P：QL1706 联合化疗新辅助局部晚期宫颈癌，13 例手术者 pCR 38.5%，ORR 100%",
+        "grades": [
+          "一手"
+        ],
+        "body": "ESMO Asia Congress 2026 壁报 486P（目录 id 2368；海报展示 2026-12-04 17:15–18:15）。官方卡片 Speakers 为 Jing Zhu（Hefei, China），Authors 首位为 Ying Zhou（Hefei, China），此处按卡片并列，不猜哪一位才是现场报告人。方案：新辅助 QL1706（iparomlimab and tuvonralimab，摘要写 MabPair® of anti-PD-1 and anti-CTLA-4）联合化疗，用于局部晚期宫颈癌（LACC）。登记号 ChiCTR2500105737。法人为 The First Affiliated Hospital of USTC；资助写 Has not received any funding。第 1 周期仅紫杉醇 135 mg/m² + 顺铂 75 mg/m²；第 2、3 周期加 QL1706 5 mg/kg，均为每 3 周。其后 4 周内行根治性子宫切除 + 盆腔淋巴结清扫。主要终点 pCR。ChiCTR 登记原文本次未打开。\n\n2025 年 7 月至 2026 年 7 月入组 16 例。中位年龄 57 岁（31–69）。分期：IB3 4 例（25.0%），IIA2 7 例（43.7%），IIB 3 例（18.8%），IIIC1r 2 例（12.5%）。其中 13 例完成 3 个新辅助周期并接受根治手术。pCR 38.5%（95% CI 13.9%–68.4%），ORR 100%。中位肿瘤退缩 62.5%（31.6%–100%），含 4 例完全缓解、9 例部分缓解。术后风险分层：低危 8 例、中危 1 例、高危 4 例。安全性原文照录：any-grade TRAE 发生在 13 pts（76.5%），grade ≥3 TRAE 5 例（31.2%）。若分母按入组 16 例，5/16 与 31.2% 相符，但 13/16 与 76.5% 对不上；此处不自行改数字。常见不良事件：贫血 31.2%，骨髓抑制 18.8%，呕吐 12.5%。无剂量下调、无治疗中止、无 3 级及以上手术并发症、无死亡。摘要写试验仍在入组和随访。这不是已获批适应症的新注册性读出，也不是对本站已记录的 DUBHE-C-301 一线 III 期的更新。",
+        "sources": [
+          {
+            "label": "ESMO Asia Congress 2026 官方摘要 486P（目录 id 2368；2026-11-30 打开正文）",
+            "url": "https://cslide.ctimeetingtech.com/asia2026/attendee/confcal/print/presentation/2368",
+            "grade": "一手"
           }
         ]
       }

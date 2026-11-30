@@ -101,6 +101,12 @@
                 "ql1706",
                 "volrustomig"
               ]
+            },
+            {
+              "title": "其他已核临床",
+              "slugs": [
+                "cadonilimab"
+              ]
             }
           ]
         },
@@ -210,6 +216,16 @@
         },
         {
           "slug": "rc148"
+        }
+      ],
+      "lookups": [
+        {
+          "id": "cvl006-241ro",
+          "title": "ESMO Asia 2026 241RO：CVL006（PD-L1/VEGF 双抗）",
+          "kicker": "备查",
+          "body": "官方标题：Phase I/II study of CVL006, a novel anti-PD-L1/VEGF bispecific antibody in combination with chemotherapy, ADCs targeted therapy for patients with advanced solid tumors。讲者 L. Zhang（中山大学肿瘤防治中心）。场次：Rapid Oral session: Developmental therapeutics and precision medicine，Hall 407，2026-12-06 10:45–10:50。截至 2026-11-30，摘要正文未见，因此没有可写的分期细节、对照、入组、疗效或安全性数字。正文打开后再补。本站暂无专页。",
+          "url": "https://cpaper.ctimeetingtech.com/downloads/asia2026/final_programme_asia2026.pdf",
+          "source_label": "ESMO Asia Congress 2026 官方 Final Programme"
         }
       ]
     },
