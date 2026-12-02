@@ -24,7 +24,7 @@
       "PDUFA",
       "HARMONi"
     ],
-    "updated": "2026-11-30",
+    "updated": "2026-12-02",
     "status": "FDA 于 2026-11-13 就 BLA 761524 发出完整回复函。Summit 于 2026-11-15 宣布收到该函。函件认定不能按现有形式批准：93% 的 PFS 事件（257/275）发生在中国入组患者，最终 OS 无统计学显著改善；FDA 要求提交一项符合 ICH E17 的新的多区域临床试验。完整回复函原文已由 FDA / openFDA 公开。一年内须重新提交或按 21 CFR 601.3(b) 采取其他行动，否则可视为撤回申请。",
     "summary": "依沃西（AK112 / ivonescimab / SMT112，商品名依达方）递交美国上市的依据，是 Summit 申办的全球 III 期 HARMONi，不是中国的 HARMONi-A，也不是一线头对头 K药的适应症。PFS 显著；主分析 OS 未达显著。FDA 此前书面指出，该适应症获批需要统计学显著的 OS，本研究的 PFS 可能不足以支持上市；之后几次 OS 更新给出的是名义 p 值，不能替代预设检验。Summit 于 2026-11-15 宣布收到完整回复函。函件日期为 2026-11-13，申请号 BLA 761524，原文已由 FDA / openFDA 公开。函中写明 93% 的 PFS 事件（257/275）发生在中国入组患者，并要求做符合 ICH E17 的新的多区域临床试验。已上站的 HARMONi 中位值、HR 和 p 值仍以本条目此前时间线为准，不因函中的定性表述改写。",
     "timeline": [
@@ -212,6 +212,37 @@
             "url": "https://api.fda.gov/transparency/crl.json"
           }
         ]
+      },
+      {
+        "date": "2026-12-01",
+        "title": "HealthCONx 与花旗大会口头回顾全球 HARMONi 已公布的 p 值（不是风险比）",
+        "grades": [
+          "一手",
+          "二手"
+        ],
+        "body": "Summit 于 2026-11-30 13:20 美东的 HealthCONx，以及 2026-12-01 09:40 美东（北京时间 22:40）的花旗大会上，董事长兼联席首席执行官 Bob Duggan 都口头说出了 0.057、0.0332、0.0151 这三个小数。两场英文转写都没有把它们称作风险比或 p 值。花旗会上的原话是：“But we had a 0.057 with four months of immaturity built into the trial. As soon as it dropped down to two months of immaturity, we had a 0.0332, and we eliminated that. We had a 0.0151.” HealthCONx 上也说出了同一组数字。花旗会的 StockAnalysis 转写没有按讲者分轮；这段是在主持人把问题交给鲍勃之后。这不是新的读出。\n\n按公司已公布的全球 HARMONi 总生存期分析（见本条目既有时间线，不因本场口头改写）：主分析（数据截止 2025-04）是总生存期风险比 0.79（95% CI: 0.62–1.01；p=0.057），统计计划要求 p=0.0448 才算显著，故主分析未达到统计学显著；更长期随访是风险比 0.78（95% CI: 0.62–0.98；名义 p=0.0332）；2026-06 数据截止的意向性治疗人群是风险比 0.76（95% CI: 0.61–0.95；名义 p=0.0151）。因此这三个小数是已经公布过的 p 值 / 名义 p 值，不是风险比。后两次是名义 p 值，不能写成主要终点已经正式达到统计学显著。\n\n花旗会上，首席研发战略官 Allen Yang 口头说，读出当时 “we missed OS, but just barely”；随后又说，若看后续分析，“we had already spent all our alpha. The OS is positive.” 花旗会 StockAnalysis 转写未分轮；另一份带讲者标签的二手转写将这段标为 Allen。这是会上口头评价。后续分析的 p 值是名义 p 值，alpha 当时已经用完，不能据此把主分析改写成已经正式显著，也不能用本场转写改写本条目已核的完整回复函。不要把主持人口中的「事后分析达到了 p 值」写成公司已确认的统计结论。本场没有新的总生存期数字。\n\n鲍勃把这些数字和「四个月 / 两个月不成熟」绑在一起，与新闻稿里西方患者随访时间的官方表述不是同一套用词，分列，不互相套用。",
+        "sources": [
+          {
+            "label": "公司 IR 花旗会活动页（页上写 December 1, 2026 9:40 AM ET；用来确认场次和开始时间）",
+            "url": "https://smmttx.com/investors/summit-presentations/events/event-details/2026/Summit-Therapeutics-Presents-at-Citi-Healthcare-Conference/default.aspx",
+            "grade": "一手"
+          },
+          {
+            "label": "公司 IR HealthCONx / Evercore 活动页（页上写 November 30, 2026 1:20 PM ET；用来确认场次和开始时间）",
+            "url": "https://smmttx.com/investors/summit-presentations/events/event-details/2026/Summit-Therapeutics-Presents-at-Evercore-Healthcare-Conference/default.aspx",
+            "grade": "一手"
+          },
+          {
+            "label": "花旗会 StockAnalysis 转写（不是公司书面逐字稿，且该场转写未分轮）",
+            "url": "https://stockanalysis.com/stocks/smmt/transcripts/822062-citi-2026-global-healthcare-conference/",
+            "grade": "二手"
+          },
+          {
+            "label": "HealthCONx StockAnalysis 转写（不是公司书面逐字稿）",
+            "url": "https://stockanalysis.com/stocks/smmt/transcripts/817773-9th-annual-evercore-isi-healthconx-conference/",
+            "grade": "二手"
+          }
+        ]
       }
     ],
     "impact": {
@@ -219,7 +250,8 @@
       "attribution": "研究组判断（2026-11-26 据 FDA / openFDA 完整回复函原文续核；Summit 11-15 新闻稿与函件日期、函件要点并列，不合成一套叙述）"
     },
     "grades_present": [
-      "一手"
+      "一手",
+      "二手"
     ],
     "clinical_context": "临床问题与 HARMONi-A 同一适应症（EGFR-TKI 之后的非鳞 NSCLC），但是独立的全球研究，结果不能互相替代。背景段的临床逻辑与[HARMONi-A](../entries/harmoni-a.html)相同。监管结论以本条目已核材料为准，李子明访谈里的口头生存印象不能写进 FDA 审评叙述。这种病在诊室里的路径，见[疾病：肺癌](../diseases/lung.html)。"
   },
@@ -595,6 +627,27 @@
           {
             "label": "公司 Webcast 官方实时字幕（Q4 活动 692900104；字幕清单 Last-Modified 2026-11-30 13:55:51 UTC。实时字幕，不是书面稿，只作对照）",
             "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "HealthCONx 会上口头补充：对照臂 6.4 个月与 KEYNOTE-407、已看到期中 OS、技术上可申报但先问监管",
+        "grades": [
+          "一手",
+          "二手"
+        ],
+        "body": "Summit 于 2026-11-30 13:20 美东（北京时间 12-01 02:20）在第 9 届 Evercore ISI HealthCONx 作会议讲话；公司 IR 活动名是 Evercore Healthcare Conference。这与同日 08:00 美东的公司更新电话会不是同一场。公司网播入口需要登记，本次未能取得可下载的官方音频、视频或书面逐字稿。以下口头内容以 StockAnalysis 第三方转写为主。这不是另一次临床读出，也不改写同日新闻稿、上午电话会或 12-01 的 8-K。\n\n首席商务与战略官 Dave Gancarz 口头说，这是鳞状非小细胞肺癌一线对照帕博利珠单抗联合化疗、并显示出统计学显著且具有临床意义获益的首项 III 期；无进展生存期延长四个月，基数是 6.4 个月。他还说：“the 6.4-month base is exactly the median that KEYTRUDA showed in the pivotal KEYNOTE-407 study.” 并称，正如 Maky 上午说过的，本组含帕博利珠单抗的对照臂在疗效和安全性上符合其关键研究。本场转写没有说出依沃西组的 10.4 个月。不能把上午电话会或 12-01 8-K 里的 10.4 写进本场，也不能把第三方社论按 6.4 加四个月推出来的数字当成会上口头。他把 6.4 个月说成与 KEYNOTE-407 中位数相同，这是会上口头评价，不是本场新的对照读出，也不把 6.4 改写成对 KEYNOTE-407 的再现结论。\n\n问答中，有分析师问公司是否仍对总生存期设盲、是否只是独立数据监查委员会告知有趋势。首席研发战略官 Allen Yang 说：“No, since this was the final PFS, we saw both the final PFS and we saw the interim OS.” 本场仍然没有公布总生存期数字。这与同日上午电话会上 Dave Gancarz 说的 “This is final PFS, interim OS.” 分列，不要互相覆盖。\n\n同一段问答里，Allen Yang 还说，这是双主要终点研究，无进展生存期已清楚达到；“You could file technically, right? But I think the discussion we want to have with the agency is, should we file?” 这是会上口头，不是已经决定申报，也不是已经提交补充申请。\n\n被问到 2027 年上半年是否会有 HARMONi-3 总生存期更新时，Allen Yang 说会先与监管沟通，没有重申这一时间表。被问到非鳞队列时，主持人把「预计明年上半年读出」写在问句里；公司本场没有把非鳞读出时间说成已经确认。不要把第三方转写页上的短摘要写成公司确认。\n\n本场主持人以「延长 30%」概括无进展生存期结果，不是公司口径，也不与上午电话会的「62% plus」混写成同一句话。",
+        "sources": [
+          {
+            "label": "公司 IR 活动页（页上写 November 30, 2026 1:20 PM ET；用来确认场次和开始时间，不是逐字稿）",
+            "url": "https://smmttx.com/investors/summit-presentations/events/event-details/2026/Summit-Therapeutics-Presents-at-Evercore-Healthcare-Conference/default.aspx",
+            "grade": "一手"
+          },
+          {
+            "label": "StockAnalysis 转写（不是公司书面逐字稿）",
+            "url": "https://stockanalysis.com/stocks/smmt/transcripts/817773-9th-annual-evercore-isi-healthconx-conference/",
+            "grade": "二手"
           }
         ]
       },
