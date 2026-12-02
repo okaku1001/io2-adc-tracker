@@ -1066,6 +1066,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
     summary_body, summary_notes = split_corrections(
         entry.get("summary", ""), str(entry.get("updated") or "")[:4]
     )
+    verified_html = render_verified_numbers(entry)
     body = f"""<article class="entry-layout">
   <header class="entry-header">
     <p class="kicker">{html.escape(entry.get('kicker', '临床条目'))}</p>
@@ -1073,6 +1074,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
     <p class="lede muted">{md_inline(entry.get('subtitle', ''))}</p>
     <div class="card-foot">{companies}{drugs}{inds}{''.join(labels)}</div>
   </header>
+  {verified_html}
   {status_html}
   <section class="summary">{md_blocks(summary_body)}{render_corrections(summary_notes)}</section>
   {render_clinical_context(entry)}
@@ -1261,26 +1263,11 @@ def daily_page(day, entries_by_slug, site, layout=None):
     return page(fmt_date(day["date"]), "../", "daily", site, body, body_class="page-daily")
 
 
-def daily_index(dailies, site):
-    cards = []
-    for d in dailies:
-        n = len(d.get("items", []))
-        cls = "has" if n else ""
-        label = f"{n} 条" if n else "无重大新增"
-        cards.append(
-            f'<a class="{cls}" href="{d["date"]}.html"><strong>{d["date"]}</strong><span class="n">{html.escape(label)}</span></a>'
-        )
-    body = f"""<header class="hero">
-  <h1>每日动态</h1>
-  <p class="lede">每天只作索引，详情在对应条目里按时间线更新。安静的日子也会记下：查过、没有新的监管决定或 III 期读出。</p>
-</header>
-<div class="cal">{''.join(cards)}</div>
-"""
-    return page("每日动态", "../", "daily", site, body, body_class="page-daily-index")
 
-
-def home(entries, dailies, site, layout=None):
+def render_upcoming_track(site: dict, prefix: str) -> str:
     upcoming = site.get("upcoming", [])
+    if not upcoming:
+        return ""
 
     def rail_lis(items, passed: bool) -> str:
         bits = []
@@ -1289,7 +1276,7 @@ def home(entries, dailies, site, layout=None):
             title = html.escape(u.get("title", ""))
             slug = u.get("slug")
             if slug:
-                title_html = f'<a class="rail-title" href="{html.escape(entry_url(slug, ""))}">{title}</a>'
+                title_html = f'<a class="rail-title" href="{html.escape(entry_url(slug, prefix))}">{title}</a>'
             else:
                 title_html = f'<p class="rail-title">{title}</p>'
             bits.append(
@@ -1302,11 +1289,53 @@ def home(entries, dailies, site, layout=None):
 
     future = [u for u in upcoming if not u.get("passed")]
     past = [u for u in upcoming if u.get("passed")]
+    rail_items = rail_lis(future, False) + rail_lis(past, True)
+    if not rail_items:
+        return ""
+    return f"""<aside class="upcoming-track" id="upcoming" aria-labelledby="upcoming-h">
+  <div class="section-h is-quiet"><h2 id="upcoming-h">即将到来</h2></div>
+  <ul class="date-rail">{rail_items}</ul>
+</aside>"""
 
+
+def render_verified_numbers(entry: dict) -> str:
+    block = entry.get("verified_numbers") or {}
+    title = (block.get("title") or "").strip()
+    body = (block.get("body") or "").strip()
+    if not title and not body:
+        return ""
+    heading = html.escape(title or "先看这些已经核实的数字")
+    return f"""<section class="verified-numbers" aria-labelledby="verified-numbers-h">
+  <h2 id="verified-numbers-h">{heading}</h2>
+  {md_blocks(body)}
+</section>"""
+
+
+def daily_index(dailies, site):
+    cards = []
+    for d in dailies:
+        n = len(d.get("items", []))
+        cls = "has" if n else ""
+        label = f"{n} 条" if n else "无重大新增"
+        cards.append(
+            f'<a class="{cls}" href="{d["date"]}.html"><strong>{d["date"]}</strong><span class="n">{html.escape(label)}</span></a>'
+        )
+    up_block = render_upcoming_track(site, "../")
+    body = f"""<header class="hero">
+  <h1>每日动态</h1>
+  <p class="lede">每天只作索引，详情在对应条目里按时间线更新。安静的日子也会记下：查过、没有新的监管决定或 III 期读出。</p>
+</header>
+<div class="cal">{''.join(cards)}</div>
+{up_block}
+"""
+    return page("每日动态", "../", "daily", site, body, body_class="page-daily-index")
+
+
+def home(entries, dailies, site, layout=None):
     by_slug_home = {e["slug"]: e for e in entries}
     recent_items = []
     latest_with_items = next((d for d in dailies if d.get("items")), None)
-    # Show the newest day in full so the group filter can be used; then fill from older days.
+    # Same selection as before: newest daily with items supplies the lead.
     cap = max(8, len((latest_with_items or {}).get("items") or []))
     for d in dailies:
         for it in d.get("items", []):
@@ -1317,7 +1346,6 @@ def home(entries, dailies, site, layout=None):
                     "headline": it.get("headline", ""),
                     "blurb": it.get("blurb", ""),
                     "group": item_group(it, by_slug_home),
-                    "open_label": "打开该条目" if it.get("entry") else "查看备查位置",
                 }
             )
             if len(recent_items) >= cap:
@@ -1326,68 +1354,55 @@ def home(entries, dailies, site, layout=None):
             break
 
     lead_html = ""
-    list_html = ""
     if recent_items:
         lead = recent_items[0]
         blurb = lead.get("blurb") or ""
         blurb_html = f'<p class="lead-blurb">{typographic_html(blurb)}</p>' if blurb else ""
-        lead_html = f"""<a class="lead" data-feed-item data-group="{html.escape(lead.get('group') or '')}" href="{html.escape(lead['href'])}">
+        lead_html = f"""<a class="lead" href="{html.escape(lead['href'])}">
   <p class="lead-date">{html.escape(lead['date'])}</p>
   <h3 class="lead-title">{lock_tokens(lead.get("headline") or "")}</h3>
   {blurb_html}
 </a>"""
-        rest = []
-        for it in recent_items[1:]:
-            extra = f'<p class="story-blurb">{html.escape(it["blurb"])}</p>' if it.get("blurb") else ""
-            rest.append(
-                f"""<li data-feed-item data-group="{html.escape(it.get('group') or '')}">
-  <a class="story-item" href="{html.escape(it['href'])}">
-    <time datetime="{html.escape(it['date'])}">{html.escape(it['date'])}</time>
-    <span class="story-title">{html.escape(it['headline'])}</span>
-    {extra}
-  </a>
-</li>"""
-            )
-        if rest:
-            list_html = f'<ul class="story-list">{"".join(rest)}</ul>'
 
-    news_block = ""
-    list_block = ""
-    if lead_html or list_html:
-        brief_link = ""
-        if dailies and (dailies[0].get("items") or []):
-            brief_link = '<a class="briefing-entry" href="briefing.html">今日简报</a>'
-        filt = render_group_filter_bar(layout or {})
-        empty = '<p id="feed-filter-empty" class="empty-note hidden">没有符合筛选的动态。</p>'
-        news_block = f"""<section class="briefing-news" aria-labelledby="recent-h">
+    brief_link = ""
+    if dailies and (dailies[0].get("items") or []):
+        brief_link = '<a class="briefing-entry" href="briefing.html">今日简报</a>'
+    news_block = f"""<section class="briefing-news" aria-labelledby="recent-h">
   <div class="section-h">
-    <h2 id="recent-h">最近动态</h2>
+    <h2 id="recent-h">最近新了什么</h2>
     <p class="section-links">{brief_link}<a href="daily/index.html">全部日期</a></p>
   </div>
-  {filt}
   {lead_html}
-  {empty}
 </section>"""
-    list_block = f'<div class="briefing-list">{list_html}</div>' if list_html else ""
 
-    rail_items = rail_lis(future, False) + rail_lis(past, True)
-    up_block = ""
-    if rail_items:
-        up_block = f"""<aside class="upcoming-track" aria-labelledby="upcoming-h">
-  <div class="section-h is-quiet"><h2 id="upcoming-h">即将到来</h2></div>
-  <ul class="date-rail">{rail_items}</ul>
-</aside>"""
+    doors_block = """<section class="home-doors" aria-labelledby="doors-h">
+  <div class="section-h">
+    <h2 id="doors-h">从哪几扇门进</h2>
+  </div>
+  <ul class="door-rows">
+    <li>
+      <h3>按品种</h3>
+      <p><a href="entries/ivonescimab-china.html">依沃西</a><a href="entries/cadonilimab.html">卡度尼利</a><a href="pipeline.html">其他康方品种</a></p>
+    </li>
+    <li>
+      <h3>按疾病</h3>
+      <p><a href="diseases/lung.html">肺癌</a><a href="diseases/index.html">其他疾病</a></p>
+    </li>
+    <li>
+      <h3>按竞争</h3>
+      <p><a href="pipeline.html#competitors">PD-1/VEGF</a></p>
+    </li>
+  </ul>
+</section>"""
 
-    layout = layout or {}
-    situation_block = render_situation_board(layout, entries, "")
-
-    banner = site.get("banner") or {}
-    banner_html = ""
-    if banner.get("title"):
-        banner_html = f"""<aside class="banner">
-  <strong>{html.escape(banner['title'])}</strong>
-  <p>{html.escape(banner.get('text', ''))}</p>
-</aside>"""
+    more_block = """<nav class="home-more" aria-label="第二层入口">
+  <ul>
+    <li><a href="daily/index.html">每日动态</a></li>
+    <li><a href="pipeline.html#policy">政策</a></li>
+    <li><a href="daily/index.html#upcoming">即将到来</a></li>
+    <li><a href="entries/index.html">筛选全部条目</a></li>
+  </ul>
+</nav>"""
 
     body = f"""<header class="masthead">
   <h1>{html.escape(site['title'])}</h1>
@@ -1396,25 +1411,11 @@ def home(entries, dailies, site, layout=None):
 </header>
 <div class="home-board">
 {news_block}
-{situation_block}
-{list_block}
-{banner_html}
-<section class="disease-entry" aria-labelledby="disease-entry-h">
-  <div class="section-h is-quiet">
-    <h2 id="disease-entry-h"><a href="diseases/index.html">疾病</a></h2>
-  </div>
-  <p class="disease-entry-lede">条目讲的是已核的管线更新。这里把访谈里已经讲清楚的适应症路径写下来，接到对应条目。</p>
-  <ul class="disease-entry-list">
-    <li><a href="diseases/lung.html">肺癌</a></li>
-    <li><a href="diseases/gastric.html">胃癌</a></li>
-    <li><a href="diseases/lupus.html">红斑狼疮</a></li>
-  </ul>
-</section>
-{up_block}
+{doors_block}
+{more_block}
 </div>
 """
     return page(site["title"], "", "home", site, body, body_class="page-home")
-
 
 
 def pipeline_page(entries, site, layout=None):

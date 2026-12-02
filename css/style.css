@@ -239,17 +239,11 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 
 .home-board {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(22rem, 1fr);
-  grid-template-areas:
-    "news situation"
-    "list situation"
-    "banner situation"
-    "diseases diseases"
-    "track track";
-  column-gap: 2.4rem;
-  row-gap: 1.4rem;
-  align-items: start;
+  display: block;
+  max-width: 42rem;
+}
+.home-board > * + * {
+  margin-top: 1.6rem;
 }
 .briefing-news { grid-area: news; min-width: 0; }
 .briefing-list { grid-area: list; min-width: 0; }
@@ -616,6 +610,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   grid-template-columns: minmax(0, 1fr);
   grid-template-areas:
     "header"
+    "verified"
     "status"
     "summary"
     "clinical"
@@ -629,6 +624,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   margin: 0 auto;
 }
 .entry-header { grid-area: header; margin: 0 0 1.15rem; }
+.verified-numbers { grid-area: verified; }
 .status-box { grid-area: status; }
 .entry-layout > .summary { grid-area: summary; }
 .clinical-context { grid-area: clinical; }
@@ -672,6 +668,29 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   line-height: 1.75;
   overflow-wrap: break-word;
 }
+
+.verified-numbers {
+  margin: 0 0 1.45rem;
+  padding: 0.9rem 1rem 1rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.verified-numbers h2 {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 650;
+  margin: 0 0 0.55rem;
+  color: var(--ink);
+}
+.verified-numbers p {
+  margin: 0 0 0.85rem;
+  font-size: 1.02rem;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+.verified-numbers p:last-child { margin-bottom: 0; }
 
 .summary {
   font-size: 1.125rem;
@@ -928,6 +947,7 @@ table.data th { background: var(--chip); font-weight: 600; }
     column-gap: 2.4rem;
     grid-template-areas:
       "header toc"
+      "verified toc"
       "status toc"
       "summary toc"
       "clinical toc"
@@ -950,19 +970,6 @@ table.data th { background: var(--chip); font-weight: 600; }
   .toc a { min-height: 0; padding: 0.4rem 0; }
 }
 
-@media (max-width: 899px) {
-  .home-board {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "news"
-      "situation"
-      "list"
-      "banner"
-      "diseases"
-      "track";
-    row-gap: 1.5rem;
-  }
-}
 
 @media (max-width: 880px) {
   .nav-toggle { display: inline-flex; }
@@ -1664,6 +1671,79 @@ table.data th { background: var(--chip); font-weight: 600; }
   font-size: 0.98rem;
 }
 .disease-entry-list a:hover { color: var(--accent); }
+
+.door-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.door-rows > li {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 0.35rem 1.2rem;
+  align-items: baseline;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.door-rows h3 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 650;
+  color: var(--ink-soft);
+}
+.door-rows p {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.15rem;
+}
+.door-rows a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 650;
+}
+.door-rows a:hover { color: var(--accent); }
+.door-rows a:visited { color: var(--visited); }
+.door-rows a:visited:hover { color: var(--accent); }
+
+.home-more {
+  margin-top: 1.8rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--line);
+}
+.home-more ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.15rem;
+}
+.home-more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+.home-more a:hover { color: var(--accent); }
+
+.page-daily-index .upcoming-track {
+  margin-top: 2rem;
+}
+
+@media (max-width: 599px) {
+  .door-rows > li {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+    padding: 0.75rem 0;
+  }
+}
 
 @media (max-width: 699px) {
   .situation-grid { grid-template-columns: 1fr; }
