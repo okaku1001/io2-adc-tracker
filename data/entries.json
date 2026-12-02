@@ -3235,7 +3235,7 @@
         "grades": [
           "一手"
         ],
-        "body": "BioNTech Exhibit 99.1，日期 May 30, 2026。稿中写，这些数据当日作为 2026 年 ASCO 年会快速口头报告（摘要 8513）公布。数据截止 April 13, 2026；40 例可评估，中位随访 9.0 个月；非鳞 cORR 57.1%，鳞癌 cORR 68.4%，DCR 100%。公司稿未写鳞癌 68.4% 的分母，这里不补写成 19 例。Grade ≥3 TRAE 为 48.8% 的患者，与 pumitamig 相关 23.3%，导致停药 4 例（9.3%），出血 9 例（20.9%）。这是全体患者的安全性口径，不是鳞癌亚组。按 4 例（9.3%）反推，安全性分母为 43（自算；公司稿未写 N=43）。同稿原句：“Based on the totality of the data, a pumitamig 1500 mg flat dose Q3W plus chemotherapy was selected for further evaluation in the Phase 3 part.” 按公司原意：根据当时数据总体，选定 pumitamig 1500 mg 固定剂量每三周一次联合化疗，在 III 期部分继续评估。这是当时的选定，不是已经实施，也不是稿中写明为唯一的 III 期剂量。该句只见于本份 2026-05-30 Exhibit 99.1。与官方摘要 8513（数据截止 2025-11-21；II 期为 1400 mg 或 2000 mg）两套截止日并列，不相互覆盖。",
+        "body": "BioNTech Exhibit 99.1，日期 May 30, 2026。稿中写，这些数据当日作为 2026 年 ASCO 年会快速口头报告（摘要 8513）公布。数据截止 April 13, 2026；40 例可评估，中位随访 9.0 个月；非鳞 cORR 57.1%，鳞癌 cORR 68.4%，DCR 100%。公司稿未写鳞癌 68.4% 的分母，这里不补写成 19 例。3 级及以上治疗相关不良事件为 48.8% 的患者，与 pumitamig 相关 23.3%，导致停药 4 例（9.3%），出血 9 例（20.9%）。这是全体患者的安全性口径，不是鳞癌亚组。按 4 例（9.3%）反推，安全性分母为 43（自算；公司稿未写 N=43）。同稿原句：“Based on the totality of the data, a pumitamig 1500 mg flat dose Q3W plus chemotherapy was selected for further evaluation in the Phase 3 part.” 按公司原意：根据当时数据总体，选定 pumitamig 1500 mg 固定剂量每三周一次联合化疗，在 III 期部分继续评估。这是当时的选定，不是已经实施，也不是稿中写明为唯一的 III 期剂量。该句只见于本份 2026-05-30 Exhibit 99.1。与官方摘要 8513（数据截止 2025-11-21；II 期为 1400 mg 或 2000 mg）两套截止日并列，不相互覆盖。",
         "sources": [
           {
             "label": "BioNTech Exhibit 99.1（2026-05-30）",
