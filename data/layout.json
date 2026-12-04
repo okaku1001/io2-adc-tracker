@@ -2,9 +2,9 @@
   "nav_label": "管线与竞争",
   "page_title": "管线与竞争",
   "home_section_title": "管线与竞争",
-  "intro": "按品种一一排开看已核现状；合作、联用与竞争对手写在对应品种里面。覆盖仍在按已核材料补全，不表示已经穷尽。",
-  "home_intro": "按品种查阅现状和已挂上的相关条目。完整分组见管线与竞争页。",
-  "guide_how": "先点品种。合作、联用与竞争对手收在对应品种里面。默认收起，避免一条长卷往下拉。",
+  "intro": "按品种排开看已核现状；点开品种看合作、联用与竞争对手。默认收起。",
+  "home_intro": "按品种查阅；完整分组见管线与竞争页。",
+  "guide_how": "",
   "group_labels": {
     "ivo": "依沃西",
     "cado": "卡度尼利",
@@ -28,7 +28,11 @@
     {
       "id": "product-ivonescimab",
       "title": "依沃西",
-      "alias_ids": ["approved", "partners", "competitors"],
+      "alias_ids": [
+        "approved",
+        "partners",
+        "competitors"
+      ],
       "items": [
         {
           "slug": "ivonescimab-china",
@@ -191,7 +195,9 @@
       "id": "other-products",
       "title": "其他管线",
       "unwrap": true,
-      "alias_ids": ["in-development"],
+      "alias_ids": [
+        "in-development"
+      ],
       "items": [
         {
           "slug": "penpulimab"

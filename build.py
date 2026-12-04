@@ -1209,7 +1209,7 @@ def entries_index(entries, site, layout=None):
     total = len(cards)
     body = f"""<header class="hero">
   <h1>条目</h1>
-  <p class="lede">按药、试验或事件线组织。同一条线的新旧进展写在同一页，按时间往下读。按品种看竞争关系，请走「管线与竞争」。</p>
+  <p class="lede">按药、试验或事件线组织。同一条线的新旧进展写在同一页，按时间往下读。</p>
 </header>
 <div class="filters">
   <div class="search-box"><input id="entry-search" type="search" placeholder="搜索药名、试验名、适应症或公司" aria-label="搜索条目"></div>
@@ -1639,9 +1639,8 @@ def home(entries, dailies, site, layout=None):
 def pipeline_page(entries, site, layout=None):
     layout = layout or {}
     title = layout.get("page_title") or "管线与竞争"
-    intro = layout.get("intro") or ""
+    intro = (layout.get("intro") or "").strip()
     intro_html = f'<p class="lede">{html.escape(intro)}</p>' if intro else ""
-    how = layout.get("guide_how") or "先点品种。合作、联用与竞争对手收在对应品种里面。默认收起，避免一条长卷往下拉。"
     disease_block = """<nav class="pipeline-by-disease" aria-label="按疾病看">
   <p class="guide-quiet-label">按疾病看</p>
   <p class="pipeline-disease-links"><a href="diseases/lung.html">肺癌</a><a href="diseases/gastric.html">胃癌</a><a href="diseases/lupus.html">红斑狼疮</a><a href="diseases/index.html">疾病索引</a></p>
@@ -1649,7 +1648,6 @@ def pipeline_page(entries, site, layout=None):
     body = f"""<header class="hero">
   <h1>{html.escape(title)}</h1>
   {intro_html}
-  <p class="lede guide-how">{html.escape(how)}</p>
 </header>
 {disease_block}
 {render_guide(layout, entries, "", compact=False)}
@@ -1661,10 +1659,10 @@ def pipeline_page(entries, site, layout=None):
 def about_page(site):
     body = f"""<header class="hero read">
   <h1>关于本站</h1>
-  <p class="lede">「管线动态」整理生物医药成药、管线与竞品的已核更新。覆盖范围以康方生物已公布的全部成药、管线和平台技术为底盘，再延伸到全球能与之形成竞争或合作的具体管线与药物。影响相关合作或商务发展的政策、交易规则，核实后也会单独成条收入。不把再鼎、亚盛、金斯瑞、百济、信达、恒瑞、君实、荣昌等公司的整条管线无差别并入，也不把与康方不构成竞争或合作的全球公司整线搬进来，只收与康方已公布成药、管线或平台相关的具体品种。本站覆盖仍在按已核材料补全，不表示已经穷尽。</p>
+  <p class="lede">「管线动态」整理生物医药成药、管线与竞品的已核更新。覆盖以康方已公布的成药、管线和平台技术为底盘，再延伸到能与之形成竞争或合作的具体品种；相关政策与交易规则核实后也会单独成条。不把与康方不构成竞争或合作的公司整线搬进来。覆盖仍在按已核材料补全，不表示已经穷尽。</p>
 </header>
 <div class="read">
-  <p>阅读时可先看首页最近一条完整更新，再扫近日短列表和即将到来的日期。整盘按品种排开在「管线与竞争」：依沃西、卡度尼利在前，其他管线一一排开；合作、联用与竞争对手写在对应品种里面。政策与规则单独一块。按疾病看（肺癌、胃癌、红斑狼疮）和全部条目索引，从管线页进入。细节都在原条目的时间线里；全部日期仍可从首页「全部日期」进入每日动态页。</p>
+  <p>阅读顺序：首页看最近一条更新和近日短列表；整盘按品种排在「管线与竞争」。疾病入口与全部条目索引从管线页进入；全部日期从首页「全部日期」进入。细节都在原条目时间线里。</p>
   <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。每日动态页只作索引，指回这些条目。</p>
   <p>数字都带来源和日期。公司或会议上不同时点给出的口径，写成轨迹：哪一天怎么说、后来改成了什么、现在以哪一版为准。没有头对头比较时，不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
   <p>来源分成四类，条目里会看得见：</p>
@@ -1675,7 +1673,7 @@ def about_page(site):
     <li><strong>推论</strong>：写明依据，以及判断来自研究组而非公司原文。</li>
   </ul>
   <p>本站不收录股价、融资细节、持仓或买卖建议，也不把计划中的日期写成已经读出或已经获批。</p>
-  <p>公开站每天约 8:30（北京时间）更新一次，周末也更新。已上线内容若发现错误，会尽快在原条目改正并注明日期和依据。2026-11-16 起曾改为严格每周一更新；11-26 先补上 11-23 未更的一轮，随后恢复日更，并把覆盖基准调整为康方已公布的成药、管线和平台技术，以及与之构成竞争或合作的具体品种。覆盖仍在按已核材料补全，不表示整站已经穷尽。</p>
+  <p>公开站每天约 8:30（北京时间）更新一次，周末也更新。已上线内容若发现错误，会尽快在原条目改正并注明日期和依据。</p>
   <p>{html.escape(site['disclaimer'])}</p>
 </div>
 """

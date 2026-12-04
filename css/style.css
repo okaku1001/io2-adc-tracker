@@ -134,10 +134,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 .brand-text { min-width: 0; }
 .brand-title {
-  font-family: var(--serif);
-  font-weight: 700;
-  font-size: 1.05rem;
-  letter-spacing: 0.02em;
+  font-family: var(--sans);
+  font-weight: 650;
+  font-size: 1.02rem;
+  letter-spacing: -0.01em;
   line-height: 1.2;
   white-space: nowrap;
 }
@@ -219,11 +219,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   font-size: 1.45rem;
 }
 .masthead h1 {
-  font-family: var(--serif);
-  font-size: 1.35rem;
+  font-family: var(--sans);
+  font-size: 1.28rem;
   line-height: 1.3;
   margin: 0 0 0.3rem;
-  font-weight: 700;
+  font-weight: 650;
+  letter-spacing: -0.01em;
 }
 .masthead .lede {
   margin: 0 0 0.45rem;
@@ -238,12 +239,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 .hero h1,
 .brief-header h1 {
-  font-family: var(--serif);
-  font-size: clamp(1.55rem, 3vw, 1.95rem);
-  line-height: 1.3;
-  margin: 0 0 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
+  font-family: var(--sans);
+  font-size: clamp(1.32rem, 2.4vw, 1.5rem);
+  line-height: 1.35;
+  margin: 0 0 0.55rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
 }
 .hero p.lede,
 .brief-header .lede,
@@ -269,7 +270,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   max-width: 42rem;
 }
 .home-board > * + * {
-  margin-top: 2.1rem;
+  margin-top: 1.45rem;
 }
 .briefing-news { grid-area: news; min-width: 0; }
 .briefing-list { grid-area: list; min-width: 0; }
@@ -306,9 +307,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 .section-h h2 {
   font-family: var(--sans);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 650;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.02em;
   margin: 0;
   color: var(--ink);
 }
@@ -318,24 +319,24 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   display: block;
   text-decoration: none;
   color: inherit;
-  padding: 0.65rem 0 1.55rem;
-  margin: 0 0 0.35rem;
+  padding: 0.35rem 0 1.05rem;
+  margin: 0 0 0.15rem;
 }
 .lead-date {
   color: var(--accent);
   font-family: var(--sans);
-  font-size: 0.84rem;
-  font-weight: 650;
-  letter-spacing: 0.08em;
-  margin: 0 0 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.45rem;
 }
 .lead-title {
-  font-family: var(--serif);
-  font-size: clamp(1.72rem, 3.5vw, 2.35rem);
-  line-height: 1.32;
-  margin: 0 0 1rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
+  font-family: var(--sans);
+  font-size: clamp(1.28rem, 2.2vw, 1.45rem);
+  line-height: 1.38;
+  margin: 0 0 0.65rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
   line-break: strict;
   word-break: keep-all;
   overflow-wrap: break-word;
@@ -343,10 +344,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .lead-blurb {
   margin: 0;
   font-family: var(--sans);
-  font-size: 1.08rem;
-  line-height: 1.85;
+  font-size: 0.98rem;
+  line-height: 1.72;
   color: var(--ink);
-  max-width: 36.5rem;
+  max-width: 38rem;
   line-break: strict;
   word-break: keep-all;
   overflow-wrap: break-word;
@@ -366,9 +367,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .briefing-entry:hover { color: var(--accent-2); }
 .nw { white-space: nowrap; }
 @media (max-width: 599px) {
-  .lead { padding: 0.2rem 0 1.1rem; }
-  .lead-title { font-size: clamp(1.48rem, 6.8vw, 1.85rem); margin-bottom: 0.6rem; }
-  .lead-blurb { font-size: 1.06rem; line-height: 1.75; }
+  .lead { padding: 0.15rem 0 0.85rem; }
+  .lead-title { font-size: clamp(1.18rem, 4.6vw, 1.32rem); margin-bottom: 0.5rem; }
+  .lead-blurb { font-size: 0.95rem; line-height: 1.68; }
   .page-home .masthead { margin-bottom: 0.65rem; padding-bottom: 0.5rem; }
   .page-home .masthead h1 { font-size: 1.28rem; margin-bottom: 0.15rem; }
   .page-home .masthead .lede { margin-bottom: 0.25rem; }
@@ -398,10 +399,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .story-list { border-top: 0; }
 .story-item {
   display: grid;
-  grid-template-columns: 6.6rem minmax(0, 1fr);
-  column-gap: 1.15rem;
-  row-gap: 0.2rem;
-  padding: 0.95rem 0;
+  grid-template-columns: 6.2rem minmax(0, 1fr);
+  column-gap: 0.9rem;
+  row-gap: 0.15rem;
+  padding: 0.52rem 0;
   border-bottom: 0;
   box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--line) 70%, transparent);
   text-decoration: none;
@@ -409,17 +410,17 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   min-height: 44px;
 }
 .story-item time {
-  color: var(--accent);
-  font-size: 0.8rem;
-  font-weight: 650;
-  letter-spacing: 0.04em;
-  padding-top: 0.22rem;
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  padding-top: 0.18rem;
 }
 .story-title {
   font-family: var(--sans);
-  font-size: 1.02rem;
-  line-height: 1.45;
-  font-weight: 650;
+  font-size: 0.96rem;
+  line-height: 1.42;
+  font-weight: 600;
 }
 .story-blurb {
   grid-column: 2;
@@ -448,11 +449,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   line-height: 1.45;
 }
 .rail-title {
-  font-family: var(--serif);
-  font-size: 0.98rem;
-  margin: 0 0 0.22rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  margin: 0 0 0.15rem;
   line-height: 1.4;
-  font-weight: 650;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 .rail-detail {
   margin: 0;
@@ -464,11 +466,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .catalog-group { margin: 1.55rem 0 0; }
 .catalog-group:first-of-type { margin-top: 0.35rem; }
 .catalog-group h3 {
-  font-family: var(--serif);
-  font-size: 1.02rem;
+  font-family: var(--sans);
+  font-size: 0.92rem;
   margin: 0 0 0.15rem;
   color: var(--ink-soft);
-  font-weight: 700;
+  font-weight: 650;
+  letter-spacing: -0.01em;
 }
 .catalog-row {
   display: block;
@@ -534,10 +537,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   margin: 0 0 0.35rem;
 }
 .card h3 {
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  margin: 0 0 0.4rem;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
   line-height: 1.35;
+  font-weight: 650;
+  letter-spacing: -0.01em;
 }
 .card p {
   margin: 0;
@@ -677,10 +682,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .entry-updated { grid-area: updated; }
 
 .entry-header h1 {
-  font-family: var(--serif);
-  font-size: clamp(1.65rem, 3.6vw, 2.2rem);
-  line-height: 1.28;
-  margin: 0 0 0.55rem;
+  font-family: var(--sans);
+  font-size: clamp(1.32rem, 2.6vw, 1.55rem);
+  line-height: 1.35;
+  margin: 0 0 0.5rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
 }
 .entry-header .lede {
   margin: 0;
@@ -926,10 +933,12 @@ table.data th { background: var(--chip); font-weight: 600; }
 }
 .day-item:last-of-type { border-bottom: 0; }
 .day-item h2 {
-  font-family: var(--serif);
-  font-size: 1.22rem;
-  margin: 0 0 0.4rem;
-  line-height: 1.35;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+  line-height: 1.4;
+  font-weight: 650;
+  letter-spacing: -0.01em;
 }
 .day-item h2 a { text-decoration: none; color: inherit; }
 .day-item h2 a:hover { color: var(--accent); }
@@ -1400,13 +1409,14 @@ table.data th { background: var(--chip); font-weight: 600; }
 .guide-section { margin: 1.7rem 0 0; min-width: 0; }
 .guide-section:first-of-type { margin-top: 0.15rem; }
 .guide-section > h3 {
-  font-family: var(--serif);
-  font-size: 1.14rem;
+  font-family: var(--sans);
+  font-size: 1.02rem;
   margin: 0 0 0.55rem;
-  font-weight: 700;
+  font-weight: 650;
   color: var(--ink);
   padding-bottom: 0.3rem;
   border-bottom: 1px solid var(--line);
+  letter-spacing: -0.01em;
 }
 
 .guide-hub {
@@ -1463,9 +1473,11 @@ table.data th { background: var(--chip); font-weight: 600; }
   min-width: 0;
 }
 .related > h2 {
-  font-family: var(--serif);
-  font-size: 1.15rem;
+  font-family: var(--sans);
+  font-size: 1.02rem;
   margin: 0 0 0.55rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
 }
 .related h3 {
   font-family: var(--sans);
@@ -1493,8 +1505,8 @@ table.data th { background: var(--chip); font-weight: 600; }
   margin: 0 0 0.1rem;
 }
 .related-title {
-  font-family: var(--serif);
-  font-weight: 650;
+  font-family: var(--sans);
+  font-weight: 600;
   color: var(--ink);
 }
 .related-list a:hover .related-title,
@@ -2000,11 +2012,11 @@ table.data th { background: var(--chip); font-weight: 600; }
   min-width: 0;
   max-width: none;
   display: grid;
-  grid-template-columns: 6.6rem minmax(0, 1fr);
-  column-gap: 1.15rem;
-  row-gap: 0.2rem;
+  grid-template-columns: 6.2rem minmax(0, 1fr);
+  column-gap: 0.9rem;
+  row-gap: 0.12rem;
   align-items: baseline;
-  padding: 0.55rem 0;
+  padding: 0.4rem 0;
   border-right: 0;
   border-bottom: 0;
   box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--line) 70%, transparent);
@@ -2013,15 +2025,17 @@ table.data th { background: var(--chip); font-weight: 600; }
   box-shadow: none;
 }
 .page-home .upcoming-track .when {
-  font-size: 0.8rem;
-  font-weight: 650;
-  letter-spacing: 0.04em;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--ink-soft);
 }
 .page-home .upcoming-track .rail-title {
   font-family: var(--sans);
-  font-size: 1.02rem;
-  font-weight: 650;
-  line-height: 1.45;
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.42;
+  letter-spacing: -0.01em;
 }
 
 @media (max-width: 599px) {
@@ -2094,10 +2108,11 @@ table.data th { background: var(--chip); font-weight: 600; }
   border-bottom: 1px solid var(--line);
 }
 .briefing-bar-title {
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  font-weight: 700;
+  font-family: var(--sans);
+  font-size: 1.02rem;
+  font-weight: 650;
   margin: 0;
+  letter-spacing: -0.01em;
 }
 .briefing-bar .section-links a,
 .briefing-bar .section-links button {
@@ -2130,11 +2145,12 @@ table.data th { background: var(--chip); font-weight: 600; }
   font-weight: 600;
 }
 .briefing-title {
-  font-family: var(--serif);
-  font-size: clamp(1.45rem, 3vw, 2.1rem);
-  line-height: 1.32;
-  margin: 0 0 0.75rem;
-  font-weight: 700;
+  font-family: var(--sans);
+  font-size: clamp(1.25rem, 2.5vw, 1.45rem);
+  line-height: 1.38;
+  margin: 0 0 0.65rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
 }
 .briefing-count,
 .briefing-blurb,
