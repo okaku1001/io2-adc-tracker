@@ -1074,6 +1074,8 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
         entry.get("summary", ""), str(entry.get("updated") or "")[:4]
     )
     verified_html = render_verified_numbers(entry)
+    entry_up_html = render_entry_upcoming(entry, site)
+    up_block = f"  {entry_up_html}\n" if entry_up_html else ""
     body = f"""<article class="entry-layout">
   <header class="entry-header">
     <p class="kicker">{html.escape(entry.get('kicker', '临床条目'))}</p>
@@ -1083,7 +1085,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
   </header>
   {verified_html}
   {status_html}
-  <section class="summary">{md_blocks(summary_body)}{render_corrections(summary_notes)}</section>
+{up_block}  <section class="summary">{md_blocks(summary_body)}{render_corrections(summary_notes)}</section>
   {render_clinical_context(entry)}
   {toc_html}
   <ol class="timeline" id="timeline">
@@ -1214,7 +1216,7 @@ def entries_index(entries, site, layout=None):
 
 
 
-def daily_page(day, entries_by_slug, site, layout=None):
+def daily_page(day, entries_by_slug, site, layout=None, dailies=None):
     layout = layout or {}
     labels = layout_group_labels(layout)
     date = day.get("date") or ""
@@ -1283,14 +1285,18 @@ def daily_page(day, entries_by_slug, site, layout=None):
         filt = render_group_filter_bar(layout, present=present)
         empty = '<p id="feed-filter-empty" class="empty-note hidden">没有符合筛选的动态。</p>'
         content = extra + filt + "".join(sections) + empty
+    day_nav = daily_adjacent_nav(day, dailies or [])
+    # Quiet days are short: one nav is enough. Days with items keep a copy after the content.
+    bottom_nav = day_nav if sections else ""
     body = f"""<article class="brief">
   <header class="brief-header">
     <p class="kicker">每日动态</p>
     <h1>{fmt_date(day['date'])}</h1>
     <p class="lede">{html.escape(day.get('title', ''))}</p>
   </header>
+  {day_nav}
   {content}
-  <p class="brief-back muted"><a href="index.html">全部日期</a></p>
+  {bottom_nav}
 </article>
 """
     return page(fmt_date(day["date"]), "../", "daily", site, body, body_class="page-daily")
@@ -1300,6 +1306,13 @@ def daily_page(day, entries_by_slug, site, layout=None):
 def _upcoming_iso_date(when: str):
     m = re.match(r"(\d{4}-\d{2}-\d{2})", when or "")
     return m.group(1) if m else ""
+
+
+def upcoming_item_passed(u: dict, as_of: str) -> bool:
+    if u.get("passed"):
+        return True
+    iso = _upcoming_iso_date(u.get("when", ""))
+    return bool(iso and as_of and iso < as_of)
 
 
 def render_upcoming_track(
@@ -1317,10 +1330,7 @@ def render_upcoming_track(
     as_of = site.get("source_as_of") or ""
 
     def item_passed(u: dict) -> bool:
-        if u.get("passed"):
-            return True
-        iso = _upcoming_iso_date(u.get("when", ""))
-        return bool(iso and as_of and iso < as_of)
+        return upcoming_item_passed(u, as_of)
 
     def rail_lis(items, passed: bool, date_only: bool = False) -> str:
         bits = []
@@ -1375,6 +1385,69 @@ def render_upcoming_track(
   <div class="section-h is-quiet"><h2 id="upcoming-h">即将到来</h2>{more}</div>
   <ul class="date-rail">{rail_items}</ul>
 </aside>"""
+
+
+def render_entry_upcoming(entry: dict, site: dict) -> str:
+    """Upcoming dates that already belong to this entry. Do not invent new ones."""
+    slug = entry.get("slug") or ""
+    if not slug:
+        return ""
+    as_of = site.get("source_as_of") or ""
+    items = [
+        u
+        for u in (site.get("upcoming") or [])
+        if u.get("slug") == slug and not upcoming_item_passed(u, as_of)
+    ]
+    if not items:
+        return ""
+    bits = []
+    for u in items:
+        bits.append(
+            f"""<li>
+  <p class="when">{html.escape(u.get('when', ''))}</p>
+  <p class="rail-title">{html.escape(u.get('title', ''))}</p>
+</li>"""
+        )
+    return f"""<aside class="entry-upcoming" aria-labelledby="entry-upcoming-h">
+  <h2 id="entry-upcoming-h">即将到来</h2>
+  <ul class="date-rail">{''.join(bits)}</ul>
+</aside>"""
+
+
+def daily_adjacent_nav(day: dict, dailies) -> str:
+    """Previous and next dated issues, labeled with the neighbour's date."""
+    if not dailies:
+        return ""
+    chrono = sorted(dailies, key=lambda d: d.get("date") or "")
+    dates = [d.get("date") or "" for d in chrono]
+    current = day.get("date") or ""
+    try:
+        idx = dates.index(current)
+    except ValueError:
+        return '<nav class="day-nav" aria-label="相邻日期"><a href="index.html">全部日期</a></nav>'
+    older = chrono[idx - 1] if idx > 0 else None
+    newer = chrono[idx + 1] if idx + 1 < len(chrono) else None
+    older_html = (
+        f'<a class="day-nav-prev" rel="prev" href="{html.escape(older["date"])}.html">'
+        f'<span class="day-nav-dir">前一天</span>'
+        f'<span class="day-nav-date">{html.escape(older["date"])}</span></a>'
+        if older
+        else '<span class="day-nav-prev is-empty"></span>'
+    )
+    newer_html = (
+        f'<a class="day-nav-next" rel="next" href="{html.escape(newer["date"])}.html">'
+        f'<span class="day-nav-dir">后一天</span>'
+        f'<span class="day-nav-date">{html.escape(newer["date"])}</span></a>'
+        if newer
+        else '<span class="day-nav-next is-empty"></span>'
+    )
+    return (
+        f'<nav class="day-nav" aria-label="相邻日期">'
+        f"{older_html}"
+        f'<a class="day-nav-index" href="index.html">全部日期</a>'
+        f"{newer_html}"
+        f"</nav>"
+    )
 
 
 def render_verified_numbers(entry: dict) -> str:
@@ -1700,7 +1773,7 @@ def main():
         write(OUT / "entries" / f"{e['slug']}.html", render_entry(e, site, layout, entries))
     write(OUT / "daily" / "index.html", daily_index(dailies, site))
     for d in dailies:
-        write(OUT / "daily" / f"{d['date']}.html", daily_page(d, by_slug, site, layout))
+        write(OUT / "daily" / f"{d['date']}.html", daily_page(d, by_slug, site, layout, dailies=dailies))
     write(OUT / "feed.xml", rss(dailies, by_slug, site))
     write(OUT / "favicon.svg", favicon())
     write(

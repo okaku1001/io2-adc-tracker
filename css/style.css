@@ -629,6 +629,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     "header"
     "verified"
     "status"
+    "upcoming"
     "summary"
     "clinical"
     "toc"
@@ -643,6 +644,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .entry-header { grid-area: header; margin: 0 0 1.15rem; }
 .verified-numbers { grid-area: verified; }
 .status-box { grid-area: status; }
+.entry-upcoming { grid-area: upcoming; }
 .entry-layout > .summary { grid-area: summary; }
 .clinical-context { grid-area: clinical; }
 .toc-slot { grid-area: toc; }
@@ -976,6 +978,7 @@ table.data th { background: var(--chip); font-weight: 600; }
       "header toc"
       "verified toc"
       "status toc"
+      "upcoming toc"
       "summary toc"
       "clinical toc"
       "timeline toc"
@@ -1854,6 +1857,93 @@ table.data th { background: var(--chip); font-weight: 600; }
   margin: 2rem 0 0;
   padding-top: 1.1rem;
   border-top: 1px solid var(--line);
+}
+
+/* Adjacent dated issues on a daily page (Federal Register / GOV.UK content pagination). */
+.day-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin: 0 0 1.2rem;
+  padding: 0.15rem 0 0.85rem;
+  border-bottom: 1px solid var(--line);
+}
+.brief > .day-nav:last-child {
+  margin: 1.6rem 0 0;
+  padding: 0.85rem 0 0.15rem;
+  border-bottom: 0;
+  border-top: 1px solid var(--line);
+}
+.day-nav a {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  text-decoration: none;
+  color: inherit;
+}
+.day-nav a:hover { color: var(--accent); }
+.day-nav-dir {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  font-weight: 650;
+}
+.day-nav a:hover .day-nav-dir { color: var(--accent); }
+.day-nav-date {
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+.day-nav-prev { justify-self: start; text-align: left; }
+.day-nav-next { justify-self: end; text-align: right; }
+.day-nav-index {
+  justify-self: center;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.day-nav-prev.is-empty,
+.day-nav-next.is-empty { min-height: 0; }
+
+/* Upcoming dates that already belong to this entry (FRED next-release on the record). */
+.entry-upcoming {
+  margin: 0 0 1.45rem;
+}
+.entry-upcoming > h2 {
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  font-weight: 650;
+  margin: 0 0 0.35rem;
+}
+.entry-upcoming .date-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.entry-upcoming .date-rail li {
+  display: block;
+  grid-template-columns: none;
+  padding: 0.28rem 0;
+  border-right: 0;
+  max-width: none;
+  flex: none;
+}
+.entry-upcoming .when {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0;
+}
+.entry-upcoming .rail-title {
+  margin: 0.12rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.45;
 }
 .page-home .upcoming-track {
   margin-top: 0.4rem;
