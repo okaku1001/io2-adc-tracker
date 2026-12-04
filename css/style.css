@@ -141,6 +141,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   color: var(--ink-soft);
   line-height: 1.3;
 }
+@media (min-width: 881px) {
+  .brand-sub { display: block; }
+}
 
 .nav {
   margin-left: auto;
@@ -191,7 +194,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   margin: 0 auto;
   padding: 1.25rem 1.1rem 4rem;
 }
-.page-home .wrap { padding-top: 1rem; }
+.page-home .wrap { padding-top: 0.85rem; }
+.home-as-of {
+  margin: 0 0 1.1rem;
+  font-size: 0.82rem;
+  max-width: 42rem;
+}
 .read { max-width: var(--read); margin-left: auto; margin-right: auto; }
 
 .masthead {
@@ -298,7 +306,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   display: block;
   text-decoration: none;
   color: inherit;
-  padding: 0.45rem 0 1.75rem;
+  padding: 0.45rem 0 1.15rem;
 }
 .lead-date {
   color: var(--accent);
@@ -1067,6 +1075,95 @@ table.data th { background: var(--chip); font-weight: 600; }
   }
 }
 
+.filter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin: 0.15rem 0 0.35rem;
+}
+.filter-count {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+.sort-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.sort-btn {
+  min-height: 36px;
+  padding: 0 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+.sort-btn[aria-pressed="true"] {
+  background: var(--chip);
+  color: var(--ink);
+  border-color: var(--line);
+  font-weight: 650;
+}
+.filter-groups.is-primary { margin: 0.35rem 0 0.55rem; }
+
+.more-filters {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-elev);
+  margin: 0 0 0.4rem;
+}
+.more-filters > summary {
+  list-style: none;
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+.more-filters > summary::-webkit-details-marker { display: none; }
+.more-filters > summary::after {
+  content: "＋";
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+}
+.more-filters[open] > summary::after { content: "－"; }
+.more-filters-hint {
+  margin-left: auto;
+  margin-right: 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+.more-filters-body {
+  padding: 0 0.9rem 0.95rem;
+  display: grid;
+  gap: 0.85rem;
+}
+.filter-pick .facet-search {
+  width: 100%;
+  max-width: 22rem;
+  min-height: 40px;
+  margin: 0 0 0.45rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 0.4rem 0.75rem;
+  font: inherit;
+  font-size: 0.92rem;
+}
+.filter-pick .filter-btn.is-facet-hidden { display: none; }
+
 /* Passed upcoming dates */
 .date-rail li.is-passed .when {
   color: var(--ink-soft);
@@ -1754,7 +1851,13 @@ table.data th { background: var(--chip); font-weight: 600; }
 .home-more a:hover { color: var(--accent); }
 
 .page-daily-index .upcoming-track {
-  margin-top: 2rem;
+  margin: 0 0 2rem;
+  padding-top: 0;
+  border-top: 0;
+}
+.page-home .upcoming-track {
+  margin-top: 0.4rem;
+  padding-top: 1.1rem;
 }
 
 @media (max-width: 599px) {
@@ -1871,7 +1974,7 @@ table.data th { background: var(--chip); font-weight: 600; }
   line-height: 1.8;
   max-width: 38rem;
 }
-.briefing-hint { color: var(--ink-soft); font-size: 0.95rem; }
+.briefing-hint { color: var(--ink-soft); font-size: 0.95rem; margin-top: 0.85rem; }
 .briefing-open { margin: 0; font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; }
 .briefing-open a { font-weight: 650; }
 .briefing-overview[hidden] { display: none; }

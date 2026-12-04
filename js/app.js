@@ -541,34 +541,30 @@
     }
   })();
 
-  const filterPanel = document.querySelector("details.filter-panel");
-  if (filterPanel) {
-    const wideFilters = window.matchMedia("(min-width: 900px)");
-    const syncFilterPanel = function () {
-      if (wideFilters.matches) filterPanel.open = true;
-    };
-    syncFilterPanel();
-    if (wideFilters.addEventListener) wideFilters.addEventListener("change", syncFilterPanel);
-    else if (wideFilters.addListener) wideFilters.addListener(syncFilterPanel);
-    filterPanel.addEventListener("toggle", function () {
-      if (wideFilters.matches && !filterPanel.open) filterPanel.open = true;
-    });
-  }
-
   const search = document.getElementById("entry-search");
-  const buttons = document.querySelectorAll(".filter-btn");
-  const cards = document.querySelectorAll("[data-entry-card]");
+  const buttons = document.querySelectorAll(".filters .filter-btn");
+  const list = document.querySelector(".entry-list");
+  const cards = Array.prototype.slice.call(document.querySelectorAll("[data-entry-card]"));
   const empty = document.getElementById("filter-empty");
+  const countEl = document.getElementById("filter-count");
+  const moreState = document.querySelector("[data-more-state]");
   if (!cards.length) return;
 
-  const state = { q: "", group: "全部", company: "全部", drug: "全部", indication: "全部" };
+  const state = { q: "", group: "全部", company: "全部", drug: "全部", indication: "全部", sort: "pipeline" };
 
   function norm(s) {
     return (s || "").toLowerCase();
   }
 
+  function updateMoreHint() {
+    if (!moreState) return;
+    const extras = ["company", "drug", "indication"].filter(function (k) { return state[k] !== "全部"; });
+    moreState.textContent = extras.length ? "已选 " + extras.length + " 项" : "";
+  }
+
   function apply() {
     let shown = 0;
+    const visible = [];
     cards.forEach(function (card) {
       const hay = norm(card.getAttribute("data-search"));
       const group = card.getAttribute("data-group") || "";
@@ -582,9 +578,30 @@
       const okI = state.indication === "全部" || indications.split("|").indexOf(state.indication) !== -1;
       const vis = okQ && okG && okC && okD && okI;
       card.classList.toggle("hidden", !vis);
-      if (vis) shown += 1;
+      if (vis) {
+        shown += 1;
+        visible.push(card);
+      }
     });
+    if (list) {
+      const ordered = visible.slice();
+      if (state.sort === "updated") {
+        ordered.sort(function (a, b) {
+          const da = a.getAttribute("data-updated") || "";
+          const db = b.getAttribute("data-updated") || "";
+          if (da !== db) return db < da ? -1 : 1;
+          return Number(a.getAttribute("data-order") || 0) - Number(b.getAttribute("data-order") || 0);
+        });
+      } else {
+        ordered.sort(function (a, b) {
+          return Number(a.getAttribute("data-order") || 0) - Number(b.getAttribute("data-order") || 0);
+        });
+      }
+      ordered.forEach(function (card) { list.appendChild(card); });
+    }
+    if (countEl) countEl.textContent = "显示 " + shown + " 条";
     if (empty) empty.classList.toggle("hidden", shown > 0);
+    updateMoreHint();
   }
 
   if (search) {
@@ -598,11 +615,36 @@
     btn.addEventListener("click", function () {
       const key = btn.getAttribute("data-key");
       const val = btn.getAttribute("data-val");
+      if (!key) return;
       state[key] = val;
-      document.querySelectorAll('.filter-btn[data-key="' + key + '"]').forEach(function (b) {
+      document.querySelectorAll('.filters .filter-btn[data-key="' + key + '"]').forEach(function (b) {
         b.setAttribute("aria-pressed", b === btn ? "true" : "false");
       });
       apply();
+    });
+  });
+
+  document.querySelectorAll(".sort-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      state.sort = btn.getAttribute("data-sort") || "pipeline";
+      document.querySelectorAll(".sort-btn").forEach(function (b) {
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      apply();
+    });
+  });
+
+  document.querySelectorAll(".filter-pick").forEach(function (pick) {
+    const input = pick.querySelector(".facet-search");
+    const row = pick.querySelector("[data-facet-list]");
+    if (!input || !row) return;
+    input.addEventListener("input", function () {
+      const q = norm(input.value.trim());
+      row.querySelectorAll(".filter-btn").forEach(function (btn) {
+        const val = btn.getAttribute("data-val") || "";
+        const keep = !q || val === "全部" || norm(btn.textContent).indexOf(q) !== -1 || norm(val).indexOf(q) !== -1;
+        btn.classList.toggle("is-facet-hidden", !keep);
+      });
     });
   });
 })();

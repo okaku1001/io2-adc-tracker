@@ -1094,7 +1094,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
   <p class="entry-updated muted">最后写入本条目的资料日期：{html.escape(fmt_date(entry.get('updated', site.get('source_as_of', '2026-11-10'))))}。</p>
 </article>
 """
-    return page(entry["title"], "../", "entries", site, body, body_class="page-entry", skips=skips)
+    return page(entry["title"], "../", "entry", site, body, body_class="page-entry", skips=skips)
 
 
 def unique(seq):
@@ -1156,6 +1156,8 @@ def entries_index(entries, site, layout=None):
               data-companies="{'|'.join(e.get('companies', []))}"
               data-drugs="{'|'.join(e.get('drugs', []))}"
               data-indications="{'|'.join(e.get('indications', []))}"
+              data-updated="{html.escape(updated)}"
+              data-order="{len(cards)}"
               data-search="{html.escape(search)}">
   <p class="kicker">{html.escape(e.get('kicker', ''))}</p>
   <h3 class="entry-title">{html.escape(e['title'])}</h3>
@@ -1169,19 +1171,39 @@ def entries_index(entries, site, layout=None):
         f'<button class="filter-btn" type="button" data-key="group" data-val="{html.escape(g)}" aria-pressed="false">{html.escape(group_labels.get(g, g))}</button>'
         for g in group_order
     )
+    def facet(key, label, vals):
+        search_ph = "搜索" + label
+        return (
+            f'<div class="filter-pick" data-facet="{key}">'
+            f'<p class="filter-label" id="label-{key}">{html.escape(label)}</p>'
+            f'<input type="search" class="facet-search" placeholder="{html.escape(search_ph)}" aria-labelledby="label-{key}">'
+            f'<div class="filter-row" data-facet-list="{key}">{btns(key, vals)}</div>'
+            "</div>"
+        )
+
+    total = len(cards)
     body = f"""<header class="hero">
   <h1>条目</h1>
   <p class="lede">按药、试验或事件线组织。同一条线的新旧进展写在同一页，按时间往下读。按品种看竞争关系，请走「管线与竞争」。</p>
 </header>
 <div class="filters">
   <div class="search-box"><input id="entry-search" type="search" placeholder="搜索药名、试验名、适应症或公司" aria-label="搜索条目"></div>
-  <details class="filter-panel">
-    <summary>筛选分类、公司、药物、适应症</summary>
-    <div class="filter-groups">
-      <div><p class="filter-label">分类</p><div class="filter-row">{group_btns}</div></div>
-      <div><p class="filter-label">公司</p><div class="filter-row">{btns('company', companies)}</div></div>
-      <div><p class="filter-label">药物</p><div class="filter-row">{btns('drug', drugs)}</div></div>
-      <div><p class="filter-label">适应症</p><div class="filter-row">{btns('indication', inds)}</div></div>
+  <div class="filter-toolbar">
+    <p class="filter-count" id="filter-count" aria-live="polite">显示 {total} 条</p>
+    <div class="sort-row" role="group" aria-label="排序">
+      <button type="button" class="sort-btn" data-sort="pipeline" aria-pressed="true">按管线</button>
+      <button type="button" class="sort-btn" data-sort="updated" aria-pressed="false">按最近更新</button>
+    </div>
+  </div>
+  <div class="filter-groups is-primary">
+    <div><p class="filter-label">分类</p><div class="filter-row">{group_btns}</div></div>
+  </div>
+  <details class="more-filters" id="more-filters">
+    <summary>更多筛选<span class="more-filters-hint" data-more-state></span></summary>
+    <div class="more-filters-body">
+      {facet("company", "公司", companies)}
+      {facet("drug", "药物", drugs)}
+      {facet("indication", "适应症", inds)}
     </div>
   </details>
 </div>
@@ -1280,7 +1302,7 @@ def _upcoming_iso_date(when: str):
     return m.group(1) if m else ""
 
 
-def render_upcoming_track(site: dict, prefix: str) -> str:
+def render_upcoming_track(site: dict, prefix: str, future_only: bool = False) -> str:
     upcoming = site.get("upcoming", [])
     if not upcoming:
         return ""
@@ -1312,7 +1334,7 @@ def render_upcoming_track(site: dict, prefix: str) -> str:
         return "".join(bits)
 
     future = [u for u in upcoming if not item_passed(u)]
-    past = [u for u in upcoming if item_passed(u)]
+    past = [] if future_only else [u for u in upcoming if item_passed(u)]
     rail_items = rail_lis(future, False) + rail_lis(past, True)
     if not rail_items:
         return ""
@@ -1349,8 +1371,8 @@ def daily_index(dailies, site):
   <h1>每日动态</h1>
   <p class="lede">每天只作索引，详情在对应条目里按时间线更新。安静的日子也会记下：查过、没有新的监管决定或 III 期读出。</p>
 </header>
-<div class="cal">{''.join(cards)}</div>
 {up_block}
+<div class="cal">{''.join(cards)}</div>
 """
     return page("每日动态", "../", "daily", site, body, body_class="page-daily-index")
 
@@ -1358,9 +1380,8 @@ def daily_index(dailies, site):
 def home(entries, dailies, site, layout=None):
     by_slug_home = {e["slug"]: e for e in entries}
     recent_items = []
-    latest_with_items = next((d for d in dailies if d.get("items")), None)
-    # Same selection as before: newest daily with items supplies the lead.
-    cap = max(8, len((latest_with_items or {}).get("items") or []))
+    # Lead plus a short list. Do not dump a long feed on the home page.
+    cap = 7
     for d in dailies:
         for it in d.get("items", []):
             recent_items.append(
@@ -1388,6 +1409,22 @@ def home(entries, dailies, site, layout=None):
   {blurb_html}
 </a>"""
 
+    list_html = ""
+    rest = recent_items[1:]
+    if rest:
+        lis = []
+        for it in rest:
+            blurb = it.get("blurb") or ""
+            blurb_p = f'<p class="story-blurb">{typographic_html(blurb)}</p>' if blurb else ""
+            lis.append(
+                f"""<li><a class="story-item" href="{html.escape(it['href'])}">
+  <time datetime="{html.escape(it['date'])}">{html.escape(it['date'])}</time>
+  <span class="story-title">{lock_tokens(it.get("headline") or "")}</span>
+  {blurb_p}
+</a></li>"""
+            )
+        list_html = f'<ul class="story-list">{"".join(lis)}</ul>'
+
     brief_link = ""
     if dailies and (dailies[0].get("items") or []):
         brief_link = '<a class="briefing-entry" href="briefing.html">今日简报</a>'
@@ -1397,6 +1434,7 @@ def home(entries, dailies, site, layout=None):
     <p class="section-links">{brief_link}<a href="daily/index.html">全部日期</a></p>
   </div>
   {lead_html}
+  {list_html}
 </section>"""
 
     doors_block = """<section class="home-doors" aria-labelledby="doors-h">
@@ -1421,20 +1459,18 @@ def home(entries, dailies, site, layout=None):
 
     more_block = """<nav class="home-more" aria-label="第二层入口">
   <ul>
-    <li><a href="daily/index.html">每日动态</a></li>
     <li><a href="pipeline.html#policy">政策</a></li>
-    <li><a href="daily/index.html#upcoming">即将到来</a></li>
-    <li><a href="entries/index.html">筛选全部条目</a></li>
+    <li><a href="entries/index.html">全部条目</a></li>
   </ul>
 </nav>"""
 
-    body = f"""<header class="masthead">
-  <h1>{html.escape(site['title'])}</h1>
-  <p class="lede">{html.escape(site['tagline'])}</p>
-  <p class="meta-row"><span>资料截至 {html.escape(site.get('source_as_of', '2026-11-10'))}（北京时间）</span><span>生成于 {html.escape(site['generated'])}（北京时间）</span></p>
-</header>
+    up_block = render_upcoming_track(site, "", future_only=True)
+    as_of = html.escape(site.get("source_as_of", "2026-11-10"))
+    generated = html.escape(site["generated"])
+    body = f"""<p class="meta-row home-as-of"><span>资料截至 {as_of}（北京时间）</span><span>生成于 {generated}（北京时间）</span></p>
 <div class="home-board">
 {news_block}
+{up_block}
 {doors_block}
 {more_block}
 </div>
@@ -1464,7 +1500,7 @@ def about_page(site):
   <p class="lede">「管线动态」整理生物医药成药、管线与竞品的已核更新。覆盖范围以康方生物已公布的全部成药、管线和平台技术为底盘，再延伸到全球能与之形成竞争或合作的具体管线与药物。影响相关合作或商务发展的政策、交易规则，核实后也会单独成条收入。不把再鼎、亚盛、金斯瑞、百济、信达、恒瑞、君实、荣昌等公司的整条管线无差别并入，也不把与康方不构成竞争或合作的全球公司整线搬进来，只收与康方已公布成药、管线或平台相关的具体品种。本站覆盖仍在按已核材料补全，不表示已经穷尽。</p>
 </header>
 <div class="read">
-  <p>阅读时可先看首页的「最近新了什么」，再从三扇门进入：按品种（依沃西、卡度尼利和其他康方品种）、按疾病（肺癌在前）、按竞争（PD-1/VEGF）。细节都在原条目的时间线里。每日动态、政策和即将到来在第二层。也可以从「疾病」阅读肺癌、胃癌和红斑狼疮里已经讲清楚的诊疗路径。</p>
+  <p>阅读时可先看首页的最近一条完整更新，再扫近日列表和即将到来的日期，然后从三扇门进入：按品种（依沃西、卡度尼利和其他康方品种）、按疾病（肺癌在前）、按竞争（PD-1/VEGF）。细节都在原条目的时间线里。全部日期在「每日动态」，政策和全部条目也在首页第二层。也可以从「疾病」阅读肺癌、胃癌和红斑狼疮里已经讲清楚的诊疗路径。</p>
   <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。每日动态页只作索引，指回这些条目。</p>
   <p>数字都带来源和日期。公司或会议上不同时点给出的口径，写成轨迹：哪一天怎么说、后来改成了什么、现在以哪一版为准。没有头对头比较时，不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
   <p>来源分成四类，条目里会看得见：</p>
@@ -1503,42 +1539,38 @@ def briefing_page(dailies, site):
     date = day.get("date") or ""
     items = day.get("items") or []
     beats = []
-    # Cover states only verified results (date and count). Do not use the
-    # daily title: those lines are often work notes such as 补建 or 补核.
-    cover_lede = f"{date}，{len(items)} 条已核进展。"
-    hint = "空格或点下半屏到下一条，点上半屏回到上一条。读完后会回到首页。"
-    beats.append(
-        '<section class="briefing-beat is-cover is-current" id="s0" data-beat="0">'
-        '<p class="kicker">今日简报</p>'
-        f'<h2 class="briefing-title">{html.escape(date)}</h2>'
-        f'<p class="briefing-count">{html.escape(cover_lede)}</p>'
-        f'<p class="briefing-hint">{typographic_html(hint)}</p>'
-        "</section>"
-    )
+    # No cover beat: the bar already has the date, and a one-item day
+    # should open on the actual update. Do not use the daily title
+    # (those lines are often work notes such as 补建 or 补核).
+    hint = "空格或点下半屏继续，点上半屏回到上一条。读完后会回到首页。"
     for i, it in enumerate(items, start=1):
         href = item_href(it, date, "")
         open_label = "打开该条目" if it.get("entry") else "查看备查位置"
         blurb = it.get("blurb") or ""
         blurb_html = f'<p class="briefing-blurb">{typographic_html(blurb)}</p>' if blurb else ""
+        hint_html = f'<p class="briefing-hint">{typographic_html(hint)}</p>' if i == 1 else ""
+        kicker = f"{i} / {len(items)}" if len(items) > 1 else "今日 1 条"
+        current = " is-current" if i == 1 else ""
         beats.append(
-            f'<section class="briefing-beat" id="s{i}" data-beat="{i}">'
-            f'<p class="kicker">{html.escape(date)} · {i} / {len(items)}</p>'
+            f'<section class="briefing-beat{current}" id="s{i}" data-beat="{i}">'
+            f'<p class="kicker">{html.escape(kicker)}</p>'
             f'<h2 class="briefing-title">{typographic_html(it.get("headline") or "")}</h2>'
             f"{blurb_html}"
             f'<p class="briefing-open"><a href="{html.escape(href)}">{open_label}</a></p>'
+            f"{hint_html}"
             "</section>"
         )
     end_i = len(items) + 1
     beats.append(
         f'<section class="briefing-beat is-end" id="s{end_i}" data-beat="{end_i}">'
         '<p class="kicker">今日简报</p>'
-        f'<h2 class="briefing-title">{html.escape(date)} 的已核进展已经读完</h2>'
+        '<h2 class="briefing-title">今天的已核进展已经读完</h2>'
         '<p class="briefing-blurb">可以回到首页，或打开完整的每日动态。</p>'
         '<p class="briefing-open"><a class="briefing-home" href="index.html">返回首页</a>'
         f'<a href="{html.escape("daily/" + date + ".html")}">当日全部条目</a></p>'
         "</section>"
     )
-    overview_items = ['<li><a href="#s0">封面</a></li>']
+    overview_items = []
     for i, it in enumerate(items, start=1):
         overview_items.append(
             f'<li><a href="#s{i}"><span class="ov-num">{i}</span> {typographic_html(it.get("headline") or "")}</a></li>'
