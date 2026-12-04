@@ -7,22 +7,66 @@
     root.setAttribute("data-theme", "dark");
   }
 
+  function themeLabel(theme) {
+    return theme === "dark" ? "切换到浅色" : "切换到深色";
+  }
+
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) {
+    themeBtn.setAttribute("aria-label", themeLabel(root.getAttribute("data-theme")));
     themeBtn.addEventListener("click", function () {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
       localStorage.setItem("theme", next);
-      themeBtn.setAttribute("aria-label", next === "dark" ? "切换到浅色" : "切换到深色");
+      themeBtn.setAttribute("aria-label", themeLabel(next));
     });
   }
 
   const nav = document.querySelector(".nav");
   const toggle = document.querySelector(".nav-toggle");
   if (nav && toggle) {
-    toggle.addEventListener("click", function () {
-      const open = nav.classList.toggle("is-open");
+    const links = nav.querySelector(".nav-links");
+    if (links && !links.id) links.id = "site-nav-links";
+    if (links) toggle.setAttribute("aria-controls", links.id);
+
+    let backdrop = document.querySelector(".nav-backdrop");
+    if (!backdrop) {
+      backdrop = document.createElement("div");
+      backdrop.className = "nav-backdrop";
+      backdrop.hidden = true;
+      document.body.appendChild(backdrop);
+    }
+
+    const setNavOpen = function (open) {
+      nav.classList.toggle("is-open", open);
+      document.body.classList.toggle("nav-open", open);
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "关闭菜单" : "打开菜单");
+      backdrop.hidden = !open;
+    };
+
+    toggle.addEventListener("click", function () {
+      setNavOpen(!nav.classList.contains("is-open"));
+    });
+    backdrop.addEventListener("click", function () { setNavOpen(false); });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && nav.classList.contains("is-open")) {
+        ev.preventDefault();
+        setNavOpen(false);
+        toggle.focus();
+      }
+    });
+    document.addEventListener("click", function (ev) {
+      if (!nav.classList.contains("is-open")) return;
+      if (nav.contains(ev.target) || backdrop.contains(ev.target)) return;
+      ev.preventDefault();
+      ev.stopPropagation();
+      setNavOpen(false);
+    }, true);
+    window.addEventListener("resize", function () {
+      if (nav.classList.contains("is-open") && window.getComputedStyle(toggle).display === "none") {
+        setNavOpen(false);
+      }
     });
   }
 
@@ -332,7 +376,24 @@
     const ovBtn = document.querySelector("[data-briefing-overview]");
     const ovClose = document.querySelector("[data-briefing-overview-close]");
     document.body.classList.add("briefing-js");
-    if (ovBtn) ovBtn.hidden = false;
+    if (ovBtn) {
+      ovBtn.hidden = false;
+      if (!ovBtn.hasAttribute("aria-expanded")) ovBtn.setAttribute("aria-expanded", "false");
+    }
+    const barLinks = document.querySelector(".briefing-bar .section-links");
+    const themeMove = document.getElementById("theme-toggle");
+    if (barLinks && themeMove && !barLinks.contains(themeMove)) {
+      barLinks.appendChild(themeMove);
+    }
+    const bar = document.querySelector(".briefing-bar");
+    const syncBar = function () {
+      if (!bar) return;
+      const h = Math.ceil(bar.getBoundingClientRect().height);
+      document.documentElement.style.setProperty("--briefing-bar-h", h + "px");
+    };
+    syncBar();
+    requestAnimationFrame(syncBar);
+    window.addEventListener("resize", syncBar);
     beats.forEach(function (b, i) { if (i !== 0) b.classList.remove("is-current"); });
     if (beats[0]) beats[0].classList.add("is-current");
 
@@ -479,6 +540,20 @@
       });
     }
   })();
+
+  const filterPanel = document.querySelector("details.filter-panel");
+  if (filterPanel) {
+    const wideFilters = window.matchMedia("(min-width: 900px)");
+    const syncFilterPanel = function () {
+      if (wideFilters.matches) filterPanel.open = true;
+    };
+    syncFilterPanel();
+    if (wideFilters.addEventListener) wideFilters.addEventListener("change", syncFilterPanel);
+    else if (wideFilters.addListener) wideFilters.addListener(syncFilterPanel);
+    filterPanel.addEventListener("toggle", function () {
+      if (wideFilters.matches && !filterPanel.open) filterPanel.open = true;
+    });
+  }
 
   const search = document.getElementById("entry-search");
   const buttons = document.querySelectorAll(".filter-btn");

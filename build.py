@@ -300,8 +300,8 @@ def nav_html(prefix: str, current: str, site: dict, toc_launch: bool = False) ->
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      {toc_btn}<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-label="打开菜单">☰</button>
-      <div class="nav-links">{''.join(items)}</div>
+      {toc_btn}<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <div class="nav-links" id="site-nav-links">{''.join(items)}</div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -424,12 +424,19 @@ def item_href(it, date, prefix):
     return rel_to(prefix, "daily/index.html")
 
 
-def render_group_filter_bar(layout, heading="按管线查看"):
+def render_group_filter_bar(layout, heading="按管线查看", present=None):
     labels = layout_group_labels(layout)
+    if present is not None:
+        keys = [key for key in labels if key in present]
+        if len(keys) <= 1:
+            return ""
+    else:
+        keys = list(labels)
     buttons = [
         '<button class="filter-btn" type="button" data-key="group" data-val="全部" aria-pressed="true">全部</button>'
     ]
-    for key, label in labels.items():
+    for key in keys:
+        label = labels[key]
         buttons.append(
             f'<button class="filter-btn" type="button" data-key="group" data-val="{html.escape(key)}" aria-pressed="false">{html.escape(label)}</button>'
         )
@@ -1241,13 +1248,17 @@ def daily_page(day, entries_by_slug, site, layout=None):
             "</article>"
         )
     note = md_blocks(day.get("note", ""))
-    extra = f'<div class="empty-note">{note}</div>' if day.get("note") else ""
+    if day.get("note"):
+        extra = f'<div class="{"empty-note" if not sections else "day-note"}">{note}</div>'
+    else:
+        extra = ""
     if not sections and extra:
         content = extra
     elif not sections:
         content = '<div class="empty-note"><p>本日无新增重大临床动态。</p></div>'
     else:
-        filt = render_group_filter_bar(layout)
+        present = {sec.split("data-group=", 1)[1].split('"', 2)[1] for sec in sections if "data-group=" in sec}
+        filt = render_group_filter_bar(layout, present=present)
         empty = '<p id="feed-filter-empty" class="empty-note hidden">没有符合筛选的动态。</p>'
         content = extra + filt + "".join(sections) + empty
     body = f"""<article class="brief">
@@ -1264,10 +1275,23 @@ def daily_page(day, entries_by_slug, site, layout=None):
 
 
 
+def _upcoming_iso_date(when: str):
+    m = re.match(r"(\d{4}-\d{2}-\d{2})", when or "")
+    return m.group(1) if m else ""
+
+
 def render_upcoming_track(site: dict, prefix: str) -> str:
     upcoming = site.get("upcoming", [])
     if not upcoming:
         return ""
+
+    as_of = site.get("source_as_of") or ""
+
+    def item_passed(u: dict) -> bool:
+        if u.get("passed"):
+            return True
+        iso = _upcoming_iso_date(u.get("when", ""))
+        return bool(iso and as_of and iso < as_of)
 
     def rail_lis(items, passed: bool) -> str:
         bits = []
@@ -1287,8 +1311,8 @@ def render_upcoming_track(site: dict, prefix: str) -> str:
             )
         return "".join(bits)
 
-    future = [u for u in upcoming if not u.get("passed")]
-    past = [u for u in upcoming if u.get("passed")]
+    future = [u for u in upcoming if not item_passed(u)]
+    past = [u for u in upcoming if item_passed(u)]
     rail_items = rail_lis(future, False) + rail_lis(past, True)
     if not rail_items:
         return ""
@@ -1525,7 +1549,7 @@ def briefing_page(dailies, site):
         f'<p class="briefing-bar-title">今日简报 · {html.escape(date)}</p>'
         '<p class="section-links">'
         '<a href="index.html">返回首页</a>'
-        '<button type="button" class="briefing-overview-btn" data-briefing-overview hidden>总览</button>'
+        '<button type="button" class="briefing-overview-btn" data-briefing-overview hidden aria-expanded="false" aria-controls="briefing-ov-panel">总览</button>'
         "</p></header>"
         '<p class="briefing-noscript">没有脚本时，下面按原顺序列出当天已核进展，也可以直接<a href="index.html">返回首页</a>。</p>'
         f'<div class="briefing-deck" data-briefing data-home="index.html" data-count="{len(beats)}">'
@@ -1533,7 +1557,7 @@ def briefing_page(dailies, site):
         f"{''.join(beats)}"
         "</div>"
         '<div class="briefing-overview" data-briefing-panel hidden>'
-        '<div class="briefing-overview-panel">'
+        '<div class="briefing-overview-panel" id="briefing-ov-panel">'
         '<div class="section-h"><h2 id="briefing-ov">全部页</h2>'
         '<button type="button" data-briefing-overview-close>关闭</button></div>'
         f'<ol class="briefing-ov-list">{"".join(overview_items)}</ol>'
