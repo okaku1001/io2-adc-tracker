@@ -1851,13 +1851,31 @@ table.data th { background: var(--chip); font-weight: 600; }
 .home-more a:hover { color: var(--accent); }
 
 .page-daily-index .upcoming-track {
-  margin: 0 0 2rem;
-  padding-top: 0;
-  border-top: 0;
+  margin: 2rem 0 0;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
 }
 .page-home .upcoming-track {
   margin-top: 0.4rem;
   padding-top: 1.1rem;
+}
+.page-home .upcoming-track .date-rail {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+.page-home .upcoming-track .date-rail li {
+  flex: none;
+  min-width: 0;
+  max-width: none;
+  display: grid;
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  gap: 0.15rem 1rem;
+  align-items: baseline;
+  padding: 0.28rem 0;
+  border-right: 0;
+  border-bottom: 0;
 }
 
 @media (max-width: 599px) {
@@ -1876,6 +1894,12 @@ table.data th { background: var(--chip); font-weight: 600; }
     border-right: 0;
     border-bottom: 1px solid var(--line);
     padding-right: 0;
+  }
+  .page-home .upcoming-track .date-rail li {
+    grid-template-columns: 1fr;
+    gap: 0.05rem;
+    border-bottom: 0;
+    padding: 0.35rem 0;
   }
 }
 

@@ -312,7 +312,7 @@ def footer_html(prefix: str, site: dict) -> str:
     return f"""<footer class="site-footer">
   <div class="footer-inner">
     <p>{html.escape(site['disclaimer'])}</p>
-    <p>资料截至 {html.escape(site.get('source_as_of', '2026-11-10'))}（北京时间）。页面生成：{html.escape(site['generated'])}（北京时间，UTC+8）。</p>
+    <p>页面生成：{html.escape(site['generated'])}（北京时间，UTC+8）。</p>
     <p class="footer-links">
       <a href="{rel_to(prefix, 'feed.xml')}">RSS</a>
       <a href="{rel_to(prefix, 'about.html')}">方法与来源说明</a>
@@ -1302,7 +1302,14 @@ def _upcoming_iso_date(when: str):
     return m.group(1) if m else ""
 
 
-def render_upcoming_track(site: dict, prefix: str, future_only: bool = False) -> str:
+def render_upcoming_track(
+    site: dict,
+    prefix: str,
+    future_only: bool = False,
+    limit_dates: int | None = None,
+    more_href: str | None = None,
+    track_id: str = "upcoming",
+) -> str:
     upcoming = site.get("upcoming", [])
     if not upcoming:
         return ""
@@ -1315,7 +1322,7 @@ def render_upcoming_track(site: dict, prefix: str, future_only: bool = False) ->
         iso = _upcoming_iso_date(u.get("when", ""))
         return bool(iso and as_of and iso < as_of)
 
-    def rail_lis(items, passed: bool) -> str:
+    def rail_lis(items, passed: bool, date_only: bool = False) -> str:
         bits = []
         for u in items:
             cls = ' class="is-passed"' if passed else ""
@@ -1325,9 +1332,13 @@ def render_upcoming_track(site: dict, prefix: str, future_only: bool = False) ->
                 title_html = f'<a class="rail-title" href="{html.escape(entry_url(slug, prefix))}">{title}</a>'
             else:
                 title_html = f'<p class="rail-title">{title}</p>'
+            when = u.get("when", "")
+            if date_only:
+                iso = _upcoming_iso_date(when)
+                when = iso or when
             bits.append(
                 f"""<li{cls}>
-  <p class="when">{html.escape(u.get('when', ''))}</p>
+  <p class="when">{html.escape(when)}</p>
   {title_html}
 </li>"""
             )
@@ -1335,11 +1346,33 @@ def render_upcoming_track(site: dict, prefix: str, future_only: bool = False) ->
 
     future = [u for u in upcoming if not item_passed(u)]
     past = [] if future_only else [u for u in upcoming if item_passed(u)]
-    rail_items = rail_lis(future, False) + rail_lis(past, True)
+    date_only = False
+    if limit_dates:
+        selected = []
+        seen_dates: list[str] = []
+        for u in future:
+            iso = _upcoming_iso_date(u.get("when", ""))
+            if not iso:
+                continue
+            if iso not in seen_dates:
+                if len(seen_dates) >= limit_dates:
+                    continue
+                seen_dates.append(iso)
+            selected.append(u)
+        future = selected
+        past = []
+        date_only = True
+    rail_items = rail_lis(future, False, date_only=date_only) + rail_lis(past, True)
     if not rail_items:
         return ""
-    return f"""<aside class="upcoming-track" id="upcoming" aria-labelledby="upcoming-h">
-  <div class="section-h is-quiet"><h2 id="upcoming-h">即将到来</h2></div>
+    id_attr = f' id="{html.escape(track_id)}"' if track_id else ""
+    more = ""
+    if more_href:
+        more = (
+            f'<p class="section-links"><a href="{html.escape(more_href)}">全部即将到来</a></p>'
+        )
+    return f"""<aside class="upcoming-track"{id_attr} aria-labelledby="upcoming-h">
+  <div class="section-h is-quiet"><h2 id="upcoming-h">即将到来</h2>{more}</div>
   <ul class="date-rail">{rail_items}</ul>
 </aside>"""
 
@@ -1371,8 +1404,8 @@ def daily_index(dailies, site):
   <h1>每日动态</h1>
   <p class="lede">每天只作索引，详情在对应条目里按时间线更新。安静的日子也会记下：查过、没有新的监管决定或 III 期读出。</p>
 </header>
-{up_block}
 <div class="cal">{''.join(cards)}</div>
+{up_block}
 """
     return page("每日动态", "../", "daily", site, body, body_class="page-daily-index")
 
@@ -1464,10 +1497,16 @@ def home(entries, dailies, site, layout=None):
   </ul>
 </nav>"""
 
-    up_block = render_upcoming_track(site, "", future_only=True)
+    up_block = render_upcoming_track(
+        site,
+        "",
+        future_only=True,
+        limit_dates=4,
+        more_href="daily/index.html#upcoming",
+        track_id="upcoming-preview",
+    )
     as_of = html.escape(site.get("source_as_of", "2026-11-10"))
-    generated = html.escape(site["generated"])
-    body = f"""<p class="meta-row home-as-of"><span>资料截至 {as_of}（北京时间）</span><span>生成于 {generated}（北京时间）</span></p>
+    body = f"""<p class="meta-row home-as-of">资料截至 {as_of}（北京时间）</p>
 <div class="home-board">
 {news_block}
 {up_block}
@@ -1513,7 +1552,6 @@ def about_page(site):
   <p>本站不收录股价、融资细节、持仓或买卖建议，也不把计划中的日期写成已经读出或已经获批。</p>
   <p>公开站每天约 8:30（北京时间）更新一次，周末也更新。已上线内容若发现错误，会尽快在原条目改正并注明日期和依据。2026-11-16 起曾改为严格每周一更新；11-26 先补上 11-23 未更的一轮，随后恢复日更，并把覆盖基准调整为康方已公布的成药、管线和平台技术，以及与之构成竞争或合作的具体品种。覆盖仍在按已核材料补全，不表示整站已经穷尽。</p>
   <p>{html.escape(site['disclaimer'])}</p>
-  <p class="muted">资料截至 {html.escape(site.get('source_as_of', '2026-11-10'))}（北京时间）。页面生成：{html.escape(site['generated'])}（北京时间，UTC+8）。</p>
 </div>
 """
     return page("关于", "", "about", site, body, body_class="page-about")
