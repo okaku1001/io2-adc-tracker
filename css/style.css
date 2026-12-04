@@ -43,7 +43,10 @@
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; animation: none !important; }
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
 
 body {
@@ -2425,4 +2428,47 @@ body.briefing-js .briefing-overview-panel {
 }
 .page-home .upcoming-track .section-h {
   margin-bottom: 0.55rem;
+}
+
+
+/* —— Spirit: one home moment — latest verified update settles onto the page —— */
+.page-home .lead-date {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+.page-home .lead-date::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.22em;
+  height: 1px;
+  background: color-mix(in srgb, var(--accent) 70%, transparent);
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-home .lead {
+    animation: lead-settle 760ms var(--ease) both;
+  }
+  .page-home .lead-date::after {
+    transform: scaleX(0);
+    opacity: 0.2;
+    animation: lead-date-mark 620ms var(--ease) 220ms both;
+  }
+}
+@keyframes lead-settle {
+  from {
+    opacity: 0;
+    transform: translateY(0.55rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes lead-date-mark {
+  from { transform: scaleX(0); opacity: 0.2; }
+  to { transform: scaleX(1); opacity: 1; }
 }
