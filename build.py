@@ -271,9 +271,6 @@ def nav_html(prefix: str, current: str, site: dict, toc_launch: bool = False) ->
     links = [
         ("index.html", "首页", "home", ""),
         ("pipeline.html", guide_label, "pipeline", "nav-guide"),
-        ("entries/index.html", "条目", "entries", ""),
-        ("diseases/index.html", "疾病", "diseases", ""),
-        ("daily/index.html", "每日动态", "daily", ""),
         ("about.html", "关于", "about", ""),
     ]
     items = []
@@ -595,8 +592,10 @@ def latest_among(entries) -> str:
 
 
 def section_count_label(section_id: str, hub_count: int) -> str:
-    if section_id == "approved":
-        return f"{hub_count} 个品种"
+    if section_id in {"product-ivonescimab", "product-cadonilimab", "approved"}:
+        return f"{hub_count} 个模块"
+    if section_id == "policy":
+        return f"{hub_count} 条"
     return f"{hub_count} 条"
 
 
@@ -889,82 +888,106 @@ def render_guide_index(layout: dict, entries, prefix: str) -> str:
     return f'<nav class="guide-index" aria-label="管线与竞争分块">{"".join(rows)}</nav>'
 
 
+def render_hub_details(hub: dict, prefix: str) -> str:
+    entry = hub["entry"]
+    slug = entry["slug"]
+    open_href = html.escape(entry_url(slug, prefix))
+    clusters_html = []
+    for title, children in hub["clusters"]:
+        rows = [f"<li>{render_guide_row(child, prefix, False)}</li>" for child in children]
+        clusters_html.append(
+            f'<div class="guide-cluster">'
+            f'<h4>{html.escape(title)}</h4>'
+            f'<ul class="catalog-list">{"".join(rows)}</ul>'
+            f"</div>"
+        )
+    item = hub.get("item") or {}
+    for cluster in item.get("clusters") or []:
+        slugs = cluster.get("slugs") or []
+        if slugs and all(s == slug for s in slugs):
+            title = cluster.get("title") or ""
+            clusters_html.append(
+                f'<div class="guide-cluster">'
+                f"<h4>{html.escape(title)}</h4>"
+                f'<p class="guide-status">已核的研究者发起试验与病例见<a href="{open_href}">本条时间线</a>。</p>'
+                f"</div>"
+            )
+    status = entry_status_line(entry)
+    status_html = f'<p class="guide-status">{html.escape(status)}</p>' if status else ""
+    child_n = len(hub["children"])
+    hub_count = f"<span>{child_n} 条相关</span>" if child_n else ""
+    hub_latest = render_latest_meta(latest_among([entry] + hub["children"]))
+    kicker = html.escape(entry.get("kicker", ""))
+    kicker_html = f'<span class="kicker">{kicker}</span>' if kicker else ""
+    return (
+        f'<details class="guide-mod is-hub" id="{html.escape(slug)}">'
+        f'<summary class="guide-mod-head">'
+        f"{kicker_html}"
+        f'<span class="guide-mod-name">{html.escape(entry["title"])}</span>'
+        f'<span class="guide-mod-meta">{hub_count}{hub_latest}</span>'
+        f"</summary>"
+        f'<div class="guide-mod-body">'
+        f"{status_html}"
+        f'<p class="guide-open-entry"><a href="{open_href}">打开该条目</a></p>'
+        f'{"".join(clusters_html)}'
+        f"</div>"
+        f"</details>"
+    )
+
+
+def render_alias_anchors(section: dict) -> str:
+    aliases = section.get("alias_ids") or []
+    return "".join(
+        f'<span id="{html.escape(aid)}" class="hash-alias" hidden></span>'
+        for aid in aliases
+        if aid and aid != section.get("id")
+    )
+
+
 def render_guide(layout: dict, entries, prefix: str, compact: bool = False) -> str:
     if compact:
         return render_guide_index(layout, entries, prefix)
     by_slug = {e["slug"]: e for e in entries}
-    sections_html = []
+    chunks = []
     for section in layout.get("sections", []):
         hubs, all_entries = gather_section_entries(section, by_slug)
         if not hubs:
             continue
         sid = section.get("id") or ""
+        alias_html = render_alias_anchors(section)
+        hub_html = [render_hub_details(hub, prefix) for hub in hubs]
+        lookups = render_section_lookups(section, prefix)
+        if section.get("unwrap"):
+            heading = section.get("title") or ""
+            if heading:
+                head_html = (
+                    f'<p class="guide-quiet-label" id="{html.escape(sid)}">'
+                    f"{html.escape(heading)}</p>"
+                )
+            elif sid:
+                head_html = f'<span id="{html.escape(sid)}" class="hash-alias" hidden></span>'
+            else:
+                head_html = ""
+            chunks.append(alias_html + head_html + "".join(hub_html) + lookups)
+            continue
         count = section_count_label(sid, len(hubs))
         latest = render_latest_meta(latest_among(all_entries))
-        hub_html = []
-        for hub in hubs:
-            entry = hub["entry"]
-            slug = entry["slug"]
-            open_href = html.escape(entry_url(slug, prefix))
-            clusters_html = []
-            for title, children in hub["clusters"]:
-                rows = [f"<li>{render_guide_row(child, prefix, False)}</li>" for child in children]
-                clusters_html.append(
-                    f'<div class="guide-cluster">'
-                    f'<h4>{html.escape(title)}</h4>'
-                    f'<ul class="catalog-list">{"".join(rows)}</ul>'
-                    f"</div>"
-                )
-            item = hub.get("item") or {}
-            for cluster in item.get("clusters") or []:
-                slugs = cluster.get("slugs") or []
-                if slugs and all(s == slug for s in slugs):
-                    title = cluster.get("title") or ""
-                    clusters_html.append(
-                        f'<div class="guide-cluster">'
-                        f"<h4>{html.escape(title)}</h4>"
-                        f'<p class="guide-status">已核的研究者发起试验与病例见<a href="{open_href}">本条时间线</a>。</p>'
-                        f"</div>"
-                    )
-            status = entry_status_line(entry)
-            status_html = f'<p class="guide-status">{html.escape(status)}</p>' if status else ""
-            child_n = len(hub["children"])
-            if child_n:
-                hub_count = f"<span>{child_n} 条相关</span>"
-            else:
-                hub_count = ""
-            hub_latest = render_latest_meta(latest_among([entry] + hub["children"]))
-            kicker = html.escape(entry.get("kicker", ""))
-            kicker_html = f'<span class="kicker">{kicker}</span>' if kicker else ""
-            hub_html.append(
-                f'''<details class="guide-mod is-hub" id="{html.escape(slug)}">
-  <summary class="guide-mod-head">
-    {kicker_html}
-    <span class="guide-mod-name">{html.escape(entry["title"])}</span>
-    <span class="guide-mod-meta">{hub_count}{hub_latest}</span>
-  </summary>
-  <div class="guide-mod-body">
-    {status_html}
-    <p class="guide-open-entry"><a href="{open_href}">打开该条目</a></p>
-    {"".join(clusters_html)}
-  </div>
-</details>'''
-            )
-        sections_html.append(
-            f'''<details class="guide-mod is-section" id="{html.escape(sid)}">
-  <summary class="guide-mod-head">
-    <span class="guide-mod-name">{html.escape(section.get("title", ""))}</span>
-    <span class="guide-mod-meta"><span>{html.escape(count)}</span>{latest}</span>
-  </summary>
-  <div class="guide-mod-body">
-    {"".join(hub_html)}
-    {render_section_lookups(section, prefix)}
-  </div>
-</details>'''
+        chunks.append(
+            f'{alias_html}<details class="guide-mod is-section" id="{html.escape(sid)}">'
+            f'<summary class="guide-mod-head">'
+            f'<span class="guide-mod-name">{html.escape(section.get("title", ""))}</span>'
+            f'<span class="guide-mod-meta"><span>{html.escape(count)}</span>{latest}</span>'
+            f"</summary>"
+            f'<div class="guide-mod-body">'
+            f'{"".join(hub_html)}'
+            f"{lookups}"
+            f"</div>"
+            f"</details>"
         )
-    if not sections_html:
+    if not chunks:
         return ""
-    return f'<div class="guide guide-modules">{"".join(sections_html)}</div>'
+    return f'<div class="guide guide-modules">{"".join(chunks)}</div>'
+
 
 
 def render_related(entry: dict, layout: dict, entries, prefix: str) -> str:
@@ -1513,6 +1536,31 @@ def daily_index(dailies, site):
     return page("每日动态", "../", "daily", site, body, body_class="page-daily-index")
 
 
+
+def home_lead_blurb(blurb: str) -> str:
+    """Shorten homepage lead from existing verified text; do not invent wording."""
+    text = (blurb or "").strip()
+    if not text:
+        return ""
+    parts = re.findall(r"[^。！？!?]+[。！？!]?", text)
+    parts = [p.strip() for p in parts if p.strip()]
+    if len(parts) <= 3:
+        return text
+    chosen = []
+    for i, p in enumerate(parts):
+        if i == 0 or any(k in p for k in ("不是", "入组", "HR", "中位", "探索性")):
+            chosen.append(p)
+        if len([c for c in chosen if c]) >= 4:
+            break
+    for p in parts:
+        if "探索性" in p and p not in chosen:
+            chosen.append(p)
+            break
+    # Keep relative order from original
+    ordered = [p for p in parts if p in chosen]
+    return "".join(ordered) if ordered else text
+
+
 def home(entries, dailies, site, layout=None):
     by_slug_home = {e["slug"]: e for e in entries}
     recent_items = []
@@ -1537,7 +1585,7 @@ def home(entries, dailies, site, layout=None):
     lead_html = ""
     if recent_items:
         lead = recent_items[0]
-        blurb = lead.get("blurb") or ""
+        blurb = home_lead_blurb(lead.get("blurb") or "")
         blurb_html = f'<p class="lead-blurb">{typographic_html(blurb)}</p>' if blurb else ""
         lead_html = f"""<a class="lead" href="{html.escape(lead['href'])}">
   <p class="lead-date">{html.escape(lead['date'])}</p>
@@ -1550,13 +1598,10 @@ def home(entries, dailies, site, layout=None):
     if rest:
         lis = []
         for it in rest:
-            blurb = it.get("blurb") or ""
-            blurb_p = f'<p class="story-blurb">{typographic_html(blurb)}</p>' if blurb else ""
             lis.append(
                 f"""<li><a class="story-item" href="{html.escape(it['href'])}">
   <time datetime="{html.escape(it['date'])}">{html.escape(it['date'])}</time>
   <span class="story-title">{lock_tokens(it.get("headline") or "")}</span>
-  {blurb_p}
 </a></li>"""
             )
         list_html = f'<ul class="story-list">{"".join(lis)}</ul>'
@@ -1573,33 +1618,6 @@ def home(entries, dailies, site, layout=None):
   {list_html}
 </section>"""
 
-    doors_block = """<section class="home-doors" aria-labelledby="doors-h">
-  <div class="section-h">
-    <h2 id="doors-h">从哪几扇门进</h2>
-  </div>
-  <ul class="door-rows">
-    <li>
-      <h3>按品种</h3>
-      <p><a href="entries/ivonescimab-china.html">依沃西</a><a href="entries/cadonilimab.html">卡度尼利</a><a href="pipeline.html">其他康方品种</a></p>
-    </li>
-    <li>
-      <h3>按疾病</h3>
-      <p><a href="diseases/lung.html">肺癌</a><a href="diseases/index.html">其他疾病</a></p>
-    </li>
-    <li>
-      <h3>按竞争</h3>
-      <p><a href="pipeline.html#competitors">PD-1/VEGF</a></p>
-    </li>
-  </ul>
-</section>"""
-
-    more_block = """<nav class="home-more" aria-label="第二层入口">
-  <ul>
-    <li><a href="pipeline.html#policy">政策</a></li>
-    <li><a href="entries/index.html">全部条目</a></li>
-  </ul>
-</nav>"""
-
     up_block = render_upcoming_track(
         site,
         "",
@@ -1613,8 +1631,6 @@ def home(entries, dailies, site, layout=None):
 <div class="home-board">
 {news_block}
 {up_block}
-{doors_block}
-{more_block}
 </div>
 """
     return page(site["title"], "", "home", site, body, body_class="page-home")
@@ -1625,13 +1641,19 @@ def pipeline_page(entries, site, layout=None):
     title = layout.get("page_title") or "管线与竞争"
     intro = layout.get("intro") or ""
     intro_html = f'<p class="lede">{html.escape(intro)}</p>' if intro else ""
+    how = layout.get("guide_how") or "先点品种。合作、联用与竞争对手收在对应品种里面。默认收起，避免一条长卷往下拉。"
+    disease_block = """<nav class="pipeline-by-disease" aria-label="按疾病看">
+  <p class="guide-quiet-label">按疾病看</p>
+  <p class="pipeline-disease-links"><a href="diseases/lung.html">肺癌</a><a href="diseases/gastric.html">胃癌</a><a href="diseases/lupus.html">红斑狼疮</a><a href="diseases/index.html">疾病索引</a></p>
+</nav>"""
     body = f"""<header class="hero">
   <h1>{html.escape(title)}</h1>
   {intro_html}
-  <p class="lede guide-how">先点大类模块，再点品种。默认收起，避免一条长卷往下拉。</p>
+  <p class="lede guide-how">{html.escape(how)}</p>
 </header>
+{disease_block}
 {render_guide(layout, entries, "", compact=False)}
-<p class="guide-foot"><a href="entries/index.html">筛选全部条目</a> · <a href="index.html">返回首页最近动态</a></p>
+<p class="guide-foot"><a href="entries/index.html">全部条目</a> · <a href="index.html">返回首页最近动态</a></p>
 """
     return page(title, "", "pipeline", site, body, body_class="page-pipeline")
 
@@ -1642,7 +1664,7 @@ def about_page(site):
   <p class="lede">「管线动态」整理生物医药成药、管线与竞品的已核更新。覆盖范围以康方生物已公布的全部成药、管线和平台技术为底盘，再延伸到全球能与之形成竞争或合作的具体管线与药物。影响相关合作或商务发展的政策、交易规则，核实后也会单独成条收入。不把再鼎、亚盛、金斯瑞、百济、信达、恒瑞、君实、荣昌等公司的整条管线无差别并入，也不把与康方不构成竞争或合作的全球公司整线搬进来，只收与康方已公布成药、管线或平台相关的具体品种。本站覆盖仍在按已核材料补全，不表示已经穷尽。</p>
 </header>
 <div class="read">
-  <p>阅读时可先看首页的最近一条完整更新，再扫近日列表和即将到来的日期，然后从三扇门进入：按品种（依沃西、卡度尼利和其他康方品种）、按疾病（肺癌在前）、按竞争（PD-1/VEGF）。细节都在原条目的时间线里。全部日期在「每日动态」，政策和全部条目也在首页第二层。也可以从「疾病」阅读肺癌、胃癌和红斑狼疮里已经讲清楚的诊疗路径。</p>
+  <p>阅读时可先看首页最近一条完整更新，再扫近日短列表和即将到来的日期。整盘按品种排开在「管线与竞争」：依沃西、卡度尼利在前，其他管线一一排开；合作、联用与竞争对手写在对应品种里面。政策与规则单独一块。按疾病看（肺癌、胃癌、红斑狼疮）和全部条目索引，从管线页进入。细节都在原条目的时间线里；全部日期仍可从首页「全部日期」进入每日动态页。</p>
   <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。每日动态页只作索引，指回这些条目。</p>
   <p>数字都带来源和日期。公司或会议上不同时点给出的口径，写成轨迹：哪一天怎么说、后来改成了什么、现在以哪一版为准。没有头对头比较时，不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
   <p>来源分成四类，条目里会看得见：</p>

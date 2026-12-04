@@ -2472,3 +2472,36 @@ body.briefing-js .briefing-overview-panel {
   from { transform: scaleX(0); opacity: 0.2; }
   to { transform: scaleX(1); opacity: 1; }
 }
+
+/* Product-first pipeline: quiet label for unwrapped groups / disease strip */
+.guide-quiet-label {
+  margin: 1.5rem 0 0.65rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+.pipeline-by-disease {
+  margin: 0 0 1.25rem;
+}
+.pipeline-disease-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.1rem;
+  margin: 0;
+  font-size: 0.95rem;
+}
+.pipeline-disease-links a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+.pipeline-disease-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.hash-alias {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
