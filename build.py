@@ -1210,7 +1210,12 @@ def entries_index(entries, site, layout=None):
   </details>
 </div>
 <div class="entry-list">{''.join(cards)}</div>
-<p id="filter-empty" class="empty-note hidden">没有符合筛选的条目。</p>
+<div id="filter-empty" class="empty-state hidden" role="status">
+  <p class="empty-state-kicker">筛选</p>
+  <p class="empty-state-title">没有符合条件的条目</p>
+  <p class="empty-state-body">可以放宽分类，或清除公司、药物、适应症和搜索条件。</p>
+  <p class="empty-state-actions"><button type="button" class="empty-action" data-clear-filters>清除筛选</button></p>
+</div>
 """
     return page("条目", "../", "entries", site, body, body_class="page-entries")
 
@@ -1276,14 +1281,39 @@ def daily_page(day, entries_by_slug, site, layout=None, dailies=None):
         extra = f'<div class="{"empty-note" if not sections else "day-note"}">{note}</div>'
     else:
         extra = ""
-    if not sections and extra:
-        content = extra
-    elif not sections:
-        content = '<div class="empty-note"><p>本日无新增重大临床动态。</p></div>'
+    if not sections:
+        # Quiet day: considered empty state, not a dashed placeholder.
+        raw_note = (day.get("note") or "").strip()
+        if raw_note:
+            # Avoid repeating the same title twice when the note already says it.
+            cleaned = re.sub(
+                r"^本日无新增重大临床动态[。．.\s]*",
+                "",
+                raw_note,
+                count=1,
+            ).strip()
+            note_body = md_blocks(cleaned) if cleaned else "<p>已查过监管决定与 III 期读出，没有需要并入条目的新进展。</p>"
+        else:
+            note_body = "<p>已查过监管决定与 III 期读出，没有需要并入条目的新进展。</p>"
+        content = (
+            '<div class="empty-state" role="status">'
+            '<p class="empty-state-kicker">安静日</p>'
+            '<p class="empty-state-title">本日无新增重大临床动态</p>'
+            f'<div class="empty-state-body">{note_body}</div>'
+            '<p class="empty-state-actions"><a href="index.html">查看全部日期</a></p>'
+            "</div>"
+        )
     else:
         present = {sec.split("data-group=", 1)[1].split('"', 2)[1] for sec in sections if "data-group=" in sec}
         filt = render_group_filter_bar(layout, present=present)
-        empty = '<p id="feed-filter-empty" class="empty-note hidden">没有符合筛选的动态。</p>'
+        empty = (
+            '<div id="feed-filter-empty" class="empty-state hidden" role="status">'
+            '<p class="empty-state-kicker">筛选</p>'
+            '<p class="empty-state-title">这一天没有符合筛选的动态</p>'
+            '<p class="empty-state-body">当前管线分组下没有条目。可以改回「全部」，或换一组再看。</p>'
+            '<p class="empty-state-actions"><button type="button" class="empty-action" data-feed-clear>显示全部</button></p>'
+            "</div>"
+        )
         content = extra + filt + "".join(sections) + empty
     day_nav = daily_adjacent_nav(day, dailies or [])
     # Quiet days are short: one nav is enough. Days with items keep a copy after the content.
@@ -1641,9 +1671,13 @@ def briefing_page(dailies, site):
         body = (
             '<header class="hero read">'
             "<h1>今日简报</h1>"
-            '<p class="lede">今天还没有已核进展。</p>'
             "</header>"
-            '<p><a href="index.html">返回首页</a></p>'
+            '<div class="empty-state" role="status">'
+            '<p class="empty-state-kicker">简报</p>'
+            '<p class="empty-state-title">今天还没有已核进展</p>'
+            '<p class="empty-state-body">有新的已核更新并进条目后，简报会从这里开始读。</p>'
+            '<p class="empty-state-actions"><a href="index.html">返回首页</a></p>'
+            "</div>"
         )
         return page("今日简报", "", "briefing", site, body, body_class="page-briefing")
 

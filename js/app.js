@@ -604,6 +604,29 @@
     updateMoreHint();
   }
 
+  function clearFilters() {
+    state.q = "";
+    state.group = "全部";
+    state.company = "全部";
+    state.drug = "全部";
+    state.indication = "全部";
+    if (search) search.value = "";
+    buttons.forEach(function (btn) {
+      const key = btn.getAttribute("data-key");
+      const val = btn.getAttribute("data-val");
+      if (!key) return;
+      btn.setAttribute("aria-pressed", val === "全部" ? "true" : "false");
+    });
+    document.querySelectorAll(".facet-search").forEach(function (input) {
+      input.value = "";
+      input.dispatchEvent(new Event("input"));
+    });
+    apply();
+  }
+
+  const clearBtn = document.querySelector("[data-clear-filters]");
+  if (clearBtn) clearBtn.addEventListener("click", clearFilters);
+
   if (search) {
     search.addEventListener("input", function () {
       state.q = search.value.trim();
@@ -684,4 +707,15 @@
       apply();
     });
   });
+
+  const feedClear = document.querySelector("[data-feed-clear]");
+  if (feedClear) {
+    feedClear.addEventListener("click", function () {
+      group = "全部";
+      buttons.forEach(function (b) {
+        b.setAttribute("aria-pressed", (b.getAttribute("data-val") || "") === "全部" ? "true" : "false");
+      });
+      apply();
+    });
+  }
 })();
