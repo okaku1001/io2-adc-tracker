@@ -169,13 +169,11 @@ def md_blocks(text: str, entry_anchors: dict | None = None) -> str:
     parts = [p.strip() for p in text.split("\n\n") if p.strip()]
     out = []
     for p in parts:
-        # Dense clinical walls: split by meaning; short notes stay one breath.
-        if len(p) >= 220 and len(split_sentences(p)) >= 2:
-            out.append(render_sense_groups(p, entry_anchors=entry_anchors))
+        # Keep original paragraph breaks. Dense walls: one sentence per <p>, never merge.
+        if len(split_sentences(p)) >= 2 and len(p) >= 160:
+            out.append(render_sentence_paras(p, entry_anchors=entry_anchors))
         else:
-            sense = sense_of(p)
-            cls = f' class="sense-{sense}"' if sense != "other" else ""
-            out.append(f"<p{cls}>{md_inline(p, entry_anchors=entry_anchors)}</p>")
+            out.append(f"<p>{md_inline(p, entry_anchors=entry_anchors)}</p>")
     return "".join(out)
 
 
@@ -223,9 +221,9 @@ def render_clinical_context(entry: dict, entry_anchors: dict | None = None) -> s
     parts = [p.strip() for p in text.split("\n\n") if p.strip()]
     body_parts = []
     for p in parts:
-        if len(p) >= 220 and len(split_sentences(p)) >= 2:
+        if len(split_sentences(p)) >= 2 and len(p) >= 160:
             body_parts.append(
-                render_sense_groups(
+                render_sentence_paras(
                     p,
                     entry_anchors=entry_anchors,
                     inline_fn=lambda t, a=entry_anchors: md_inline_ctx(t, entry_anchors=a),
@@ -992,11 +990,15 @@ _LOCK_TOKEN = re.compile(
 # Clinical answer numbers worth a quiet weight — not every digit in a date or trial code.
 _CLIN_NUM_EMPH = re.compile(
     r"(?<![A-Za-z0-9-])("
+    # percent answers
     r"\d+(?:\.\d+)?%|"
+    # arm-vs-arm
     r"\d+(?:\.\d+)?\s*对\s*\d+(?:\.\d+)?|"
+    # HR / 风险比 value (CI paren stays outside this weight span)
     r"(?:HR|风险比)\s*\d+(?:\.\d+)?|"
     r"n\s*=\s*[\d,]+|"
-    r"\d+(?:\.\d+)?\s*个月"
+    # months only when clearly a duration answer (not a calendar year alone)
+    r"(?<![12]\d{3}-)(?<!年)(?<!月)\d+(?:\.\d+)?\s*个月"
     r")(?![A-Za-z0-9-])"
 )
 
@@ -1083,36 +1085,7 @@ def split_sentences(text: str) -> list[str]:
     return [p.strip() for p in parts if p.strip()]
 
 
-def group_sense_runs(sentences: list[str]) -> list[tuple[str, list[str]]]:
-    """Cluster consecutive sentences that share a clinical role."""
-    if not sentences:
-        return []
-    # Soft breaks inside the same clinical role when the reader needs a new breath.
-    _SOFT_BREAK = re.compile(
-        r"^(?:已核全球|另有|官方定性|下面按日期|同日\s*\d|安全性方面|方法与|在中国、)"
-    )
-    groups: list[tuple[str, list[str]]] = []
-    cur_sense = sense_of(sentences[0])
-    cur = [sentences[0]]
-    for sent in sentences[1:]:
-        sense = sense_of(sent)
-        if sense == "other" and len(sent) <= 48:
-            cur.append(sent)
-            continue
-        soft = bool(_SOFT_BREAK.search(sent)) and len(cur) >= 1
-        if sense == cur_sense and not soft:
-            cur.append(sent)
-            continue
-        if sense == "other" and cur_sense == "other" and not soft:
-            cur.append(sent)
-            continue
-        groups.append((cur_sense, cur))
-        cur_sense, cur = sense, [sent]
-    groups.append((cur_sense, cur))
-    return groups
-
-
-def render_sense_groups(
+def render_sentence_paras(
     text: str,
     entry_anchors: dict | None = None,
     entry: dict | None = None,
@@ -1120,7 +1093,11 @@ def render_sense_groups(
     p_class: str = "",
     inline_fn=None,
 ) -> str:
-    """Split display into meaning groups without changing wording."""
+    """One sentence (or original short breath) per block. Never merge across sentences.
+
+    Keeps clinical atom locking via md_inline. Optional sense-* class is only a cue
+    for spacing between already-separate lines — it does not join lines.
+    """
     inline_fn = inline_fn or (
         lambda t: md_inline(t, entry_anchors=entry_anchors, entry=entry, prefix=prefix)
     )
@@ -1131,21 +1108,38 @@ def render_sense_groups(
     if not sents:
         cls = f' class="{p_class}"' if p_class else ""
         return f"<p{cls}>{inline_fn(text)}</p>"
-
-    if len(sents) == 1 or (len(text) < 160 and len({sense_of(s) for s in sents}) == 1):
-        cls = f' class="{p_class}"' if p_class else ""
-        return f"<p{cls}>{inline_fn(text)}</p>"
-
-    groups = group_sense_runs(sents)
-    blocks = []
-    for sense, chunk in groups:
-        body = "".join(chunk)
-        classes = " ".join(c for c in (p_class, f"sense-{sense}") if c)
+    if len(sents) == 1:
+        sense = sense_of(sents[0])
+        classes = " ".join(c for c in (p_class, f"sense-{sense}" if sense != "other" else "") if c)
         cls_attr = f' class="{classes}"' if classes else ""
-        blocks.append(f"<p{cls_attr}>{inline_fn(body)}</p>")
-    if len(groups) == 1:
-        return blocks[0]
+        return f"<p{cls_attr}>{inline_fn(sents[0])}</p>"
+
+    blocks = []
+    for sent in sents:
+        sense = sense_of(sent)
+        classes = " ".join(c for c in (p_class, f"sense-{sense}" if sense != "other" else "") if c)
+        cls_attr = f' class="{classes}"' if classes else ""
+        blocks.append(f"<p{cls_attr}>{inline_fn(sent)}</p>")
     return f'<div class="sense-stack" role="group">{"".join(blocks)}</div>'
+
+
+# Back-compat alias: old name must not merge. Callers should prefer render_sentence_paras.
+def render_sense_groups(
+    text: str,
+    entry_anchors: dict | None = None,
+    entry: dict | None = None,
+    prefix: str | None = None,
+    p_class: str = "",
+    inline_fn=None,
+) -> str:
+    return render_sentence_paras(
+        text,
+        entry_anchors=entry_anchors,
+        entry=entry,
+        prefix=prefix,
+        p_class=p_class,
+        inline_fn=inline_fn,
+    )
 
 
 def situation_rows(slugs, by_slug, prefix: str) -> str:
@@ -1305,7 +1299,7 @@ def render_hub_details(hub: dict, prefix: str) -> str:
     raw_status = (entry.get("status") or "").strip()
     if raw_status and ( _ENTRY_DAY_REF_RE.search(raw_status) or len(raw_status) > 160 ):
         anchors = timeline_date_anchors(entry)
-        body = render_sense_groups(
+        body = render_sentence_paras(
             raw_status,
             entry_anchors=anchors,
             entry=entry,
@@ -1494,8 +1488,8 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
     if status:
         year_hint = str(entry.get("updated") or entry.get("date") or "")[:4]
         status_body, status_notes = split_corrections(status, year_hint)
-        # Keep wording intact; cluster by clinical meaning for scan rhythm.
-        status_paras = render_sense_groups(
+        # Keep wording intact; one sentence per line (never merge disclosures).
+        status_paras = render_sentence_paras(
             status_body,
             entry_anchors=entry_anchors,
             p_class="status-text",
@@ -1936,19 +1930,18 @@ def daily_adjacent_nav(day: dict, dailies) -> str:
 
 
 def render_verified_scan(body: str, entry_anchors: dict | None = None) -> str:
-    """Display-only: split verified body into meaning blocks without changing wording."""
+    """Display-only: one verified-line per sentence. Do not merge disclosures."""
     text = (body or "").strip()
     if not text:
         return ""
     blocks = []
     for para in [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]:
-        blocks.append(
-            render_sense_groups(
-                para,
-                entry_anchors=entry_anchors,
-                p_class="verified-line",
-            )
-        )
+        sents = split_sentences(para)
+        if not sents:
+            sents = [para]
+        for sent in sents:
+            html_line = md_inline(sent, entry_anchors=entry_anchors)
+            blocks.append(f'<p class="verified-line">{html_line}</p>')
     return "".join(blocks)
 
 
