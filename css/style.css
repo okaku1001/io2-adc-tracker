@@ -103,12 +103,51 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 
 .site-header {
+  /* iOS-like frosted glass: content scrolls under; paper tint stays */
   position: sticky;
   top: 0;
   z-index: 40;
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
+  isolation: isolate;
+  background: color-mix(in srgb, var(--bg) 58%, transparent);
+  -webkit-backdrop-filter: saturate(1.45) blur(22px);
+  backdrop-filter: saturate(1.45) blur(22px);
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 78%, transparent);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, #fff 62%, transparent),
+    0 0.5px 0 color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.site-header .brand-title,
+.site-header .nav a,
+.site-header .icon-btn {
+  /* keep chrome readable over blurred paper */
+  text-shadow: 0 0 12px color-mix(in srgb, var(--bg) 70%, transparent);
+}
+[data-theme="dark"] .site-header {
+  background: color-mix(in srgb, var(--bg) 52%, transparent);
+  -webkit-backdrop-filter: saturate(1.25) blur(22px);
+  backdrop-filter: saturate(1.25) blur(22px);
+  border-bottom-color: color-mix(in srgb, var(--line) 85%, transparent);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, #fff 14%, transparent),
+    0 0.5px 0 color-mix(in srgb, #000 40%, transparent);
+}
+[data-theme="dark"] .site-header .brand-title,
+[data-theme="dark"] .site-header .nav a,
+[data-theme="dark"] .site-header .icon-btn {
+  text-shadow: 0 0 14px color-mix(in srgb, var(--bg) 80%, transparent);
+}
+@media (min-width: 881px) {
+  .site-header {
+    /* desktop: quieter transparency, not a glass redesign */
+    background: color-mix(in srgb, var(--bg) 76%, transparent);
+    -webkit-backdrop-filter: saturate(1.2) blur(16px);
+    backdrop-filter: saturate(1.2) blur(16px);
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header {
+    background: color-mix(in srgb, var(--bg) 94%, transparent);
+  }
 }
 
 .header-inner {
@@ -2202,8 +2241,9 @@ body.briefing-js .briefing-bar {
   z-index: 30;
   margin: 0;
   padding: 0.45rem 1.1rem;
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: blur(14px);
+  background: color-mix(in srgb, var(--bg) 58%, transparent);
+  -webkit-backdrop-filter: saturate(1.45) blur(22px);
+  backdrop-filter: saturate(1.45) blur(22px);
   align-items: center;
 }
 body.briefing-js .briefing-bar .icon-btn {
