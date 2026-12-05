@@ -63,7 +63,9 @@ def load_layout():
     return load_json(path)
 
 
-_ENTRY_DAY_REF_RE = re.compile(r"见本条目\s*(\d{4}-\d{2}(?:-\d{2})?)\s*条")
+_ENTRY_DAY_REF_RE = re.compile(
+    r"(?:详见|见本条目|见)\s*(?:本条目\s*)?(\d{4}-\d{2}(?:-\d{2})?)\s*(?:时间线条目|时间线|条)"
+)
 
 
 def timeline_date_anchors(entry: dict) -> dict:
@@ -81,8 +83,20 @@ def timeline_date_anchors(entry: dict) -> dict:
     return out
 
 
-def linkify_same_entry_day_refs(text: str, anchors: dict) -> str:
-    """Turn「见本条目 YYYY-MM-DD 条」into markdown links to #ev-… when the date exists."""
+def entry_day_ref_href(entry: dict | None, eid: str, prefix: str | None) -> str:
+    """Hash-only on the entry page; path + hash on list/guide pages."""
+    if not entry or prefix is None:
+        return f"#{eid}"
+    return f"{entry_url(entry.get('slug') or '', prefix)}#{eid}"
+
+
+def linkify_same_entry_day_refs(
+    text: str,
+    anchors: dict,
+    entry: dict | None = None,
+    prefix: str | None = None,
+) -> str:
+    """Turn dated same-entry refs into markdown links when the date exists."""
     if not text or not anchors:
         return text or ""
 
@@ -90,26 +104,37 @@ def linkify_same_entry_day_refs(text: str, anchors: dict) -> str:
         eid = anchors.get(m.group(1))
         if not eid:
             return m.group(0)
-        return f"[{m.group(0)}](#{eid})"
+        href = entry_day_ref_href(entry, eid, prefix)
+        return f"[{m.group(0)}]({href})"
 
     return _ENTRY_DAY_REF_RE.sub(repl, text)
 
 
-def md_inline(text: str, entry_anchors: dict | None = None) -> str:
+_MD_HREF_RE = re.compile(
+    r"\[([^\]]+)\]\((https?://[^)\s]+|#[-A-Za-z0-9]+|(?:\.\./)*[A-Za-z0-9._/-]+\.html#[-A-Za-z0-9]+)\)"
+)
+
+
+def md_inline(
+    text: str,
+    entry_anchors: dict | None = None,
+    entry: dict | None = None,
+    prefix: str | None = None,
+) -> str:
     if not text:
         return ""
     if entry_anchors:
-        text = linkify_same_entry_day_refs(text, entry_anchors)
+        text = linkify_same_entry_day_refs(text, entry_anchors, entry=entry, prefix=prefix)
     s = html.escape(text)
 
     def repl_link(m):
         href = html.unescape(m.group(2))
         label = m.group(1)
-        if href.startswith("#"):
+        if href.startswith("#") or ".html#" in href:
             return f'<a href="{html.escape(href, quote=True)}">{label}</a>'
         return f'<a href="{html.escape(href, quote=True)}" rel="noopener noreferrer">{label}</a>'
 
-    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|#[-A-Za-z0-9]+)\)", repl_link, s)
+    s = _MD_HREF_RE.sub(repl_link, s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = s.replace("\n", "<br>")
     return s
@@ -134,7 +159,7 @@ def md_inline_ctx(text: str, entry_anchors: dict | None = None) -> str:
         href = html.unescape(m.group(2))
         return f'<a href="{html.escape(href, quote=True)}">{m.group(1)}</a>'
 
-    s = re.sub(r"\[([^\]]+)\]\(((?:https?://|\.\./|#)[^)\s]+)\)", repl_link, s)
+    s = re.sub(r"\[([^\]]+)\]\(((?:https?://|\.\./|#|[A-Za-z0-9._/-]+\.html#)[^)\s]+)\)", repl_link, s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = s.replace("\n", "<br>")
     return s
@@ -1047,6 +1072,26 @@ def render_hub_details(hub: dict, prefix: str) -> str:
             )
     status = entry_status_line(entry)
     status_html = f'<p class="guide-status">{html.escape(status)}</p>' if status else ""
+    raw_status = (entry.get("status") or "").strip()
+    if raw_status and _ENTRY_DAY_REF_RE.search(raw_status):
+        anchors = timeline_date_anchors(entry)
+        parts = re.findall(r"[^。！？!?]+[。！？!]?", raw_status)
+        parts = [p.strip() for p in parts if p.strip()]
+        if len(parts) > 1:
+            body = "".join(
+                f'<p>{md_inline(p, entry_anchors=anchors, entry=entry, prefix=prefix)}</p>'
+                for p in parts
+            )
+        else:
+            body = f"<p>{md_inline(raw_status, entry_anchors=anchors, entry=entry, prefix=prefix)}</p>"
+        status_html += (
+            '<section class="guide-current" aria-labelledby="guide-current-'
+            + html.escape(slug)
+            + '">'
+            f'<p class="guide-current-label" id="guide-current-{html.escape(slug)}">当前状态</p>'
+            f"{body}"
+            "</section>"
+        )
     child_n = len(hub["children"])
     hub_count = f"<span>{child_n} 条相关</span>" if child_n else ""
     hub_latest = render_latest_meta(latest_among([entry] + hub["children"]))

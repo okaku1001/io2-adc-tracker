@@ -1690,6 +1690,27 @@ table.data th { background: var(--chip); font-weight: 600; }
   -webkit-line-clamp: 3;
 }
 
+.guide-current {
+  margin: 0.55rem 0 0.85rem;
+}
+.guide-current-label {
+  margin: 0 0 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+}
+.guide-current p {
+  margin: 0 0 0.5rem;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+.guide-current p:last-child { margin-bottom: 0; }
+
 .guide-mod,
 .guide-index-row {
   scroll-margin-top: 5rem;
