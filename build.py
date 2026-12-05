@@ -1110,12 +1110,18 @@ def lock_html_text_nodes(fragment: str) -> str:
     """Apply prose_html to text nodes inside an HTML fragment; leave tags intact."""
     if not fragment:
         return ""
-    # Strip prior clin-atom / num wrappers so rebuild reapplies latest lock rules.
-    fragment = re.sub(
-        r'</?span\b[^>]*\b(?:clin-atom|num|nw)\b[^>]*>',
-        "",
-        fragment,
-    )
+    # Unwrap prior clin-atom / num / nw spans completely (open + close).
+    # Closing </span> has no class; stripping only classed openers leaves orphans.
+    for _ in range(4):
+        nxt = re.sub(
+            r"<span\b(?=[^>]*\b(?:clin-atom|num|nw)\b)[^>]*>(.*?)</span>",
+            lambda m: m.group(1),
+            fragment,
+            flags=re.S,
+        )
+        if nxt == fragment:
+            break
+        fragment = nxt
     out = []
     for m in re.finditer(r"(<[^>]+>)|([^<]+)", fragment):
         tag, plain = m.group(1), m.group(2)
