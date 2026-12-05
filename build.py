@@ -409,21 +409,82 @@ def entry_search_text(entry: dict) -> str:
     )
 
 
-def scan_anchor_html(entry: dict | None, limit_drugs: int = 2) -> str:
-    """Display-only scan chips from existing kicker/drugs; do not rewrite headlines."""
+def scan_anchor_html(
+    entry: dict | None,
+    limit_drugs: int = 2,
+    limit_inds: int = 2,
+) -> str:
+    """Display-only clinical scan chips. Prefer indication → drug → role; do not rewrite headlines."""
     if not entry:
         return ""
     bits = []
-    kicker = (entry.get("kicker") or "").strip()
-    if kicker:
-        bits.append(f'<span class="scan-chip is-kicker">{html.escape(kicker)}</span>')
+    seen: set[str] = set()
+    for ind in (entry.get("indications") or [])[:limit_inds]:
+        ind = (ind or "").strip()
+        if not ind or ind in seen:
+            continue
+        seen.add(ind)
+        bits.append(f'<span class="scan-chip is-indication">{html.escape(ind)}</span>')
     for d in (entry.get("drugs") or [])[:limit_drugs]:
         d = (d or "").strip()
-        if d and d != kicker:
-            bits.append(f'<span class="scan-chip">{html.escape(d)}</span>')
+        if not d or d in seen:
+            continue
+        seen.add(d)
+        bits.append(f'<span class="scan-chip is-drug">{html.escape(d)}</span>')
+    kicker = (entry.get("kicker") or "").strip()
+    if kicker and kicker not in seen:
+        bits.append(f'<span class="scan-chip is-role">{html.escape(kicker)}</span>')
+    for g in (entry.get("grades_present") or [])[:1]:
+        g = (g or "").strip()
+        if g and g not in seen:
+            bits.append(f'<span class="scan-chip is-grade">{html.escape(g)}</span>')
+            break
     if not bits:
         return ""
     return f'<p class="scan-anchors" aria-hidden="true">{"".join(bits)}</p>'
+
+
+def render_clinical_strip(entry: dict) -> str:
+    """Structured clinical facets for dossier mastheads. Uses existing fields only."""
+    facets: list[tuple[str, str]] = []
+    inds = [x for x in (entry.get("indications") or []) if (x or "").strip()]
+    if inds:
+        facets.append(("适应症", chips(inds)))
+    drugs = [x for x in (entry.get("drugs") or []) if (x or "").strip()]
+    if drugs:
+        facets.append(("药物", chips(drugs)))
+    grades = [x for x in (entry.get("grades_present") or []) if (x or "").strip()]
+    if grades:
+        facets.append(("来源", "".join(badge(g) for g in grades)))
+    companies = [x for x in (entry.get("companies") or []) if (x or "").strip()]
+    if companies:
+        facets.append(("机构", chips(companies[:4])))
+    if not facets:
+        return ""
+    parts = []
+    for label, vals in facets:
+        parts.append(
+            '<div class="clinical-facet">'
+            f'<span class="facet-label">{html.escape(label)}</span>'
+            f'<span class="facet-vals">{vals}</span>'
+            "</div>"
+        )
+    return (
+        '<div class="clinical-strip" role="group" aria-label="临床标注">'
+        + "".join(parts)
+        + "</div>"
+    )
+
+
+def render_indication_mini(entry: dict, limit: int = 3) -> str:
+    inds = [(x or "").strip() for x in (entry.get("indications") or []) if (x or "").strip()]
+    if not inds:
+        return ""
+    chips_html = "".join(
+        f'<span class="ind-chip">{html.escape(x)}</span>' for x in inds[:limit]
+    )
+    more = f'<span class="ind-more">+{len(inds) - limit}</span>' if len(inds) > limit else ""
+    return f'<p class="ind-row" aria-label="适应症">{chips_html}{more}</p>'
 
 
 def build_search_index(entries, layout: dict) -> dict:
@@ -739,10 +800,12 @@ def entry_status_line(entry: dict) -> str:
 def render_guide_row(entry: dict, prefix: str, compact: bool, extra_class: str = "") -> str:
     sub = "" if compact else entry_status_line(entry)
     sub_html = f'<p class="catalog-sub">{prose_html(sub)}</p>' if sub else ""
+    ind_html = render_indication_mini(entry)
     cls = f"catalog-row{(' ' + extra_class) if extra_class else ''}"
     return f"""<a class="{cls}" href="{html.escape(entry_url(entry['slug'], prefix))}">
     <p class="kicker">{html.escape(entry.get('kicker', ''))}</p>
     <h4 class="catalog-title">{html.escape(entry['title'])}</h4>
+    {ind_html}
     {sub_html}
   </a>"""
 
@@ -1366,6 +1429,7 @@ def render_hub_details(hub: dict, prefix: str) -> str:
     hub_latest = render_latest_meta(latest_among([entry] + hub["children"]))
     kicker = html.escape(entry.get("kicker", ""))
     kicker_html = f'<span class="kicker">{kicker}</span>' if kicker else ""
+    hub_inds = render_indication_mini(entry, limit=4)
     hub_search = html.escape(entry_search_text(entry))
     return (
         f'<details class="guide-mod is-hub" id="{html.escape(slug)}" data-search="{hub_search}">'
@@ -1375,6 +1439,7 @@ def render_hub_details(hub: dict, prefix: str) -> str:
         f'<span class="guide-mod-meta">{hub_count}{hub_latest}</span>'
         f"</summary>"
         f'<div class="guide-mod-body">'
+        f"{hub_inds}"
         f"{status_html}"
         f'<p class="guide-open-entry"><a href="{open_href}">打开该条目</a></p>'
         f'{"".join(clusters_html)}'
@@ -1492,13 +1557,6 @@ def event_anchor(date: str, index: int) -> str:
 
 
 def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
-    companies = chips(entry.get("companies", []))
-    drugs = chips(entry.get("drugs", []))
-    inds = chips(entry.get("indications", []))
-    labels = []
-    for g in entry.get("grades_present", []):
-        labels.append(badge(g))
-
     events = sorted(entry.get("timeline", []), key=lambda item: date_key(item["date"]), reverse=True)
     entry_anchors = {}
     for i, ev in enumerate(events):
@@ -1580,12 +1638,13 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
         skips = (skips or []) + [("#entry-toc", "本页目录")]
     entry_up_html = render_entry_upcoming(entry, site)
     up_block = f"  {entry_up_html}\n" if entry_up_html else ""
+    clinical_strip = render_clinical_strip(entry)
     body = f"""<article class="entry-layout">
   <header class="entry-header">
     <p class="kicker">{html.escape(entry.get('kicker', '临床条目'))}</p>
     <h1>{html.escape(entry['title'])}</h1>
     <p class="lede muted">{md_inline(entry.get('subtitle', ''), entry_anchors=entry_anchors)}</p>
-    <div class="card-foot">{companies}{drugs}{inds}{''.join(labels)}</div>
+    {clinical_strip}
   </header>
   {verified_html}
   {status_html}
@@ -1657,7 +1716,7 @@ def entries_index(entries, site, layout=None):
   <h3 class="entry-title">{html.escape(e['title'])}</h3>
   {sub_html}
   <p class="entry-meta"><time datetime="{html.escape(updated)}">{html.escape(fmt_date(updated))}</time></p>
-  <div class="card-foot">{chips(e.get('drugs', [])[:3])}{chips(e.get('indications', [])[:2])}</div>
+  <div class="card-foot">{chips(e.get('indications', [])[:3])}{chips(e.get('drugs', [])[:2])}</div>
 </a>"""
         )
     group_btns = '<button class="filter-btn" type="button" data-key="group" data-val="全部" aria-pressed="true">全部</button>'
@@ -2080,7 +2139,7 @@ def home(entries, dailies, site, layout=None):
         blurb_html = f'<p class="lead-blurb">{typographic_html(blurb)}</p>' if blurb else ""
         scan = scan_anchor_html(lead.get("entry"))
         lead_html = f"""<a class="lead" href="{html.escape(lead['href'])}">
-  <p class="lead-date">{html.escape(lead['date'])}</p>
+  <p class="lead-meta"><span class="lead-date">{html.escape(lead['date'])}</span><span class="lead-kind">已核更新</span></p>
   {scan}
   <h3 class="lead-title">{lock_tokens(lead.get("headline") or "")}</h3>
   {blurb_html}
@@ -2105,6 +2164,7 @@ def home(entries, dailies, site, layout=None):
         brief_link = '<a class="briefing-entry" href="briefing.html">今日简报</a>'
     news_block = f"""<section class="briefing-news" aria-labelledby="recent-h">
   <div class="section-h">
+    <p class="section-eyebrow">已核临床与监管</p>
     <h2 id="recent-h">最近新了什么</h2>
     <p class="section-links">{brief_link}<a href="daily/index.html">全部日期</a></p>
   </div>
@@ -2121,7 +2181,8 @@ def home(entries, dailies, site, layout=None):
         track_id="upcoming-preview",
     )
     as_of = html.escape(site.get("source_as_of", "2026-11-10"))
-    body = f"""<p class="meta-row home-as-of">资料截至 {as_of}（北京时间）</p>
+    body = f"""<p class="site-domain">生物医药 · 已核临床与监管动态</p>
+<p class="meta-row home-as-of">资料截至 {as_of}（北京时间）</p>
 <div class="home-board">
 {news_block}
 {up_block}
@@ -2151,6 +2212,7 @@ def pipeline_page(entries, site, layout=None):
   <p class="empty-state-actions"><button type="button" class="empty-action" data-pipeline-clear>清除搜索</button></p>
 </div>"""
     body = f"""<header class="hero">
+  <p class="section-eyebrow">按品种查阅试验、合作与竞争</p>
   <h1>{html.escape(title)}</h1>
   {intro_html}
 </header>

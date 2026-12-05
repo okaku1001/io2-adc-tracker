@@ -327,3 +327,27 @@ blockquote cite {
   }
   .site-footer { padding: 1.1rem 0.9rem 2rem; }
 }
+
+
+/* life-science presence alignment */
+.hub > .kicker {
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 650;
+}
+.hub > h1 {
+  letter-spacing: -0.02em;
+}
+.hub > h2 {
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  font-weight: 650;
+  margin-top: 1.85rem;
+  padding-bottom: 0.4rem;
+  box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--line) 88%, transparent);
+}
+.hub-meta {
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
