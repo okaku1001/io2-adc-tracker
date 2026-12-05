@@ -2170,7 +2170,6 @@ def home(entries, dailies, site, layout=None):
         brief_link = '<a class="briefing-entry" href="briefing.html">今日简报</a>'
     news_block = f"""<section class="briefing-news" aria-labelledby="recent-h">
   <div class="section-h">
-    <p class="section-eyebrow">已核临床与监管</p>
     <h2 id="recent-h">最近新了什么</h2>
     <p class="section-links">{brief_link}<a href="daily/index.html">全部日期</a></p>
   </div>
@@ -2218,7 +2217,6 @@ def pipeline_page(entries, site, layout=None):
   <p class="empty-state-actions"><button type="button" class="empty-action" data-pipeline-clear>清除搜索</button></p>
 </div>"""
     body = f"""<header class="hero">
-  <p class="section-eyebrow">按品种查阅试验、合作与竞争</p>
   <h1>{html.escape(title)}</h1>
   {intro_html}
 </header>
