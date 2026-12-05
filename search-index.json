@@ -5,7 +5,7 @@
       "title": "依沃西",
       "label": "依沃西（管线）",
       "href": "pipeline.html#product-ivonescimab",
-      "search": "依沃西 product-ivonescimab ivonescimab-china harmoni-fda ivonescimab-china harmoni-a harmoni-2 harmoni-3 harmoni-6 harmoni-7 harmoni-10 harmoni-gi1 ea2251 other-harmoni ivonescimab-perioperative ivonescimab-trials ivonescimab-esmo-2026 smt112-216 harmoni-bc1 harmoni-gu1 harmoni-gi3 pumitamig tivunatamig mk-2010 domestic-pd1vegf crescent-cr001 head-to-head-map rc148 sac-tmt summit-az adc-hs20093 adc-sys6043 sone-ve akeso-adc adc-other summit-az adc-hs20093 adc-sys6043 sone-ve adc-other pumitamig rosetta-breast-01 tivunatamig mk-2010 domestic-pd1vegf rc148 crescent-cr001 head-to-head-map sac-tmt"
+      "search": "依沃西 product-ivonescimab ivonescimab-china harmoni-fda ivonescimab-china harmoni-a harmoni-2 harmoni-3 harmoni-6 harmoni-7 harmoni-10 harmoni-gi1 ea2251 other-harmoni ivonescimab-perioperative ivonescimab-trials ivonescimab-esmo-2026 smt112-216 harmoni-bc1 harmoni-gu1 harmoni-gi3 pumitamig tivunatamig mk-2010 domestic-pd1vegf crescent-cr001 head-to-head-map rc148 sac-tmt summit-az adc-hs20093 adc-sys6043 sone-ve ak146d1 ak138d1 adc-other summit-az adc-hs20093 adc-sys6043 sone-ve adc-other pumitamig rosetta-breast-01 tivunatamig mk-2010 domestic-pd1vegf rc148 crescent-cr001 head-to-head-map sac-tmt"
     },
     {
       "id": "product-cadonilimab",
@@ -311,13 +311,6 @@
       "search": "依若奇（爱达罗） 康方自主研发的靶向 IL-12/IL-23 共用 p40 亚基单抗，商品名爱达罗，通用名 ebdarokimab（依若奇单抗）。2025-04-18 公司宣布中重度斑块状银屑病成人适应症获 NMPA 批准；2026 中期报告写该适应症已于 2025 年 11 月纳入最新版医保目录。 依若奇同时抑制 IL-12 和 IL-23 通路。公司获批稿写共开展 5 项临床研究，其中 2 项关键 III 期提供第 16 周和第 52 周数据：135 mg 在第 0、4 周各注射 1 针后，第 16 周 PASI 75 为 79.4%；维持期每 12 周 1 次，第 52 周 PASI 75 为 77.9%；全年 4 次皮下注射。数字按公司中英文获批稿记录。 已上市。2025-04-18 公司中英文稿宣布，中重度斑块状银屑病成人患者适应症获 NMPA 批准。2026 中期报告写，2025 年 11 月该适应症纳入最新版医保目录。不写批件号，也不把 4 月 18 日发稿日写成批件日。医保时点以已打开的中报为准。 已上市 · 自免 康方生物 依若奇 银屑病 AK101 ebdarokimab 爱达罗 愛達羅 "
     },
     {
-      "slug": "akeso-adc",
-      "title": "康方自研 ADC",
-      "kicker": "自研管线",
-      "href": "entries/akeso-adc.html",
-      "search": "康方自研 ADC AK146D1（TROP2/Nectin-4 双抗 ADC）和 AK138D1（HER3 ADC）已与依沃西联用进入早期临床。AK146D1 首次人体 I 期登记已列入与卡度尼利或依沃西的联用组。 康方把自研 ADC 接到依沃西上，是中国市场的闭环，也是对外授权的期权。它们目前都还没有可以拿来讨论疗效的随机数据。 已有首例患者入组的 II 期或 Ib/II 期，尚无随机疗效数据。康方申办的首次人体 I 期 NCT06929663 仍在招募；2026-11-12 登记更新后增加与依沃西、卡度尼利的联用组，计划入组 166 例（估计），登记页未见结果。 AK158D1 的首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。 自研管线 康方生物 AK146D1 AK138D1 依沃西 卡度尼利 NSCLC 乳腺癌 晚期实体瘤 AK157D1 AK158D1 NCT06929663 AK146D1-102 NCT07939919 AK158D1-101 "
-    },
-    {
       "slug": "ebronucimab",
       "title": "伊努西（伊喜宁）",
       "kicker": "已上市 · PCSK9",
@@ -379,6 +372,34 @@
       "kicker": "早期临床",
       "href": "entries/akeso-early.html",
       "search": "康方早期临床品种 中报或官网已点名、且能在登记库或中报里核对到名称与阶段的早期品种：AK129、AK131、AK132、AK137、AK135、AK150、AK152、AK154。核不到阶段或登记的不单独立条。 这些分子被 2026 中报点名，其中 AK131（PD-1/CD73）、AK132（Claudin18.2/CD47）、AK137（CD73/LAG-3）在中报里只写「正在评估」，但 ClinicalTrials.gov 已有 I 期登记，故并入本条而不是空页。各登记的最后更新日期不一，不能把「尚未招募」或「招募中」自动理解成 2026-11-26 当天的入组实况。 名称与靶点以 2026 中报为准；阶段以登记库官方标题为主，中报另有表述的并列。截至 2026-11-26，仅 AK129（NCT06943820）和 AK131（NCT06166888）在 ClinicalTrials.gov 显示招募中；其余可见登记多为尚未招募或状态未知，且部分最后更新较早。 早期临床 康方生物 AK129 AK131 AK132 AK137 AK135 AK150 AK152 AK154 实体瘤 经典型霍奇金淋巴瘤 化疗诱导周围神经病变 阿尔茨海默病 AK129 NCT06943820 AK131 NCT06166888 AK132 NCT06166472 AK137 NCT06691360 AK135 NCT06860789 AK150 NCT07566247 AK152 NCT07301502 AK154 NCT06913218 AK132 是 Claudin18.2/CD47 双抗，仍在早期临床。临床背景与 Sone-Ve 相同，都建立在 vol.117 对这个靶点的病理说明上，而不是建立在任何疗效数字上。这段对照只说明 AK132，并不覆盖本条目里的其他早期品种。这种病在诊室里的路径，见[疾病：胃癌](../diseases/gastric.html)。"
+    },
+    {
+      "slug": "ak146d1",
+      "title": "AK146D1（TROP2/Nectin-4 双抗 ADC）",
+      "kicker": "II 期 · 双抗 ADC",
+      "href": "entries/ak146d1.html",
+      "search": "AK146D1（TROP2/Nectin-4 双抗 ADC） TROP2/Nectin-4 双抗 ADC。已与依沃西联用进入早期临床。首次人体 I 期登记已列入与卡度尼利或依沃西的联用组。 康方把自研 ADC 接到依沃西上，是中国市场的闭环，也是对外授权的期权。目前还没有可以拿来讨论疗效的随机数据。 已有联合依沃西的 NSCLC II 期首例患者入组，尚无随机疗效数据。康方申办的首次人体 I 期 NCT06929663 仍在招募；2026-11-12 登记更新后增加与依沃西、卡度尼利的联用组，计划入组 166 例（估计），登记页未见结果。 II 期 · 双抗 ADC 康方生物 AK146D1 依沃西 卡度尼利 NSCLC 乳腺癌 晚期实体瘤 AK146D1 NCT06929663 AK146D1-102 NCT07591090 "
+    },
+    {
+      "slug": "ak138d1",
+      "title": "AK138D1（HER3 ADC）",
+      "kicker": "Ib/II 期 · HER3 ADC",
+      "href": "entries/ak138d1.html",
+      "search": "AK138D1（HER3 ADC） HER3 ADC。已与依沃西联用进入早期临床。 AK138D1 是 HER3 ADC，已与依沃西联用进入早期临床。目前还没有可以拿来讨论疗效的随机数据。 联合或不联合依沃西的乳腺癌 Ib/II 期 NCT07560124，尚未招募（以当时材料为准）。尚无随机疗效数据。 Ib/II 期 · HER3 ADC 康方生物 AK138D1 依沃西 乳腺癌 AK138D1 NCT07560124 "
+    },
+    {
+      "slug": "ak157d1",
+      "title": "AK157D1（B7-H3 ADC）",
+      "kicker": "I 期 · B7-H3 ADC",
+      "href": "entries/ak157d1.html",
+      "search": "AK157D1（B7-H3 ADC） B7-H3 ADC。2026 年 8 月获批 I 期。 AK157D1 是 B7-H3 ADC，2026 年 8 月获批 I 期。 AK157D1 是 B7-H3 ADC，2026 年 8 月获批 I 期。 I 期 · B7-H3 ADC 康方生物 AK157D1  AK157D1 "
+    },
+    {
+      "slug": "ak158d1",
+      "title": "AK158D1（EGFR/TROP2 双抗 ADC）",
+      "kicker": "I 期 · 双抗 ADC",
+      "href": "entries/ak158d1.html",
+      "search": "AK158D1（EGFR/TROP2 双抗 ADC） EGFR/TROP2 双抗 ADC。2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。首次人体 I 期 NCT07939919 尚未招募。 AK158D1 是 EGFR/TROP2 双抗 ADC。首次人体 I 期尚未招募，尚无可以拿来讨论疗效的随机数据。 AK158D1 是 EGFR/TROP2 双抗 ADC，2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。 I 期 · 双抗 ADC 康方生物 AK158D1 晚期实体瘤 AK158D1 NCT07939919 AK158D1-101 "
     }
   ]
 }

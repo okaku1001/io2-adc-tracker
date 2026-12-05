@@ -42,7 +42,8 @@
               "adc-hs20093",
               "adc-sys6043",
               "sone-ve",
-              "akeso-adc",
+              "ak146d1",
+              "ak138d1",
               "adc-other"
             ]
           },
@@ -227,7 +228,16 @@
           "slug": "ak139"
         },
         {
-          "slug": "akeso-adc"
+          "slug": "ak146d1"
+        },
+        {
+          "slug": "ak138d1"
+        },
+        {
+          "slug": "ak157d1"
+        },
+        {
+          "slug": "ak158d1"
         },
         {
           "slug": "akeso-early"

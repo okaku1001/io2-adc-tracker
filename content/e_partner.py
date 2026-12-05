@@ -163,46 +163,213 @@ ENTRIES.append({
 })
 
 ENTRIES.append({
-    "slug": "akeso-adc",
-    "title": "康方自研 ADC",
-    "subtitle": "AK146D1（TROP2/Nectin-4 双抗 ADC）和 AK138D1（HER3 ADC）已与依沃西联用进入早期临床。",
-    "kicker": "自研管线",
-    "group": "partner",
-    "priority": 21,
-    "companies": ["康方生物"],
-    "drugs": ["AK146D1", "AK138D1", "依沃西"],
-    "indications": ["NSCLC", "乳腺癌"],
-    "aliases": ["AK157D1", "AK158D1"],
-    "updated": "2026-10-08",
-    "status": "已有首例患者入组的 II 期或 Ib/II 期，尚无随机疗效数据。",
-    "summary": "康方把自研 ADC 接到依沃西上，是中国市场的闭环，也是对外授权的期权。它们目前都还没有可以拿来讨论疗效的随机数据。",
+    "slug": "ak146d1",
+    "title": "AK146D1（TROP2/Nectin-4 双抗 ADC）",
+    "subtitle": "TROP2/Nectin-4 双抗 ADC。已与依沃西联用进入早期临床。首次人体 I 期登记已列入与卡度尼利或依沃西的联用组。",
+    "kicker": "II 期 · 双抗 ADC",
+    "group": "akeso-other",
+    "priority": 27,
+    "companies": [
+        "康方生物"
+    ],
+    "drugs": [
+        "AK146D1",
+        "依沃西",
+        "卡度尼利"
+    ],
+    "indications": [
+        "NSCLC",
+        "乳腺癌",
+        "晚期实体瘤"
+    ],
+    "aliases": [
+        "AK146D1",
+        "NCT06929663",
+        "AK146D1-102",
+        "NCT07591090"
+    ],
+    "updated": "2026-11-12",
+    "status": "已有联合依沃西的 NSCLC II 期首例患者入组，尚无随机疗效数据。康方申办的首次人体 I 期 NCT06929663 仍在招募；2026-11-12 登记更新后增加与依沃西、卡度尼利的联用组，计划入组 166 例（估计），登记页未见结果。",
+    "summary": "康方把自研 ADC 接到依沃西上，是中国市场的闭环，也是对外授权的期权。目前还没有可以拿来讨论疗效的随机数据。",
+    "timeline": [
+        {
+            "date": "2026-07-20",
+            "title": "AK146D1 联合依沃西的 NSCLC II 期首例患者入组",
+            "grades": [
+                "一手"
+            ],
+            "body": "AK146D1 是 TROP2/Nectin-4 双抗 ADC，连接子为 MC-AAA，载荷为 DXd。乳腺癌 II 期 NCT07591090 的首例患者新闻发于 2026-08-10，实际开始日期为 2026-07-17。",
+            "sources": [
+                {
+                    "label": "NCT07591090",
+                    "url": "https://clinicaltrials.gov/study/NCT07591090",
+                    "grade": "一手"
+                },
+                {
+                    "label": "康方新闻 2026-08-10",
+                    "url": "https://akesobio.com/cn/media/akeso-news/20260810/",
+                    "grade": "一手"
+                }
+            ]
+        },
+        {
+            "date": "2026-11-12",
+            "title": "AK146D1 首次人体 I 期登记扩充卡度尼利、依沃西联用组，计划入组调至 166 例",
+            "grades": [
+                "一手"
+            ],
+            "body": "康方申办的首次人体 I 期 NCT06929663（方案号 AK146D1-102）仍为招募中，实际开始日期仍是 2025-07-02。适应症为晚期实体瘤，分期为 I 期（正式标题写作 Phase Ia），设计为非随机、序贯给药。\n\n对照 2026-11-12 08:18（北京时间）的 ClinicalTrials.gov 快照，当时简称是 A Study of AK146D1 for Injection in the Treatment of Advanced Solid Tumors，干预只列注射用 AK146D1 单药，计划入组 48 例（估计），估计主要完成日期 2026-11-05，估计完成日期 2027-05-05，上次更新发布日为 2025-07-17。\n\n登记页于 2026-11-12 发布更新（提交日 2026-11-06）后，简称改为 A Study of AK146D1 as Monotherapy and in Combination With AK104 or AK112, in the Treatment of Advanced Solid Tumors；正式标题写明评估注射用 AK146D1（Trop2/Nectin4 双抗 ADC）单药及联合 AK104 或 AK112 的安全性、耐受性、药代动力学和抗肿瘤疗效。试验组现列三组：AK146D1 单药、AK146D1 联合依沃西（AK112）、AK146D1 联合卡度尼利（AK104）。计划入组改为 166 例（估计）。估计主要完成日期改为 2028-06-30，估计完成日期改为 2028-12-30。主要终点为剂量限制毒性（治疗最初 3 周）和不良事件（签署知情同意至末次用药后 90 天）。登记页目前列出的试验中心为澳大利亚悉尼 Scientia Clinical Research，状态为招募中。未见结果登记。估计完成日期不等于已经读出。\n\n11-12 港交所未见对应公告。公司官网中文新闻截至 2026-11-13 最新仍为 11-06 的 Nature Medicine 稿，未见此项说明。",
+            "sources": [
+                {
+                    "label": "ClinicalTrials.gov NCT06929663（更新发布日 2026-11-12；对照 11-12 08:18 快照）",
+                    "url": "https://clinicaltrials.gov/study/NCT06929663",
+                    "grade": "一手"
+                }
+            ]
+        }
+    ]
+})
+
+ENTRIES.append({
+    "slug": "ak138d1",
+    "title": "AK138D1（HER3 ADC）",
+    "subtitle": "HER3 ADC。已与依沃西联用进入早期临床。",
+    "kicker": "Ib/II 期 · HER3 ADC",
+    "group": "akeso-other",
+    "priority": 28,
+    "companies": [
+        "康方生物"
+    ],
+    "drugs": [
+        "AK138D1",
+        "依沃西"
+    ],
+    "indications": [
+        "乳腺癌"
+    ],
+    "aliases": [
+        "AK138D1",
+        "NCT07560124"
+    ],
+    "updated": "2026-06-15",
+    "status": "联合或不联合依沃西的乳腺癌 Ib/II 期 NCT07560124，尚未招募（以当时材料为准）。尚无随机疗效数据。",
+    "summary": "AK138D1 是 HER3 ADC，已与依沃西联用进入早期临床。目前还没有可以拿来讨论疗效的随机数据。",
     "timeline": [
         {
             "date": "2026-06-15",
             "title": "AK138D1 联合或不联合依沃西的乳腺癌 Ib/II 期见诸新闻",
-            "grades": ["一手", "未核实"],
+            "grades": [
+                "一手",
+                "未核实"
+            ],
             "body": "登记号 NCT07560124，尚未招募（以当时材料为准）。公司称在中国和澳大利亚的早期研究中未见间质性肺病。药物抗体比 8 这一说法来自二手，未核实。",
             "sources": [
-                {"label": "NCT07560124", "url": "https://clinicaltrials.gov/study/NCT07560124", "grade": "一手"},
-                {"label": "康方新闻 2026-06-15", "url": "https://akesobio.com/cn/media/akeso-news/20260615/", "grade": "一手"}
+                {
+                    "label": "NCT07560124",
+                    "url": "https://clinicaltrials.gov/study/NCT07560124",
+                    "grade": "一手"
+                },
+                {
+                    "label": "康方新闻 2026-06-15",
+                    "url": "https://akesobio.com/cn/media/akeso-news/20260615/",
+                    "grade": "一手"
+                }
             ]
-        },
-        {
-            "date": "2026-07-20",
-            "title": "AK146D1 联合依沃西的 NSCLC II 期首例患者入组",
-            "grades": ["一手"],
-            "body": "AK146D1 是 TROP2/Nectin-4 双抗 ADC，连接子为 MC-AAA，载荷为 DXd。乳腺癌 II 期 NCT07591090 的首例患者新闻发于 2026-08-10，实际开始日期为 2026-07-17。",
-            "sources": [
-                {"label": "NCT07591090", "url": "https://clinicaltrials.gov/study/NCT07591090", "grade": "一手"},
-                {"label": "康方新闻 2026-08-10", "url": "https://akesobio.com/cn/media/akeso-news/20260810/", "grade": "一手"}
-            ]
-        },
+        }
+    ]
+})
+
+ENTRIES.append({
+    "slug": "ak157d1",
+    "title": "AK157D1（B7-H3 ADC）",
+    "subtitle": "B7-H3 ADC。2026 年 8 月获批 I 期。",
+    "kicker": "I 期 · B7-H3 ADC",
+    "group": "akeso-other",
+    "priority": 29,
+    "companies": [
+        "康方生物"
+    ],
+    "drugs": [
+        "AK157D1"
+    ],
+    "indications": [],
+    "aliases": [
+        "AK157D1"
+    ],
+    "updated": "2026-08",
+    "status": "AK157D1 是 B7-H3 ADC，2026 年 8 月获批 I 期。",
+    "summary": "AK157D1 是 B7-H3 ADC，2026 年 8 月获批 I 期。",
+    "timeline": [
         {
             "date": "2026-08",
-            "title": "更早的 ADC：AK157D1 与 AK158D1",
-            "grades": ["一手"],
-            "body": "AK157D1 是 B7-H3 ADC，2026 年 8 月获批 I 期。AK158D1 是 EGFR/TROP2 双抗 ADC，2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。",
-            "sources": [{"label": "康方公开披露", "grade": "一手"}]
+            "title": "AK157D1 获批 I 期",
+            "grades": [
+                "一手"
+            ],
+            "body": "AK157D1 是 B7-H3 ADC，2026 年 8 月获批 I 期。",
+            "sources": [
+                {
+                    "label": "康方公开披露",
+                    "grade": "一手"
+                }
+            ]
+        }
+    ]
+})
+
+ENTRIES.append({
+    "slug": "ak158d1",
+    "title": "AK158D1（EGFR/TROP2 双抗 ADC）",
+    "subtitle": "EGFR/TROP2 双抗 ADC。2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。首次人体 I 期 NCT07939919 尚未招募。",
+    "kicker": "I 期 · 双抗 ADC",
+    "group": "akeso-other",
+    "priority": 30,
+    "companies": [
+        "康方生物"
+    ],
+    "drugs": [
+        "AK158D1"
+    ],
+    "indications": [
+        "晚期实体瘤"
+    ],
+    "aliases": [
+        "AK158D1",
+        "NCT07939919",
+        "AK158D1-101"
+    ],
+    "updated": "2026-11-16",
+    "status": "AK158D1 是 EGFR/TROP2 双抗 ADC，2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。",
+    "summary": "AK158D1 是 EGFR/TROP2 双抗 ADC。首次人体 I 期尚未招募，尚无可以拿来讨论疗效的随机数据。",
+    "timeline": [
+        {
+            "date": "2026-08",
+            "title": "AK158D1 获批 I 期",
+            "grades": [
+                "一手"
+            ],
+            "body": "AK158D1 是 EGFR/TROP2 双抗 ADC，2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。",
+            "sources": [
+                {
+                    "label": "康方公开披露",
+                    "grade": "一手"
+                }
+            ]
+        },
+        {
+            "date": "2026-11-16",
+            "title": "AK158D1 首次人体 I 期 NCT07939919 登记页首次发布，尚未招募",
+            "grades": [
+                "一手"
+            ],
+            "body": "ClinicalTrials.gov 于 2026-11-16 首次发布 NCT07939919（方案号 AK158D1-101），申办方为康方，干预为 AK158D1 静脉给药。正式标题为评估 AK158D1 在晚期实体瘤中的安全性、耐受性、药代动力学和初步抗肿瘤活性的 I 期研究。截至 2026-11-26 查阅该登记，总体状态为尚未招募（Not yet recruiting），计划入组 349 例（估计）。估计开始日期写 2026-11-16，这是估计日期，不等于已经开始。估计主要完成日期 2028-04-30，估计完成日期 2030-04-30；状态核实月份为 2026-10，上次更新发布日为 2026-11-16。主要终点为剂量限制毒性与不良事件。登记页列出的试验中心为北京大学肿瘤医院、中山大学肿瘤防治中心。未见结果登记。此前条目已记录 AK158D1 于 2026 年 9 月获批开展 I 期，本次只补国际登记号，不改已有表述，也不把该登记写成新的品种或新的疗效读出。",
+            "sources": [
+                {
+                    "label": "ClinicalTrials.gov NCT07939919（首次发布日 2026-11-16；2026-11-26 查阅）",
+                    "url": "https://clinicaltrials.gov/study/NCT07939919",
+                    "grade": "一手"
+                }
+            ]
         }
     ]
 })
