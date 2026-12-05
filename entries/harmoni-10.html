@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -44,7 +45,7 @@
   
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">Summit 于 2026-11-18 宣布计划启动全球 III 期 HARMONi-10；康方 2026-11-19 中文官网写该国际多中心注册性 III 期「已启动」。双方对国际 III 期计数口径不同，并列记录，不裁定。既有轨迹保留 CDE 于 2026-10-09 首次公示的目标入组国内 342 / 全球 830。Summit 与康方稿均未写剂量、疗程、随机比例、分层因素，以及是否排除 EGFR/ALK。</p>
+  <p class="status-text">Summit 于 2026-11-18 宣布计划启动全球 III 期 HARMONi-10；康方 2026-11-19 中文官网写该国际多中心注册性 III 期「已启动」。</p><p class="status-text">双方对国际 III 期计数口径不同，并列记录，不裁定。</p><p class="status-text">既有轨迹保留 CDE 于 2026-10-09 首次公示的目标入组国内 342 / 全球 830。</p><p class="status-text">Summit 与康方稿均未写剂量、疗程、随机比例、分层因素，以及是否排除 EGFR/ALK。</p>
   
 </section>
   <section class="summary"><p>HARMONi-10（CTR20263641，方案号 AK112-3010）针对同步放化疗（至少 2 周期含铂化疗同步放疗，60–66 Gy）后未进展的不可切除 III 期 NSCLC。开放、随机、国际多中心，设数据监察委员会。主要终点是独立评审的 PFS。这是依沃西第二项头对头度伐的 III 期（第一项是 HARMONi-GI1）。</p></section>
@@ -55,11 +56,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-11-18-0"><span class="toc-date">2026年11月18日</span><span class="toc-title">Summit 宣布计划启动，康方次日称已启动</span></a></li><li><a href="#ev-2026-10-09-1"><span class="toc-date">2026年10月9日</span><span class="toc-title">CDE 首次公示</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-11-18-0"><span class="toc-date">2026年11月18日</span><span class="toc-title">Summit 宣布计划启动，康方次日称已启动</span></a></li><li><a href="#ev-2026-10-09-1"><span class="toc-date">2026年10月9日</span><span class="toc-title">CDE 首次公示</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">

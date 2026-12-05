@@ -85,7 +85,7 @@
 
   const toc = document.querySelector(".toc");
   if (toc) {
-    const links = Array.prototype.slice.call(toc.querySelectorAll('ol a[href^="#"]'));
+    const links = Array.prototype.slice.call(toc.querySelectorAll('a[href^="#"]'));
     const targets = links
       .map(function (a) {
         return document.getElementById((a.getAttribute("href") || "").slice(1));
@@ -251,6 +251,54 @@
     }
     let allowRemember = false;
     window.addEventListener("scroll", function () { allowRemember = true; }, { passive: true, once: true });
+
+    // U3: make resume discoverable on phone without forcing page scroll
+    (function resumeHint() {
+      if (!launch || !resume) return;
+      const last = readLast();
+      if (!last || !last.id || !document.getElementById(last.id)) return;
+      if (!isDrawer()) {
+        resume.classList.add("is-emphasized");
+        return;
+      }
+      launch.classList.add("has-resume-hint");
+      const hintKey = "io2-toc-hint:" + location.pathname.replace(/\/+$/, "");
+      let shown = false;
+      try { shown = sessionStorage.getItem(hintKey) === "1"; } catch (err) {}
+      if (!shown) {
+        try { sessionStorage.setItem(hintKey, "1"); } catch (err) {}
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.setTimeout(function () {
+          if (!isDrawer()) return;
+          setOpen(true);
+          const a = resume.querySelector("a");
+          if (a && a.focus) a.focus({ preventScroll: true });
+          if (reduce) return;
+        }, 120);
+      }
+    })();
+
+    // Optional light "状态" jump after scrolling past status
+    (function statusJump() {
+      const btn = document.querySelector(".status-jump");
+      const status = document.getElementById("status-heading") || document.querySelector(".status-box");
+      const verified = document.getElementById("verified-numbers-h");
+      const target = status || verified;
+      if (!btn || !target) return;
+      const sync = function () {
+        const r = target.getBoundingClientRect();
+        const past = r.bottom < 72;
+        btn.hidden = !past;
+      };
+      sync();
+      window.addEventListener("scroll", sync, { passive: true });
+      window.addEventListener("resize", sync);
+      btn.addEventListener("click", function () {
+        const id = target.id || (status && status.id) || (verified && verified.id);
+        if (id) goToId(id);
+        else target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    })();
 
     if (targets.length && "IntersectionObserver" in window) {
       const vis = {};
@@ -672,6 +720,207 @@
   });
 })();
 
+
+
+(function () {
+  const root = document.querySelector("[data-site-search]");
+  if (!root) return;
+  const toggle = root.querySelector(".site-search-toggle");
+  const panel = root.querySelector(".site-search-panel");
+  const input = root.querySelector(".site-search-input");
+  const results = root.querySelector(".site-search-results");
+  const indexUrl = root.getAttribute("data-search-index");
+  if (!toggle || !panel || !input || !results || !indexUrl) return;
+
+  let index = null;
+  let loading = null;
+  const norm = function (s) { return (s || "").toLowerCase(); };
+  const hrefBase = indexUrl.replace(/[^/]*$/, "");
+  const withBase = function (href) {
+    if (!href) return href;
+    if (/^(https?:|[/])/.test(href)) return href;
+    return hrefBase + href;
+  };
+
+  const setOpen = function (open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    root.classList.toggle("is-open", open);
+    if (open) {
+      input.focus();
+      if (!index && !loading) loadIndex();
+    }
+  };
+
+  const loadIndex = function () {
+    loading = fetch(indexUrl, { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) { index = data || { products: [], entries: [] }; render(); })
+      .catch(function () { index = { products: [], entries: [] }; render(); });
+  };
+
+  const render = function () {
+    const q = input.value.trim();
+    if (!q) {
+      results.innerHTML = '<p class="site-search-hint">输入药名、试验名、适应症或公司</p>';
+      return;
+    }
+    if (!index) {
+      results.innerHTML = '<p class="site-search-hint">正在载入索引…</p>';
+      return;
+    }
+    const nq = norm(q);
+    const products = (index.products || []).filter(function (p) {
+      return norm(p.search || p.title || "").indexOf(nq) !== -1;
+    }).slice(0, 6);
+    const entries = (index.entries || []).filter(function (e) {
+      return norm(e.search || e.title || "").indexOf(nq) !== -1;
+    }).slice(0, 12);
+    if (!products.length && !entries.length) {
+      results.innerHTML = '<p class="site-search-empty">没有符合条件的条目。可以换个词，或打开「全部条目」用筛选。</p>';
+      return;
+    }
+    let html = "";
+    if (products.length) {
+      html += '<p class="site-search-group">品种</p><ul class="site-search-list">';
+      products.forEach(function (p) {
+        html += '<li><a role="option" href="' + withBase(p.href) + '"><span class="site-search-title">' +
+          (p.label || p.title) + '</span></a></li>';
+      });
+      html += "</ul>";
+    }
+    if (entries.length) {
+      html += '<p class="site-search-group">条目</p><ul class="site-search-list">';
+      entries.forEach(function (e) {
+        const k = e.kicker ? '<span class="site-search-kicker">' + e.kicker + "</span>" : "";
+        html += '<li><a role="option" href="' + withBase(e.href) + '">' + k +
+          '<span class="site-search-title">' + e.title + "</span></a></li>";
+      });
+      html += "</ul>";
+    }
+    results.innerHTML = html;
+  };
+
+  toggle.addEventListener("click", function (ev) {
+    ev.preventDefault();
+    ev.stopPropagation();
+    setOpen(panel.hidden);
+  });
+  input.addEventListener("input", render);
+  input.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") {
+      ev.preventDefault();
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && !panel.hidden) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener("click", function (ev) {
+    if (panel.hidden) return;
+    if (root.contains(ev.target)) return;
+    setOpen(false);
+  });
+  results.addEventListener("click", function (ev) {
+    const a = ev.target.closest ? ev.target.closest("a") : null;
+    if (a) setOpen(false);
+  });
+})();
+
+
+(function () {
+  const input = document.getElementById("pipeline-search");
+  const guide = document.querySelector(".guide-modules");
+  const empty = document.getElementById("pipeline-search-empty");
+  if (!input || !guide) return;
+  const mods = Array.prototype.slice.call(guide.querySelectorAll("details.guide-mod"));
+  const norm = function (s) { return (s || "").toLowerCase(); };
+
+  const clearBtn = document.querySelector("[data-pipeline-clear]");
+  if (clearBtn) {
+    clearBtn.addEventListener("click", function () {
+      input.value = "";
+      apply("");
+      input.focus();
+    });
+  }
+
+  function moduleHay(mod) {
+    return norm(mod.getAttribute("data-search") || mod.innerText || "");
+  }
+
+  function apply(q) {
+    const nq = norm(q.trim());
+    let shown = 0;
+    if (!nq) {
+      mods.forEach(function (mod) {
+        mod.hidden = false;
+        mod.classList.remove("is-search-hit", "is-search-miss");
+        // restore default collapsed for top-level unless hash opened
+        if (mod.classList.contains("is-section") || mod.classList.contains("is-hub")) {
+          if (!(location.hash && mod.id && location.hash === "#" + mod.id)) {
+            // do not force-close nested that user opened; only clear search-forced opens
+            if (mod.dataset.searchOpen === "1") {
+              mod.open = false;
+              delete mod.dataset.searchOpen;
+            }
+          }
+        }
+      });
+      // also unhide unwrap hubs
+      if (empty) empty.classList.add("hidden");
+      guide.classList.remove("is-filtering");
+      return;
+    }
+    guide.classList.add("is-filtering");
+    mods.forEach(function (mod) {
+      const hit = moduleHay(mod).indexOf(nq) !== -1;
+      // also hit if any descendant catalog link text matches
+      let childHit = false;
+      if (!hit) {
+        const links = mod.querySelectorAll("a.catalog-row, .guide-open-entry a, .guide-mod-name");
+        for (let i = 0; i < links.length; i++) {
+          if (norm(links[i].textContent).indexOf(nq) !== -1) { childHit = true; break; }
+        }
+      }
+      const ok = hit || childHit;
+      // For nested: a parent is shown if any descendant ok
+      mod.dataset._hit = ok ? "1" : "0";
+    });
+    // second pass: show ancestors of hits; hide pure misses at top
+    mods.forEach(function (mod) {
+      let ok = mod.dataset._hit === "1";
+      if (!ok) {
+        const nestedHit = mod.querySelector('details.guide-mod[data-_hit="1"], details.guide-mod[data-_hit]');
+        // check descendants marked hit
+        const kids = mod.querySelectorAll("details.guide-mod");
+        for (let i = 0; i < kids.length; i++) {
+          if (kids[i].dataset._hit === "1") { ok = true; break; }
+        }
+      }
+      mod.hidden = !ok;
+      if (ok) {
+        shown += 1;
+        if (!mod.open) {
+          mod.open = true;
+          mod.dataset.searchOpen = "1";
+        }
+        mod.classList.add("is-search-hit");
+        mod.classList.remove("is-search-miss");
+      } else {
+        mod.classList.add("is-search-miss");
+        mod.classList.remove("is-search-hit");
+      }
+    });
+    if (empty) empty.classList.toggle("hidden", shown > 0);
+  }
+
+  input.addEventListener("input", function () { apply(input.value); });
+})();
 
 (function () {
   const bar = document.querySelector("[data-feed-filter]");

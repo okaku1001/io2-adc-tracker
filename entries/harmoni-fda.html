@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -43,11 +44,11 @@
   </header>
   <section class="verified-numbers" aria-labelledby="verified-numbers-h">
   <h2 id="verified-numbers-h">已核数字</h2>
-  <p>全球 HARMONi（EGFR 突变、三代 TKI 之后）的主要总生存期分析：风险比 0.79（95% CI: 0.62–1.01），p=0.057，未达到方案要求的显著界值 p=0.0448。之后两次更新是名义 p 值：风险比 0.78（名义 p=0.0332）、风险比 0.76（名义 p=0.0151）。不能把名义 p 值写成主要终点已经正式显著。</p><p>FDA 完整回复函的函件日期是 2026-11-13，Summit 于 2026-11-15 宣布收到。函件原文见下面时间线，不因会上口头改写。</p><p>2026-11-30 的 HealthCONx 和 2026-12-01 的花旗会上，Bob Duggan 口头说出 0.057、0.0332、0.0151，英文转写没有把它们称作风险比或 p 值；对照已公布分析，它们是上述 p 值 / 名义 p 值，不是风险比。Allen Yang 在花旗会上把后续分析说成 “The OS is positive”，并称当时 alpha 已经用完。这是会上口头，不能据此把主分析改写成已经正式显著。</p>
+  <div class="verified-body"><p>全球 HARMONi（EGFR 突变、三代 TKI 之后）的主要总生存期分析：风险比 0.79（95% CI: 0.62–1.01），p=0.057，未达到方案要求的显著界值 p=0.0448。之后两次更新是名义 p 值：风险比 0.78（名义 p=0.0332）、风险比 0.76（名义 p=0.0151）。不能把名义 p 值写成主要终点已经正式显著。</p><p>FDA 完整回复函的函件日期是 2026-11-13，Summit 于 2026-11-15 宣布收到。函件原文见下面时间线，不因会上口头改写。</p><p>2026-11-30 的 HealthCONx 和 2026-12-01 的花旗会上，Bob Duggan 口头说出 0.057、0.0332、0.0151，英文转写没有把它们称作风险比或 p 值；对照已公布分析，它们是上述 p 值 / 名义 p 值，不是风险比。Allen Yang 在花旗会上把后续分析说成 “The OS is positive”，并称当时 alpha 已经用完。这是会上口头，不能据此把主分析改写成已经正式显著。</p></div>
 </section>
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">FDA 于 2026-11-13 就 BLA 761524 发出完整回复函。Summit 于 2026-11-15 宣布收到该函。函件认定不能按现有形式批准：93% 的 PFS 事件（257/275）发生在中国入组患者，最终 OS 无统计学显著改善；FDA 要求提交一项符合 ICH E17 的新的多区域临床试验。完整回复函原文已由 FDA / openFDA 公开。一年内须重新提交或按 21 CFR 601.3(b) 采取其他行动，否则可视为撤回申请。</p>
+  <p class="status-text">FDA 于 2026-11-13 就 BLA 761524 发出完整回复函。</p><p class="status-text">Summit 于 2026-11-15 宣布收到该函。</p><p class="status-text">函件认定不能按现有形式批准：93% 的 PFS 事件（257/275）发生在中国入组患者，最终 OS 无统计学显著改善；FDA 要求提交一项符合 ICH E17 的新的多区域临床试验。</p><p class="status-text">完整回复函原文已由 FDA / openFDA 公开。</p><p class="status-text">一年内须重新提交或按 21 CFR 601.3(b) 采取其他行动，否则可视为撤回申请。</p>
   
 </section>
   <section class="summary"><p>依沃西（AK112 / ivonescimab / SMT112，商品名依达方）递交美国上市的依据，是 Summit 申办的全球 III 期 HARMONi，不是中国的 HARMONi-A，也不是一线头对头 K药的适应症。PFS 显著；主分析 OS 未达显著。FDA 此前书面指出，该适应症获批需要统计学显著的 OS，本研究的 PFS 可能不足以支持上市；之后几次 OS 更新给出的是名义 p 值，不能替代预设检验。Summit 于 2026-11-15 宣布收到完整回复函。函件日期为 2026-11-13，申请号 BLA 761524，原文已由 FDA / openFDA 公开。函中写明 93% 的 PFS 事件（257/275）发生在中国入组患者，并要求做符合 ICH E17 的新的多区域临床试验。已上站的 HARMONi 中位值、HR 和 p 值仍以本条目此前时间线为准，不因函中的定性表述改写。</p></section>
@@ -58,11 +59,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-12-01-0"><span class="toc-date">2026年12月1日</span><span class="toc-title">HealthCONx 与花旗大会口头回顾全球 HARMONi 已公布的 p 值（不是风险比）</span></a></li><li><a href="#ev-2026-11-15-1"><span class="toc-date">2026年11月15日</span><span class="toc-title">Summit 宣布 FDA 就 HARMONi BLA 发出完整回复函（CRL）</span></a></li><li><a href="#ev-2026-11-13-2"><span class="toc-date">2026年11月13日</span><span class="toc-title">FDA 完整回复函原文（函件日期；openFDA 已公开）</span></a></li><li><a href="#ev-2026-11-04-3"><span class="toc-date">2026年11月4日</span><span class="toc-title">三季报再次重申 FDA 的 OS 要求，未提咨询会或延期</span></a></li><li><a href="#ev-2026-09-15-4"><span class="toc-date">2026年9月15日</span><span class="toc-title">WCLC 更新：ITT 名义显著，西方亚组置信区间仍跨 1</span></a></li><li><a href="#ev-2026-02-23-5"><span class="toc-date">2026年2月23日</span><span class="toc-title">10-K 写明 FDA 要求统计学显著的 OS</span></a></li><li><a href="#ev-2026-01-29-6"><span class="toc-date">2026年1月29日</span><span class="toc-title">FDA 受理 BLA，PDUFA 定为 2026-11-14</span></a></li><li><a href="#ev-2025-04-7"><span class="toc-date">2025年4月</span><span class="toc-title">主分析：PFS 显著，OS 未达显著</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#verified-numbers-h"><span class="toc-title">已核数字</span></a></li><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-12-01-0"><span class="toc-date">2026年12月1日</span><span class="toc-title">HealthCONx 与花旗大会口头回顾全球 HARMONi 已公布的 p 值（不是风险比）</span></a></li><li><a href="#ev-2026-11-15-1"><span class="toc-date">2026年11月15日</span><span class="toc-title">Summit 宣布 FDA 就 HARMONi BLA 发出完整回复函（CRL）</span></a></li><li><a href="#ev-2026-11-13-2"><span class="toc-date">2026年11月13日</span><span class="toc-title">FDA 完整回复函原文（函件日期；openFDA 已公开）</span></a></li><li><a href="#ev-2026-11-04-3"><span class="toc-date">2026年11月4日</span><span class="toc-title">三季报再次重申 FDA 的 OS 要求，未提咨询会或延期</span></a></li><li><a href="#ev-2026-09-15-4"><span class="toc-date">2026年9月15日</span><span class="toc-title">WCLC 更新：ITT 名义显著，西方亚组置信区间仍跨 1</span></a></li><li><a href="#ev-2026-02-23-5"><span class="toc-date">2026年2月23日</span><span class="toc-title">10-K 写明 FDA 要求统计学显著的 OS</span></a></li><li><a href="#ev-2026-01-29-6"><span class="toc-date">2026年1月29日</span><span class="toc-title">FDA 受理 BLA，PDUFA 定为 2026-11-14</span></a></li><li><a href="#ev-2025-04-7"><span class="toc-date">2025年4月</span><span class="toc-title">主分析：PFS 显著，OS 未达显著</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">

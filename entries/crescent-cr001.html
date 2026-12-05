@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -44,7 +45,7 @@
   
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">CR-001 全球 I/II 期 ASCEND 已完成剂量爬坡。公司称单药初步数据（含一线 NSCLC 最多 12 例的缓解率）计划于 2027 年一季度读出，化疗联用及与 sac-TMT 联用的初步数据计划于 2027 年年中读出。CR-002 的全球 I/II 期 APOLLO 已在 2026 年 11 月上旬完成首例患者给药，初步数据时点为 2027 年下半年。人体疗效数据尚未读出。</p>
+  <p class="status-text">CR-001 全球 I/II 期 ASCEND 已完成剂量爬坡。</p><p class="status-text">公司称单药初步数据（含一线 NSCLC 最多 12 例的缓解率）计划于 2027 年一季度读出，化疗联用及与 sac-TMT 联用的初步数据计划于 2027 年年中读出。</p><p class="status-text">CR-002 的全球 I/II 期 APOLLO 已在 2026 年 11 月上旬完成首例患者给药，初步数据时点为 2027 年下半年。</p><p class="status-text">人体疗效数据尚未读出。</p>
   
 </section>
   <section class="summary"><p>这是同一条「双抗做骨架再叠 ADC」路上的项目：CR-001 做免疫骨架，再与科伦博泰的 TROP2 ADC sac-TMT 等联用，并另有自家的 PD-L1 ADC CR-002。时间线以 2026-11-12 公司三季报新闻稿为主。</p></section>
@@ -52,11 +53,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-11-12-0"><span class="toc-date">2026年11月12日</span><span class="toc-title">三季报：APOLLO 已给首例；CR-001 读出时点为 2027 年</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-11-12-0"><span class="toc-date">2026年11月12日</span><span class="toc-title">三季报：APOLLO 已给首例；CR-001 读出时点为 2027 年</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">

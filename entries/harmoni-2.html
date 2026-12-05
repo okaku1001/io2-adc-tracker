@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -44,7 +45,7 @@
   
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">PFS 期中和预设 OS 期中均为阳性。最终 OS 仍待公布。中国已于 2025-04-25 获批该适应症。</p>
+  <p class="status-text">PFS 期中和预设 OS 期中均为阳性。</p><p class="status-text">最终 OS 仍待公布。</p><p class="status-text">中国已于 2025-04-25 获批该适应症。</p>
   
 </section>
   <section class="summary"><p>HARMONi-2（NCT05499390 / CTR20222137）入组 398 人，是依沃西第一条对 K药单药的注册性头对头。PFS 期中：中位 PFS 11.1 对 5.8 个月，HR 0.51（0.38–0.69），单侧 P&lt;0.0001。预设 OS 期中（数据截止 2026-08-20，中位随访 36 个月，OS 事件 234 例，单侧 α=0.0141）：中位 OS 30.8 对 22.6 个月，HR 0.73（0.57–0.95），P=0.009。一手只称「预设期中分析」，不是「第二次期中」。</p></section>
@@ -55,11 +56,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-09-14-0"><span class="toc-date">2026年9月14日</span><span class="toc-title">WCLC / JTO：预设 OS 期中阳性</span></a></li><li><a href="#ev-2025-04-25-1"><span class="toc-date">2025年4月25日</span><span class="toc-title">中国获批一线 PD-L1 阳性 NSCLC 单药</span></a></li><li><a href="#ev-2025-2"><span class="toc-date">2025年</span><span class="toc-title">PFS 期中见刊</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-09-14-0"><span class="toc-date">2026年9月14日</span><span class="toc-title">WCLC / JTO：预设 OS 期中阳性</span></a></li><li><a href="#ev-2025-04-25-1"><span class="toc-date">2025年4月25日</span><span class="toc-title">中国获批一线 PD-L1 阳性 NSCLC 单药</span></a></li><li><a href="#ev-2025-2"><span class="toc-date">2025年</span><span class="toc-title">PFS 期中见刊</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">

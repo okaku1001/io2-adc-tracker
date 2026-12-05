@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -44,7 +45,7 @@
   
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">COMPLUS-5（NCT06341335 / AK109-301）截至 2026-11-26 查阅 ClinicalTrials.gov 仍为招募中，计划入组 506 例（估计），预计主要完成仍写 2026-11，登记页最后更新仍为 2024-06-24。计划日期不等于读出。中文通用名或商品名本次未在已打开的 2026 中报、官网产品中心和公司稿中核到，条目只用 pulocimab / AK109。</p>
+  <p class="status-text">COMPLUS-5（NCT06341335 / AK109-301）截至 2026-11-26 查阅 ClinicalTrials.gov 仍为招募中，计划入组 506 例（估计），预计主要完成仍写 2026-11，登记页最后更新仍为 2024-06-24。</p><p class="status-text">计划日期不等于读出。</p><p class="status-text">中文通用名或商品名本次未在已打开的 2026 中报、官网产品中心和公司稿中核到，条目只用 pulocimab / AK109。</p>
   
 </section>
   <section class="summary"><p>pulocimab（AK109）是康方的 VEGFR-2 单抗。2026 中报将其国际非专利名写作 pulocimab，靶点写作 VEGFR2，并点名 III 期 COMPLUS-5：卡度尼利联合 pulocimab 与化疗。COMPLUS-5 的登记页官方标题与此一致。更早还有已完成的 I 期 NCT04547205，以及仍在登记为招募中的 NCT04982276、NCT05142423。本站此前只在卡度尼利条目提及 COMPLUS-5，此次补建独立条目，不是新的监管决定或读出。</p></section>
@@ -52,11 +53,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-11-26-0"><span class="toc-date">2026年11月26日</span><span class="toc-title">复核 COMPLUS-5 与两项更早联合研究登记页</span></a></li><li><a href="#ev-2026-09-30-1"><span class="toc-date">2026年9月30日</span><span class="toc-title">中报点名 pulocimab（AK109，VEGFR2）与 COMPLUS-5</span></a></li><li><a href="#ev-2024-06-19-2"><span class="toc-date">2024年6月19日</span><span class="toc-title">COMPLUS-5 实际开始</span></a></li><li><a href="#ev-2023-02-23-3"><span class="toc-date">2023年2月23日</span><span class="toc-title">I 期 NCT04547205 登记为已完成</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-11-26-0"><span class="toc-date">2026年11月26日</span><span class="toc-title">复核 COMPLUS-5 与两项更早联合研究登记页</span></a></li><li><a href="#ev-2026-09-30-1"><span class="toc-date">2026年9月30日</span><span class="toc-title">中报点名 pulocimab（AK109，VEGFR2）与 COMPLUS-5</span></a></li><li><a href="#ev-2024-06-19-2"><span class="toc-date">2024年6月19日</span><span class="toc-title">COMPLUS-5 实际开始</span></a></li><li><a href="#ev-2023-02-23-3"><span class="toc-date">2023年2月23日</span><span class="toc-title">I 期 NCT04547205 登记为已完成</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">

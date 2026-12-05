@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -44,7 +45,7 @@
   
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">三个适应症已获批。2026 年版国家医保药品目录载明三项支付范围：含铂化疗失败后的复发或转移性宫颈癌，一线持续、复发或转移性宫颈癌（联合紫杉醇和铂类，可加或不加贝伐珠单抗），以及一线局部晚期不可切除或转移性胃或胃食管结合部腺癌（联合含氟尿嘧啶类和铂类化疗）。协议期 2027-01-01 至 2028-12-31。COMPLUS-5 的登记页预计主要完成日期在 2026-11，计划日期不等于读出。NCT06341335 状态为招募中，登记页最后更新为 2024-06-24，预计主要完成仍写 2026-11。 ESMO Asia Congress 2026 官方摘要（2026-11-30 可见）有两项研究者发起 II 期结果：CCGLC-011（320P）和二线胃癌 1069P，另有单例病例 YO30，详见时间线；都不是新的注册性读出。</p>
+  <p class="status-text">三个适应症已获批。</p><p class="status-text">2026 年版国家医保药品目录载明三项支付范围：含铂化疗失败后的复发或转移性宫颈癌，一线持续、复发或转移性宫颈癌（联合紫杉醇和铂类，可加或不加贝伐珠单抗），以及一线局部晚期不可切除或转移性胃或胃食管结合部腺癌（联合含氟尿嘧啶类和铂类化疗）。</p><p class="status-text">协议期 2027-01-01 至 2028-12-31。</p><p class="status-text">COMPLUS-5 的登记页预计主要完成日期在 2026-11，计划日期不等于读出。</p><p class="status-text">NCT06341335 状态为招募中，登记页最后更新为 2024-06-24，预计主要完成仍写 2026-11。</p><p class="status-text">ESMO Asia Congress 2026 官方摘要（2026-11-30 可见）有两项研究者发起 II 期结果：CCGLC-011（320P）和二线胃癌 1069P，另有单例病例 YO30，详见时间线；都不是新的注册性读出。</p>
   
 </section>
   <section class="summary"><p>卡度尼利（AK104，商品名开坦尼）是 PD-1/CTLA-4 四价双抗，IgG1 Fc-null。公司称在两靶点共表达处亲合力约高 10 倍。定位是另一条 IO2.0 骨架，主攻冷肿瘤或 PD-L1 低表达，与依沃西的「免疫加抗血管」互补。两项关键 III 期的人群都在中国。COMPASSION-15 期中和最终的中位 OS（14.1 和 13.9 个月）低于 2024 年 AACR 口头报告（15.0 对 10.8），以已发表数据为准。阿斯利康 volrustomig 在官方管线（截至 2026-10-30）中的机制表述为 PD-1/CTLA-4 双特异性单抗，详见独立条目。两者是同类机制上的竞争，无头对头数据，不写优劣。</p></section>
@@ -55,11 +56,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-11-30-0"><span class="toc-date">2026年11月30日</span><span class="toc-title">ESMO Asia 2026 320P：CCGLC-011 转化治疗 II 期，转化成功 38/42（90.5%）</span></a></li><li><a href="#ev-2026-11-30-1"><span class="toc-date">2026年11月30日</span><span class="toc-title">ESMO Asia 2026 1069P：呋喹替尼联合卡度尼利和白蛋白紫杉醇二线胃癌，全体 RR 53.3%，中位 PFS 6.1 个月</span></a></li><li><a href="#ev-2026-11-30-2"><span class="toc-date">2026年11月30日</span><span class="toc-title">ESMO Asia 2026 YO30：胃肝样腺癌转化治疗单例达病理完全缓解（病例报告，非队列结果）</span></a></li><li><a href="#ev-2026-11-26-3"><span class="toc-date">2026年11月26日</span><span class="toc-title">复核 COMPLUS-5：仍在招募，预计主要完成日期仍写 2026-11</span></a></li><li><a href="#ev-2026-11-18-4"><span class="toc-date">2026年11月18日</span><span class="toc-title">研究者发起试验 NCT05063916 登记状态改为已终止</span></a></li><li><a href="#ev-2026-11-14-5"><span class="toc-date">2026年11月14日</span><span class="toc-title">2026 年版医保目录载明卡度尼利三项支付范围与协议期</span></a></li><li><a href="#ev-2026-11-12-6"><span class="toc-date">2026年11月12日</span><span class="toc-title">研究者发起试验 NCT06762080 登记状态改为招募中</span></a></li><li><a href="#ev-2026-11-7"><span class="toc-date">2026年11月</span><span class="toc-title">其他后期研究和新的研究者发起试验</span></a></li><li><a href="#ev-2026-10-30-8"><span class="toc-date">2026年10月30日</span><span class="toc-title">创新药配备使用通知：已在医保目录内的适应症适用进院和考核规则</span></a></li><li><a href="#ev-2025-05-27-9"><span class="toc-date">2025年5月27日</span><span class="toc-title">获批一线持续、复发或转移宫颈癌，联合含铂化疗，可加或不加贝伐珠单抗</span></a></li><li><a href="#ev-2024-09-30-10"><span class="toc-date">2024年9月30日</span><span class="toc-title">获批一线 HER2 阴性胃或胃食管结合部腺癌，联合化疗，全人群</span></a></li><li><a href="#ev-2022-06-11"><span class="toc-date">2022年6月</span><span class="toc-title">附条件批准：二线及以后复发或转移宫颈癌，单药</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-11-30-0"><span class="toc-date">2026年11月30日</span><span class="toc-title">ESMO Asia 2026 320P：CCGLC-011 转化治疗 II 期，转化成功 38/42（90.5%）</span></a></li><li><a href="#ev-2026-11-30-1"><span class="toc-date">2026年11月30日</span><span class="toc-title">ESMO Asia 2026 1069P：呋喹替尼联合卡度尼利和白蛋白紫杉醇二线胃癌，全体 RR 53.3%，中位 PFS 6.1 个月</span></a></li><li><a href="#ev-2026-11-30-2"><span class="toc-date">2026年11月30日</span><span class="toc-title">ESMO Asia 2026 YO30：胃肝样腺癌转化治疗单例达病理完全缓解（病例报告，非队列结果）</span></a></li><li><a href="#ev-2026-11-26-3"><span class="toc-date">2026年11月26日</span><span class="toc-title">复核 COMPLUS-5：仍在招募，预计主要完成日期仍写 2026-11</span></a></li><li><a href="#ev-2026-11-18-4"><span class="toc-date">2026年11月18日</span><span class="toc-title">研究者发起试验 NCT05063916 登记状态改为已终止</span></a></li><li><a href="#ev-2026-11-14-5"><span class="toc-date">2026年11月14日</span><span class="toc-title">2026 年版医保目录载明卡度尼利三项支付范围与协议期</span></a></li><li><a href="#ev-2026-11-12-6"><span class="toc-date">2026年11月12日</span><span class="toc-title">研究者发起试验 NCT06762080 登记状态改为招募中</span></a></li><li><a href="#ev-2026-11-7"><span class="toc-date">2026年11月</span><span class="toc-title">其他后期研究和新的研究者发起试验</span></a></li><li><a href="#ev-2026-10-30-8"><span class="toc-date">2026年10月30日</span><span class="toc-title">创新药配备使用通知：已在医保目录内的适应症适用进院和考核规则</span></a></li><li><a href="#ev-2025-05-27-9"><span class="toc-date">2025年5月27日</span><span class="toc-title">获批一线持续、复发或转移宫颈癌，联合含铂化疗，可加或不加贝伐珠单抗</span></a></li><li><a href="#ev-2024-09-30-10"><span class="toc-date">2024年9月30日</span><span class="toc-title">获批一线 HER2 阴性胃或胃食管结合部腺癌，联合化疗，全人群</span></a></li><li><a href="#ev-2022-06-11"><span class="toc-date">2022年6月</span><span class="toc-title">附条件批准：二线及以后复发或转移宫颈癌，单药</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">

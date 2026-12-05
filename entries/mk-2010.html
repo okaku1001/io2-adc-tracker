@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -44,7 +45,7 @@
   
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">默沙东 2026-11-02 的管线表仍将其列为 II 期。ESMO 2026 没有摘要。目前没有 III 期。默沙东 2026-10-29 三季报讲者稿中，Dean Li 称计划在一线非小细胞肺癌研究 sac-TMT 联合 MK-2010，并预计在这一设置于 2027 年上半年开展 III 期研究。这是计划，不是已经启动、已经登记或已经入组。联合 sac-TMT 的 NCT07785609 现登记仍为 II 期，实际开始 2026-10-07。</p>
+  <p class="status-text">默沙东 2026-11-02 的管线表仍将其列为 II 期。</p><p class="status-text">ESMO 2026 没有摘要。</p><p class="status-text">目前没有 III 期。</p><p class="status-text">默沙东 2026-10-29 三季报讲者稿中，Dean Li 称计划在一线非小细胞肺癌研究 sac-TMT 联合 MK-2010，并预计在这一设置于 2027 年上半年开展 III 期研究。</p><p class="status-text">这是计划，不是已经启动、已经登记或已经入组。</p><p class="status-text">联合 sac-TMT 的 NCT07785609 现登记仍为 II 期，实际开始 2026-10-07。</p>
   
 </section>
   <section class="summary"><p>交易为首付 5.88 亿美元，里程碑最高 27 亿美元；2025 年 7 月技术转移触发 3 亿美元。它是 Keytruda 体系内部的接班选项之一，也已经开始和 sac-TMT 联用。</p></section>
@@ -52,11 +53,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-10-29-0"><span class="toc-date">2026年10月29日</span><span class="toc-title">默沙东三季报讲者稿：计划 2027 年上半年在一线 NSCLC 开展 MK-2010 联合 sac-TMT 的 III 期</span></a></li><li><a href="#ev-2026-10-07-1"><span class="toc-date">2026年10月7日</span><span class="toc-title">联合 sac-TMT 的 II 期开始招募</span></a></li><li><a href="#ev-2026-04-2"><span class="toc-date">2026年4月</span><span class="toc-title">AACR 2026 CT057</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-10-29-0"><span class="toc-date">2026年10月29日</span><span class="toc-title">默沙东三季报讲者稿：计划 2027 年上半年在一线 NSCLC 开展 MK-2010 联合 sac-TMT 的 III 期</span></a></li><li><a href="#ev-2026-10-07-1"><span class="toc-date">2026年10月7日</span><span class="toc-title">联合 sac-TMT 的 II 期开始招募</span></a></li><li><a href="#ev-2026-04-2"><span class="toc-date">2026年4月</span><span class="toc-title">AACR 2026 CT057</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">

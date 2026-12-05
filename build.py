@@ -265,6 +265,79 @@ def rel_to(prefix: str, target: str) -> str:
     return prefix + target
 
 
+
+def entry_search_text(entry: dict) -> str:
+    return " ".join(
+        [
+            entry.get("title", ""),
+            entry.get("subtitle", ""),
+            entry.get("summary", ""),
+            entry.get("status", ""),
+            entry.get("kicker", ""),
+            " ".join(entry.get("companies", [])),
+            " ".join(entry.get("drugs", [])),
+            " ".join(entry.get("indications", [])),
+            " ".join(entry.get("aliases", [])),
+            entry.get("clinical_context", ""),
+        ]
+    )
+
+
+def scan_anchor_html(entry: dict | None, limit_drugs: int = 2) -> str:
+    """Display-only scan chips from existing kicker/drugs; do not rewrite headlines."""
+    if not entry:
+        return ""
+    bits = []
+    kicker = (entry.get("kicker") or "").strip()
+    if kicker:
+        bits.append(f'<span class="scan-chip is-kicker">{html.escape(kicker)}</span>')
+    for d in (entry.get("drugs") or [])[:limit_drugs]:
+        d = (d or "").strip()
+        if d and d != kicker:
+            bits.append(f'<span class="scan-chip">{html.escape(d)}</span>')
+    if not bits:
+        return ""
+    return f'<p class="scan-anchors" aria-hidden="true">{"".join(bits)}</p>'
+
+
+def build_search_index(entries, layout: dict) -> dict:
+    products = []
+    for section in layout.get("sections") or []:
+        sid = section.get("id") or ""
+        title = (section.get("title") or "").strip()
+        if not sid or not title or section.get("unwrap"):
+            continue
+        hay = [title, sid]
+        for item in section.get("items") or []:
+            hay.append(item.get("slug") or "")
+            for cluster in item.get("clusters") or []:
+                hay.extend(cluster.get("slugs") or [])
+            extra = item.get("related_extra") or {}
+            for kind_slugs in extra.values():
+                hay.extend(kind_slugs or [])
+        products.append(
+            {
+                "id": sid,
+                "title": title,
+                "label": f"{title}（管线）",
+                "href": f"pipeline.html#{sid}",
+                "search": " ".join(x for x in hay if x),
+            }
+        )
+    entry_rows = []
+    for e in entries:
+        entry_rows.append(
+            {
+                "slug": e["slug"],
+                "title": e.get("title") or e["slug"],
+                "kicker": e.get("kicker") or "",
+                "href": f"entries/{e['slug']}.html",
+                "search": entry_search_text(e),
+            }
+        )
+    return {"products": products, "entries": entry_rows}
+
+
 def nav_html(prefix: str, current: str, site: dict, toc_launch: bool = False) -> str:
     layout = load_layout()
     guide_label = layout.get("nav_label") or "管线与竞争"
@@ -279,11 +352,28 @@ def nav_html(prefix: str, current: str, site: dict, toc_launch: bool = False) ->
         class_attr = f' class="{cls}"' if cls else ""
         items.append(f'<a href="{rel_to(prefix, href)}"{class_attr}{cur}>{html.escape(label)}</a>')
     toc_btn = ""
+    status_jump = ""
     if toc_launch:
         toc_btn = (
             '<button class="toc-launch" type="button" aria-expanded="false" '
             'aria-controls="entry-toc">时间线</button>'
         )
+        status_jump = (
+            '<button class="status-jump" type="button" hidden '
+            'aria-label="回到当前状态">状态</button>'
+        )
+    search_index = rel_to(prefix, "search-index.json")
+    site_search = (
+        f'<div class="site-search" data-site-search data-search-index="{html.escape(search_index)}">'
+        f'<button type="button" class="icon-btn site-search-toggle" aria-expanded="false" '
+        f'aria-controls="site-search-panel" aria-label="搜索">搜</button>'
+        f'<div class="site-search-panel" id="site-search-panel" hidden>'
+        f'<label class="site-search-label" for="site-search-input">搜索</label>'
+        f'<input id="site-search-input" class="site-search-input" type="search" '
+        f'placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search">'
+        f'<div class="site-search-results" role="listbox" aria-label="搜索结果"></div>'
+        f'</div></div>'
+    )
     return f"""<header class="site-header">
   <div class="header-inner">
     <a class="brand" href="{rel_to(prefix, 'index.html')}">
@@ -297,12 +387,15 @@ def nav_html(prefix: str, current: str, site: dict, toc_launch: bool = False) ->
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      {toc_btn}<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      {toc_btn}{status_jump}<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links">{''.join(items)}</div>
+      {site_search}
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
 </header>"""
+
+
 
 
 def footer_html(prefix: str, site: dict) -> str:
@@ -919,8 +1012,9 @@ def render_hub_details(hub: dict, prefix: str) -> str:
     hub_latest = render_latest_meta(latest_among([entry] + hub["children"]))
     kicker = html.escape(entry.get("kicker", ""))
     kicker_html = f'<span class="kicker">{kicker}</span>' if kicker else ""
+    hub_search = html.escape(entry_search_text(entry))
     return (
-        f'<details class="guide-mod is-hub" id="{html.escape(slug)}">'
+        f'<details class="guide-mod is-hub" id="{html.escape(slug)}" data-search="{hub_search}">'
         f'<summary class="guide-mod-head">'
         f"{kicker_html}"
         f'<span class="guide-mod-name">{html.escape(entry["title"])}</span>'
@@ -972,8 +1066,18 @@ def render_guide(layout: dict, entries, prefix: str, compact: bool = False) -> s
             continue
         count = section_count_label(sid, len(hubs))
         latest = render_latest_meta(latest_among(all_entries))
+        sec_search = html.escape(
+            " ".join(
+                [
+                    section.get("title", ""),
+                    sid,
+                    " ".join(h.get("entry", {}).get("title", "") for h in hubs),
+                    " ".join(entry_search_text(h["entry"]) for h in hubs if h.get("entry")),
+                ]
+            )
+        )
         chunks.append(
-            f'{alias_html}<details class="guide-mod is-section" id="{html.escape(sid)}">'
+            f'{alias_html}<details class="guide-mod is-section" id="{html.escape(sid)}" data-search="{sec_search}">'
             f'<summary class="guide-mod-head">'
             f'<span class="guide-mod-name">{html.escape(section.get("title", ""))}</span>'
             f'<span class="guide-mod-meta"><span>{html.escape(count)}</span>{latest}</span>'
@@ -1059,18 +1163,6 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
         toc_items.append(
             f'<li><a href="#{html.escape(eid)}"><span class="toc-date">{html.escape(fmt_date(ev["date"]))}</span><span class="toc-title">{html.escape(ev["title"])}</span></a></li>'
         )
-    toc_html = ""
-    if toc_items:
-        toc_html = f"""<div class="toc-slot">
-<nav class="toc" id="entry-toc" aria-labelledby="toc-label">
-  <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
-  </div>
-  <p class="toc-resume hidden"></p>
-  <ol>{''.join(toc_items)}</ol>
-</nav>
-</div>"""
     impact = entry.get("impact") or {}
     impact_html = ""
     if impact.get("text"):
@@ -1084,19 +1176,52 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
     if status:
         year_hint = str(entry.get("updated") or entry.get("date") or "")[:4]
         status_body, status_notes = split_corrections(status, year_hint)
+        # Keep wording intact; split on sentence end only for scan rhythm.
+        status_parts = re.findall(r"[^。！？!?]+[。！？!]?", status_body)
+        status_parts = [p.strip() for p in status_parts if p.strip()]
+        if len(status_parts) > 1:
+            status_paras = "".join(
+                f'<p class="status-text">{md_inline(p)}</p>' for p in status_parts
+            )
+        else:
+            status_paras = f'<p class="status-text">{md_inline(status_body)}</p>'
         status_html = f"""<section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">{md_inline(status_body)}</p>
+  {status_paras}
   {render_corrections(status_notes)}
 </section>"""
-    skips = [("#timeline", "跳到时间线")] if events else None
-    if toc_items:
-        skips = (skips or []) + [("#entry-toc", "本页时间线目录")]
     related_html = render_related(entry, layout or {}, entries or [], "../")
     summary_body, summary_notes = split_corrections(
         entry.get("summary", ""), str(entry.get("updated") or "")[:4]
     )
     verified_html = render_verified_numbers(entry)
+    toc_jumps = []
+    if verified_html:
+        toc_jumps.append(
+            '<li class="toc-jump"><a href="#verified-numbers-h"><span class="toc-title">已核数字</span></a></li>'
+        )
+    if status_html:
+        toc_jumps.append(
+            '<li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li>'
+        )
+    toc_html = ""
+    if toc_jumps or toc_items:
+        event_ol = f"<ol class=\"toc-events\">{''.join(toc_items)}</ol>" if toc_items else ""
+        jump_ol = f"<ol class=\"toc-jumps\">{''.join(toc_jumps)}</ol>" if toc_jumps else ""
+        toc_html = f"""<div class="toc-slot">
+<nav class="toc" id="entry-toc" aria-labelledby="toc-label">
+  <div class="toc-panel-head">
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
+  </div>
+  <p class="toc-resume hidden"></p>
+  {jump_ol}
+  {event_ol}
+</nav>
+</div>"""
+    skips = [("#timeline", "跳到时间线")] if events else None
+    if toc_jumps or toc_items:
+        skips = (skips or []) + [("#entry-toc", "本页目录")]
     entry_up_html = render_entry_upcoming(entry, site)
     up_block = f"  {entry_up_html}\n" if entry_up_html else ""
     body = f"""<article class="entry-layout">
@@ -1159,19 +1284,7 @@ def entries_index(entries, site, layout=None):
 
     cards = []
     for e in entries:
-        search = " ".join(
-            [
-                e.get("title", ""),
-                e.get("subtitle", ""),
-                e.get("summary", ""),
-                e.get("status", ""),
-                " ".join(e.get("companies", [])),
-                " ".join(e.get("drugs", [])),
-                " ".join(e.get("indications", [])),
-                " ".join(e.get("aliases", [])),
-                e.get("clinical_context", ""),
-            ]
-        )
+        search = entry_search_text(e)
         updated = e.get("updated") or site.get("source_as_of", "2026-11-10")
         sub = e.get("subtitle") or ""
         sub_html = f'<p class="entry-sub">{html.escape(sub)}</p>' if sub else ""
@@ -1512,7 +1625,7 @@ def render_verified_numbers(entry: dict) -> str:
     heading = html.escape(title or "已核数字")
     return f"""<section class="verified-numbers" aria-labelledby="verified-numbers-h">
   <h2 id="verified-numbers-h">{heading}</h2>
-  {md_blocks(body)}
+  <div class="verified-body">{md_blocks(body)}</div>
 </section>"""
 
 
@@ -1568,6 +1681,7 @@ def home(entries, dailies, site, layout=None):
     cap = 7
     for d in dailies:
         for it in d.get("items", []):
+            slug = it.get("entry") or ""
             recent_items.append(
                 {
                     "date": d["date"],
@@ -1575,6 +1689,7 @@ def home(entries, dailies, site, layout=None):
                     "headline": it.get("headline", ""),
                     "blurb": it.get("blurb", ""),
                     "group": item_group(it, by_slug_home),
+                    "entry": by_slug_home.get(slug),
                 }
             )
             if len(recent_items) >= cap:
@@ -1587,8 +1702,10 @@ def home(entries, dailies, site, layout=None):
         lead = recent_items[0]
         blurb = home_lead_blurb(lead.get("blurb") or "")
         blurb_html = f'<p class="lead-blurb">{typographic_html(blurb)}</p>' if blurb else ""
+        scan = scan_anchor_html(lead.get("entry"))
         lead_html = f"""<a class="lead" href="{html.escape(lead['href'])}">
   <p class="lead-date">{html.escape(lead['date'])}</p>
+  {scan}
   <h3 class="lead-title">{lock_tokens(lead.get("headline") or "")}</h3>
   {blurb_html}
 </a>"""
@@ -1598,10 +1715,11 @@ def home(entries, dailies, site, layout=None):
     if rest:
         lis = []
         for it in rest:
+            scan = scan_anchor_html(it.get("entry"), limit_drugs=1)
             lis.append(
                 f"""<li><a class="story-item" href="{html.escape(it['href'])}">
   <time datetime="{html.escape(it['date'])}">{html.escape(it['date'])}</time>
-  <span class="story-title">{lock_tokens(it.get("headline") or "")}</span>
+  <span class="story-main">{scan}<span class="story-title">{lock_tokens(it.get("headline") or "")}</span></span>
 </a></li>"""
             )
         list_html = f'<ul class="story-list">{"".join(lis)}</ul>'
@@ -1641,15 +1759,26 @@ def pipeline_page(entries, site, layout=None):
     title = layout.get("page_title") or "管线与竞争"
     intro = (layout.get("intro") or "").strip()
     intro_html = f'<p class="lede">{html.escape(intro)}</p>' if intro else ""
-    disease_block = """<nav class="pipeline-by-disease" aria-label="按疾病看">
-  <p class="guide-quiet-label">按疾病看</p>
-  <p class="pipeline-disease-links"><a href="diseases/lung.html">肺癌</a><a href="diseases/gastric.html">胃癌</a><a href="diseases/lupus.html">红斑狼疮</a><a href="diseases/index.html">疾病索引</a></p>
-</nav>"""
+    tools = """<div class="pipeline-tools">
+  <div class="search-box pipeline-search">
+    <input id="pipeline-search" type="search" placeholder="搜索药名、试验名、适应症或公司" aria-label="搜索药名、试验名、适应症或公司" autocomplete="off">
+  </div>
+  <nav class="pipeline-by-disease" aria-label="按疾病看">
+    <p class="guide-quiet-label">按疾病看</p>
+    <p class="pipeline-disease-links"><a href="diseases/lung.html">肺癌</a><a href="diseases/gastric.html">胃癌</a><a href="diseases/lupus.html">红斑狼疮</a><a href="diseases/index.html">疾病索引</a></p>
+  </nav>
+</div>
+<div id="pipeline-search-empty" class="empty-state hidden" role="status">
+  <p class="empty-state-kicker">搜索</p>
+  <p class="empty-state-title">没有符合条件的模块</p>
+  <p class="empty-state-body">可以换个药名、试验名或公司再试，或清除搜索看全部品种。</p>
+  <p class="empty-state-actions"><button type="button" class="empty-action" data-pipeline-clear>清除搜索</button></p>
+</div>"""
     body = f"""<header class="hero">
   <h1>{html.escape(title)}</h1>
   {intro_html}
 </header>
-{disease_block}
+{tools}
 {render_guide(layout, entries, "", compact=False)}
 <p class="guide-foot"><a href="entries/index.html">全部条目</a> · <a href="index.html">返回首页最近动态</a></p>
 """
@@ -1831,6 +1960,7 @@ def main():
     warn_layout(layout, entries)
     by_slug = {e["slug"]: e for e in entries}
 
+    write(OUT / "search-index.json", json.dumps(build_search_index(entries, layout), ensure_ascii=False, indent=2) + "\n")
     write(OUT / "index.html", home(entries, dailies, site, layout))
     write(OUT / "briefing.html", briefing_page(dailies, site))
     write(OUT / "pipeline.html", pipeline_page(entries, site, layout))

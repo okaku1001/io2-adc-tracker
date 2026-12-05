@@ -13,7 +13,7 @@
 </head>
 <body class="page-entry">
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页时间线目录</a>
+<a class="skip" href="#main">跳到正文</a><a class="skip" href="#timeline">跳到时间线</a><a class="skip" href="#entry-toc">本页目录</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html">
@@ -27,8 +27,9 @@
       </span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
+      <button class="toc-launch" type="button" aria-expanded="false" aria-controls="entry-toc">时间线</button><button class="status-jump" type="button" hidden aria-label="回到当前状态">状态</button><button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="打开菜单">☰</button>
       <div class="nav-links" id="site-nav-links"><a href="../index.html">首页</a><a href="../pipeline.html" class="nav-guide">管线与竞争</a><a href="../about.html">关于</a></div>
+      <div class="site-search" data-site-search data-search-index="../search-index.json"><button type="button" class="icon-btn site-search-toggle" aria-expanded="false" aria-controls="site-search-panel" aria-label="搜索">搜</button><div class="site-search-panel" id="site-search-panel" hidden><label class="site-search-label" for="site-search-input">搜索</label><input id="site-search-input" class="site-search-input" type="search" placeholder="搜索药名、试验名、适应症或公司" autocomplete="off" enterkeyhint="search"><div class="site-search-results" role="listbox" aria-label="搜索结果"></div></div></div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色">◐</button>
     </nav>
   </div>
@@ -44,7 +45,7 @@
   
   <section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
-  <p class="status-text">已有首例患者入组的 II 期或 Ib/II 期，尚无随机疗效数据。康方申办的首次人体 I 期 NCT06929663 仍在招募；2026-11-12 登记更新后增加与依沃西、卡度尼利的联用组，计划入组 166 例（估计），登记页未见结果。 AK158D1 的首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。</p>
+  <p class="status-text">已有首例患者入组的 II 期或 Ib/II 期，尚无随机疗效数据。</p><p class="status-text">康方申办的首次人体 I 期 NCT06929663 仍在招募；2026-11-12 登记更新后增加与依沃西、卡度尼利的联用组，计划入组 166 例（估计），登记页未见结果。</p><p class="status-text">AK158D1 的首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。</p>
   
 </section>
   <section class="summary"><p>康方把自研 ADC 接到依沃西上，是中国市场的闭环，也是对外授权的期权。它们目前都还没有可以拿来讨论疗效的随机数据。</p></section>
@@ -52,11 +53,12 @@
   <div class="toc-slot">
 <nav class="toc" id="entry-toc" aria-labelledby="toc-label">
   <div class="toc-panel-head">
-    <p class="toc-label" id="toc-label">本页时间线</p>
-    <button class="toc-close" type="button" aria-label="关闭时间线目录">关闭</button>
+    <p class="toc-label" id="toc-label">本页目录</p>
+    <button class="toc-close" type="button" aria-label="关闭本页目录">关闭</button>
   </div>
   <p class="toc-resume hidden"></p>
-  <ol><li><a href="#ev-2026-11-16-0"><span class="toc-date">2026年11月16日</span><span class="toc-title">AK158D1 首次人体 I 期 NCT07939919 登记页首次发布，尚未招募</span></a></li><li><a href="#ev-2026-11-12-1"><span class="toc-date">2026年11月12日</span><span class="toc-title">AK146D1 首次人体 I 期登记扩充卡度尼利、依沃西联用组，计划入组调至 166 例</span></a></li><li><a href="#ev-2026-08-2"><span class="toc-date">2026年8月</span><span class="toc-title">更早的 ADC：AK157D1 与 AK158D1</span></a></li><li><a href="#ev-2026-07-20-3"><span class="toc-date">2026年7月20日</span><span class="toc-title">AK146D1 联合依沃西的 NSCLC II 期首例患者入组</span></a></li><li><a href="#ev-2026-06-15-4"><span class="toc-date">2026年6月15日</span><span class="toc-title">AK138D1 联合或不联合依沃西的乳腺癌 Ib/II 期见诸新闻</span></a></li></ol>
+  <ol class="toc-jumps"><li class="toc-jump"><a href="#status-heading"><span class="toc-title">当前状态</span></a></li></ol>
+  <ol class="toc-events"><li><a href="#ev-2026-11-16-0"><span class="toc-date">2026年11月16日</span><span class="toc-title">AK158D1 首次人体 I 期 NCT07939919 登记页首次发布，尚未招募</span></a></li><li><a href="#ev-2026-11-12-1"><span class="toc-date">2026年11月12日</span><span class="toc-title">AK146D1 首次人体 I 期登记扩充卡度尼利、依沃西联用组，计划入组调至 166 例</span></a></li><li><a href="#ev-2026-08-2"><span class="toc-date">2026年8月</span><span class="toc-title">更早的 ADC：AK157D1 与 AK158D1</span></a></li><li><a href="#ev-2026-07-20-3"><span class="toc-date">2026年7月20日</span><span class="toc-title">AK146D1 联合依沃西的 NSCLC II 期首例患者入组</span></a></li><li><a href="#ev-2026-06-15-4"><span class="toc-date">2026年6月15日</span><span class="toc-title">AK138D1 联合或不联合依沃西的乳腺癌 Ib/II 期见诸新闻</span></a></li></ol>
 </nav>
 </div>
   <ol class="timeline" id="timeline">
