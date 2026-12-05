@@ -296,3 +296,34 @@ blockquote cite {
   .nav-links a { justify-content: flex-start; min-height: 48px; width: 100%; }
   .wrap { padding-left: 1rem; padding-right: 1rem; }
 }
+
+
+/* Layout v2: disease index uses full site width; phone tightens related blocks */
+@media (min-width: 980px) {
+  .page-diseases-index .wrap { max-width: var(--max); }
+  .page-diseases-index > .wrap > .read { max-width: 42rem; }
+}
+
+@media (max-width: 599px) {
+  .wrap { padding: 0.9rem 0.9rem 3rem; }
+  .hero { padding-bottom: 0.55rem; }
+  .hero h1, .hub h1 { margin-bottom: 0.4rem; }
+  .lede { margin-bottom: 0.75rem; line-height: 1.65; }
+  .hub-disclaimer {
+    padding: 0.55rem 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .hub-grid { gap: 0.7rem; margin-bottom: 1.15rem; }
+  .hub-card {
+    padding: 0.8rem 0.9rem 0.7rem;
+    margin-bottom: 0.75rem;
+  }
+  .hub h2, .page-diseases-index h2 { margin: 1.45rem 0 0.5rem; }
+  .hub h3 { margin: 1.05rem 0 0.3rem; }
+  p { margin-bottom: 0.75rem; }
+  blockquote {
+    margin: 0.7rem 0 0.85rem;
+    padding-left: 0.85rem;
+  }
+  .site-footer { padding: 1.1rem 0.9rem 2rem; }
+}

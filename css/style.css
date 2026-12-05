@@ -1079,13 +1079,16 @@ table.data th { background: var(--chip); font-weight: 600; }
   body.nav-open { overflow: hidden; }
   .section-h { align-items: baseline; flex-wrap: wrap; }
   .wrap { padding-left: 1rem; padding-right: 1rem; }
+  /* Keep date + title as one row on phones — visual binding, not a stacked card */
   .story-item {
-    grid-template-columns: 1fr;
-    row-gap: 0.15rem;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    column-gap: 0.55rem;
+    row-gap: 0.1rem;
   }
-  .story-blurb { grid-column: 1; }
+  .story-blurb { grid-column: 2; }
   .date-rail li {
-    grid-template-columns: 1fr;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 0.15rem 0.55rem;
   }
 }
 
@@ -2059,10 +2062,11 @@ table.data th { background: var(--chip); font-weight: 600; }
     padding-right: 0;
   }
   .page-home .upcoming-track .date-rail li {
-    grid-template-columns: 1fr;
-    gap: 0.05rem;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    column-gap: 0.55rem;
+    gap: 0.08rem 0.55rem;
     border-bottom: 0;
-    padding: 0.35rem 0;
+    padding: 0.32rem 0;
   }
 }
 
@@ -2524,3 +2528,220 @@ body.briefing-js .briefing-overview-panel {
   height: 0;
   overflow: hidden;
 }
+
+/* —— Layout v2: desktop uses the right side; phone binds related bits —— */
+@media (min-width: 980px) {
+  .page-home .home-as-of {
+    max-width: none;
+  }
+  .page-home .home-board {
+    display: grid;
+    max-width: none;
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, 17.5rem);
+    column-gap: 2.35rem;
+    align-items: start;
+  }
+  .page-home .home-board > * + * {
+    margin-top: 0;
+  }
+  .page-home .briefing-news {
+    grid-column: 1;
+    min-width: 0;
+  }
+  .page-home .lead-title,
+  .page-home .lead-blurb {
+    max-width: 40rem;
+  }
+  .page-home .upcoming-track {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0;
+    padding-top: 0.1rem;
+    box-shadow: none;
+    border-left: 1px solid var(--line);
+    padding-left: 1.35rem;
+    position: sticky;
+    top: 4.6rem;
+  }
+  .page-home .upcoming-track .date-rail li {
+    grid-template-columns: 1fr;
+    row-gap: 0.1rem;
+    padding: 0.48rem 0;
+  }
+  .page-home .upcoming-track .when {
+    padding-top: 0;
+  }
+
+  .page-pipeline .wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 14.25rem;
+    column-gap: 2.1rem;
+    align-items: start;
+  }
+  .page-pipeline .hero {
+    grid-column: 1;
+  }
+  .page-pipeline .pipeline-by-disease {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    margin: 0;
+    padding: 0.2rem 0 0 1.2rem;
+    border-left: 1px solid var(--line);
+    position: sticky;
+    top: 4.6rem;
+  }
+  .page-pipeline .pipeline-by-disease .guide-quiet-label {
+    margin-top: 0;
+  }
+  .page-pipeline .pipeline-disease-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+  }
+  .page-pipeline .guide,
+  .page-pipeline .guide-foot {
+    grid-column: 1;
+  }
+
+  .about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, var(--read)) minmax(12.5rem, 15.5rem);
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+  .about-layout .hero {
+    grid-column: 1;
+  }
+  .about-layout .about-rail {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    position: sticky;
+    top: 4.6rem;
+    padding: 0.15rem 0 0 1.25rem;
+    border-left: 1px solid var(--line);
+  }
+  .about-layout .about-body {
+    grid-column: 1;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .page-diseases-index .hub-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem 1.15rem;
+  }
+}
+
+.about-rail {
+  margin: 0 0 1.25rem;
+}
+.about-rail-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.about-rail-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.about-rail-links li + li {
+  margin-top: 0.35rem;
+}
+.about-rail-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.about-rail-note {
+  margin: 0.85rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.about-layout .hero .lede {
+  max-width: 40rem;
+}
+.about-layout .about-body {
+  max-width: var(--read);
+}
+
+@media (max-width: 979px) {
+  .about-layout .about-rail {
+    margin: 0 0 1.1rem;
+    padding: 0.65rem 0 0.75rem;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .about-rail-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+  }
+  .about-rail-links li + li { margin-top: 0; }
+  .about-rail-note { margin-top: 0.55rem; }
+}
+
+@media (max-width: 599px) {
+  .wrap {
+    padding-top: 0.9rem;
+    padding-bottom: 3rem;
+  }
+  .page-home .wrap { padding-top: 0.55rem; }
+  .home-as-of { margin-bottom: 0.8rem; }
+  .home-board > * + * { margin-top: 1rem; }
+  .section-h {
+    margin-bottom: 0.4rem;
+    padding-bottom: 0.35rem;
+    gap: 0.25rem 0.75rem;
+  }
+  .lead {
+    padding: 0.1rem 0 0.72rem;
+    margin-bottom: 0.05rem;
+  }
+  .lead-date { margin-bottom: 0.28rem; }
+  .lead-title { margin-bottom: 0.42rem; }
+  .lead-blurb { line-height: 1.65; }
+  .story-item { padding: 0.4rem 0; min-height: 44px; }
+  .page-home .upcoming-track {
+    padding-top: 0.9rem;
+    margin-top: 0.05rem;
+  }
+  .page-home .upcoming-track .section-h { margin-bottom: 0.35rem; }
+  .hero { padding: 0.1rem 0 0.7rem; }
+  .hero h1,
+  .brief-header h1 { margin-bottom: 0.4rem; }
+  .guide-mod > .guide-mod-head {
+    min-height: 48px;
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+  }
+  .guide-mod.is-hub > .guide-mod-head {
+    min-height: 46px;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+  }
+  .guide-mod-body { padding-bottom: 0.85rem; }
+  .pipeline-by-disease { margin-bottom: 0.9rem; }
+  .pipeline-disease-links { gap: 0.45rem 0.9rem; }
+  .status-box,
+  .verified-numbers {
+    padding: 0.75rem 0.85rem 0.8rem;
+    margin-bottom: 1.05rem;
+  }
+  .entry-header { margin-bottom: 0.85rem; }
+  .timeline > li { padding-bottom: 1.05rem; }
+  .empty-state { padding: 1.05rem 1rem 1rem; }
+  .about-rail-links a { min-height: 44px; }
+}
+
+@media (min-width: 600px) and (max-width: 979px) {
+  .page-home .home-board {
+    max-width: 46rem;
+  }
+}
+
