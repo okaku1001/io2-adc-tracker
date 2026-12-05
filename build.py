@@ -1632,7 +1632,13 @@ def render_verified_scan(body: str) -> str:
             blocks.append(f"<p>{md_inline(para)}</p>")
             continue
         for p in parts:
-            blocks.append(f'<p class="verified-line">{md_inline(p)}</p>')
+            html_line = md_inline(p)
+            html_line = re.sub(
+                r"(?<![\w.])(\d+(?:\.\d+)?%?)(?!\d)",
+                r'<span class="num">\1</span>',
+                html_line,
+            )
+            blocks.append(f'<p class="verified-line">{html_line}</p>')
     return "".join(blocks)
 
 

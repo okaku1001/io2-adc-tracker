@@ -3152,16 +3152,21 @@ body:not(.page-home) .brand-sub {
 .verified-body {
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: 0.72rem;
 }
 .verified-body p,
 .verified-body .verified-line {
   margin: 0;
   line-height: 1.68;
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums lining-nums;
 }
-.verified-body .verified-line + .verified-line {
-  padding-top: 0.15rem;
+.verified-body .verified-line {
+  padding: 0.05rem 0 0.35rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
+}
+.verified-body .verified-line:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
 }
 .verified-body strong,
 .verified-body .num {
