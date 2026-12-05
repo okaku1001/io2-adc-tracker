@@ -1380,18 +1380,14 @@ def daily_page(day, entries_by_slug, site, layout=None, dailies=None):
             title = it.get("headline") or (entries_by_slug.get(it.get("entry"), {}) or {}).get("title", "")
             grades = "".join(badge(g) for g in it.get("grades", []))
             if href:
-                link_label = "打开该条目" if it.get("entry") else "查看备查位置"
                 link = f'<a href="{html.escape(href)}">{html.escape(title)}</a>'
-                open_p = f'<p class="day-open"><a href="{html.escape(href)}">{link_label}</a></p>'
             else:
                 link = html.escape(title)
-                open_p = ""
             articles.append(
                 f'<article class="day-item" data-feed-item data-group="{html.escape(item_group(it, entries_by_slug))}">'
                 f"<h2>{link}</h2>"
                 f'<p class="day-grades">{grades}</p>'
                 f"{md_blocks(it.get('blurb', ''))}"
-                f"{open_p}"
                 "</article>"
             )
         sections.append(
@@ -1454,11 +1450,19 @@ def daily_page(day, entries_by_slug, site, layout=None, dailies=None):
     day_nav = daily_adjacent_nav(day, dailies or [])
     # Quiet days are short: one nav is enough. Days with items keep a copy after the content.
     bottom_nav = day_nav if sections else ""
+    raw_title = (day.get("title") or "").strip()
+    # Skip generic "管线动态 · YYYY-MM-DD" under an h1 that already shows the date.
+    if raw_title and re.fullmatch(r"管线动态\s*[·•]\s*\d{4}-\d{2}-\d{2}", raw_title):
+        lede_html = ""
+    elif raw_title:
+        lede_html = f'<p class="lede">{html.escape(raw_title)}</p>'
+    else:
+        lede_html = ""
     body = f"""<article class="brief">
   <header class="brief-header">
     <p class="kicker">每日动态</p>
     <h1>{fmt_date(day['date'])}</h1>
-    <p class="lede">{html.escape(day.get('title', ''))}</p>
+    {lede_html}
   </header>
   {day_nav}
   {content}
@@ -1815,7 +1819,7 @@ def about_page(site):
     body = f"""<div class="about-layout">
 <header class="hero">
   <h1>关于本站</h1>
-  <p class="lede">相关政策与交易规则核实后也会单独成条。不把与康方不构成竞争或合作的公司整线搬进来。覆盖仍在按已核材料补全，不表示已经穷尽。</p>
+  <p class="lede">怎么读、数字怎么核、来源怎么分，以及覆盖到哪里为止。</p>
 </header>
 <aside class="about-rail" aria-label="入口">
   <p class="guide-quiet-label">从哪进</p>
@@ -1829,8 +1833,7 @@ def about_page(site):
   <p class="about-rail-note">细节都在原条目时间线里；每日动态只作索引。</p>
 </aside>
 <div class="read about-body">
-  <p>阅读顺序：首页看最近一条更新和近日短列表；整盘按品种排在「管线与竞争」。疾病入口与全部条目索引从管线页进入；全部日期从首页「全部日期」进入。</p>
-  <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。每日动态页只作索引，指回这些条目。</p>
+  <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。</p>
   <p>数字带来源和日期；不同时点的口径写成轨迹，并注明以哪一版为准。没有头对头比较时不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
   <p>来源分成四类，条目里会看得见：</p>
   <ul>
@@ -1839,9 +1842,8 @@ def about_page(site):
     <li><strong>未核实</strong>：尚未看到原文或未能回到原页；</li>
     <li><strong>推论</strong>：写明依据，以及判断来自研究组而非公司原文。</li>
   </ul>
-  <p>本站不收录股价、融资细节、持仓或买卖建议，也不把计划中的日期写成已经读出或已经获批。</p>
+  <p>本站不收录股价、融资细节、持仓或买卖建议，也不把计划中的日期写成已经读出或已经获批。相关政策与交易规则核实后也会单独成条。不把与康方不构成竞争或合作的公司整线搬进来。覆盖仍在按已核材料补全，不表示已经穷尽。</p>
   <p>公开站每天约 8:30（北京时间）更新一次，周末也更新。已上线内容若发现错误，会尽快在原条目改正并注明日期和依据。</p>
-  <p>{html.escape(site['disclaimer'])}</p>
 </div>
 </div>
 """
