@@ -1616,6 +1616,26 @@ def daily_adjacent_nav(day: dict, dailies) -> str:
     )
 
 
+def render_verified_scan(body: str) -> str:
+    """Display-only: split verified body into sentence blocks without changing wording."""
+    text = (body or "").strip()
+    if not text:
+        return ""
+    blocks = []
+    for para in [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]:
+        parts = re.findall(r"[^。！？!?]+[。！？!]?", para)
+        parts = [p.strip() for p in parts if p.strip()]
+        if not parts:
+            parts = [para]
+        rejoined = "".join(parts)
+        if rejoined != para:
+            blocks.append(f"<p>{md_inline(para)}</p>")
+            continue
+        for p in parts:
+            blocks.append(f'<p class="verified-line">{md_inline(p)}</p>')
+    return "".join(blocks)
+
+
 def render_verified_numbers(entry: dict) -> str:
     block = entry.get("verified_numbers") or {}
     title = (block.get("title") or "").strip()
@@ -1625,7 +1645,7 @@ def render_verified_numbers(entry: dict) -> str:
     heading = html.escape(title or "已核数字")
     return f"""<section class="verified-numbers" aria-labelledby="verified-numbers-h">
   <h2 id="verified-numbers-h">{heading}</h2>
-  <div class="verified-body">{md_blocks(body)}</div>
+  <div class="verified-body">{render_verified_scan(body)}</div>
 </section>"""
 
 
