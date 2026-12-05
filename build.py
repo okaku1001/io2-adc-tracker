@@ -125,44 +125,95 @@ def md_inline(
         return ""
     if entry_anchors:
         text = linkify_same_entry_day_refs(text, entry_anchors, entry=entry, prefix=prefix)
-    s = html.escape(text)
+    # Protect markdown links, lock clinical atoms on plain runs, then restore <a>.
+    pieces = []
+    last = 0
+    for m in _MD_HREF_RE.finditer(text):
+        if m.start() > last:
+            pieces.append(("t", text[last:m.start()]))
+        pieces.append(("a", m.group(1), m.group(2)))
+        last = m.end()
+    if last < len(text):
+        pieces.append(("t", text[last:]))
+    if not pieces:
+        pieces = [("t", text)]
 
-    def repl_link(m):
-        href = html.unescape(m.group(2))
-        label = m.group(1)
-        if href.startswith("#") or ".html#" in href:
-            return f'<a href="{html.escape(href, quote=True)}">{label}</a>'
-        return f'<a href="{html.escape(href, quote=True)}" rel="noopener noreferrer">{label}</a>'
-
-    s = _MD_HREF_RE.sub(repl_link, s)
-    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
-    s = s.replace("\n", "<br>")
-    return s
+    out = []
+    for piece in pieces:
+        if piece[0] == "t":
+            chunk = piece[1]
+            segs = re.split(r"(\*\*[^*]+\*\*)", chunk)
+            for seg in segs:
+                if seg.startswith("**") and seg.endswith("**") and len(seg) > 4:
+                    out.append("<strong>" + lock_tokens(seg[2:-2]) + "</strong>")
+                else:
+                    out.append(lock_tokens(seg))
+        else:
+            label, href = piece[1], piece[2]
+            label_html = lock_tokens(label)
+            if href.startswith("#") or ".html#" in href:
+                out.append(
+                    f'<a class="day-ref" href="{html.escape(href, quote=True)}">{label_html}</a>'
+                )
+            else:
+                out.append(
+                    f'<a href="{html.escape(href, quote=True)}" rel="noopener noreferrer">{label_html}</a>'
+                )
+    s = "".join(out).replace("\n", "<br>")
+    return emphasize_clinical_numbers(s)
 
 
 def md_blocks(text: str, entry_anchors: dict | None = None) -> str:
     if not text:
         return ""
     parts = [p.strip() for p in text.split("\n\n") if p.strip()]
-    return "".join(f"<p>{md_inline(p, entry_anchors=entry_anchors)}</p>" for p in parts)
+    out = []
+    for p in parts:
+        # Dense clinical walls: split by meaning; short notes stay one breath.
+        if len(p) >= 220 and len(split_sentences(p)) >= 2:
+            out.append(render_sense_groups(p, entry_anchors=entry_anchors))
+        else:
+            sense = sense_of(p)
+            cls = f' class="sense-{sense}"' if sense != "other" else ""
+            out.append(f"<p{cls}>{md_inline(p, entry_anchors=entry_anchors)}</p>")
+    return "".join(out)
 
 
 def md_inline_ctx(text: str, entry_anchors: dict | None = None) -> str:
-    """Inline markdown for clinical_context: allows relative in-site links and same-entry day refs."""
+    """Inline markdown for clinical_context: relative in-site links + clinical atom lock."""
     if not text:
         return ""
     if entry_anchors:
         text = linkify_same_entry_day_refs(text, entry_anchors)
-    s = html.escape(text)
-
-    def repl_link(m):
-        href = html.unescape(m.group(2))
-        return f'<a href="{html.escape(href, quote=True)}">{m.group(1)}</a>'
-
-    s = re.sub(r"\[([^\]]+)\]\(((?:https?://|\.\./|#|[A-Za-z0-9._/-]+\.html#)[^)\s]+)\)", repl_link, s)
-    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
-    s = s.replace("\n", "<br>")
-    return s
+    pieces = []
+    last = 0
+    rx = re.compile(
+        r"\[([^\]]+)\]\(((?:https?://|\.\./|#|[A-Za-z0-9._/-]+\.html#)[^)\s]+)\)"
+    )
+    for m in rx.finditer(text):
+        if m.start() > last:
+            pieces.append(("t", text[last:m.start()]))
+        pieces.append(("a", m.group(1), m.group(2)))
+        last = m.end()
+    if last < len(text):
+        pieces.append(("t", text[last:]))
+    if not pieces:
+        pieces = [("t", text)]
+    out = []
+    for piece in pieces:
+        if piece[0] == "t":
+            chunk = piece[1]
+            segs = re.split(r"(\*\*[^*]+\*\*)", chunk)
+            for seg in segs:
+                if seg.startswith("**") and seg.endswith("**") and len(seg) > 4:
+                    out.append("<strong>" + lock_tokens(seg[2:-2]) + "</strong>")
+                else:
+                    out.append(lock_tokens(seg))
+        else:
+            label, href = piece[1], piece[2]
+            out.append(f'<a href="{html.escape(href, quote=True)}">{lock_tokens(label)}</a>')
+    s = "".join(out).replace("\n", "<br>")
+    return emphasize_clinical_numbers(s)
 
 
 def render_clinical_context(entry: dict, entry_anchors: dict | None = None) -> str:
@@ -170,7 +221,19 @@ def render_clinical_context(entry: dict, entry_anchors: dict | None = None) -> s
     if not text:
         return ""
     parts = [p.strip() for p in text.split("\n\n") if p.strip()]
-    body = "".join(f"<p>{md_inline_ctx(p, entry_anchors=entry_anchors)}</p>" for p in parts)
+    body_parts = []
+    for p in parts:
+        if len(p) >= 220 and len(split_sentences(p)) >= 2:
+            body_parts.append(
+                render_sense_groups(
+                    p,
+                    entry_anchors=entry_anchors,
+                    inline_fn=lambda t, a=entry_anchors: md_inline_ctx(t, entry_anchors=a),
+                )
+            )
+        else:
+            body_parts.append(f"<p>{md_inline_ctx(p, entry_anchors=entry_anchors)}</p>")
+    body = "".join(body_parts)
     return f"""<section class="clinical-context" aria-labelledby="clinical-context-h" id="clinical-context">
   <h2 id="clinical-context-h">临床对照</h2>
   {body}
@@ -892,30 +955,197 @@ def pick_board_slugs(section: dict, by_slug: dict) -> list[str]:
 
 
 _LOCK_TOKEN = re.compile(
-    r"(?:NCT\d+|EU\s*CT\s*[\d-]+|BLA\s*\d+|"
-    r"\d{4}\s*年\s*\d{1,2}\s*月(?:\s*\d{1,2}\s*日)?|"
-    r"\d{1,2}\s*月\s*\d{1,2}\s*日|"
-    r"[A-Za-z][A-Za-z0-9'’./_-]+|"
-    r"\d{4}-\d{2}-\d{2})"
+    r"(?:"
+    # Same-entry day citations stay one visual unit
+    r"(?:详见|见本条目|见)\s*(?:本条目\s*)?\d{4}-\d{2}(?:-\d{2})?\s*(?:时间线条目|时间线|条)"
+    r"|NCT\d+|ChiCTR\d+|EU\s*CT\s*[\d-]+|BLA\s*\d+"
+    r"|PDUFA\s*\d{4}-\d{2}-\d{2}"
+    r"|\d{4}-\d{2}-\d{2}"
+    r"|\d{4}\s*年\s*\d{1,2}\s*月(?:\s*\d{1,2}\s*日)?"
+    r"|\d{1,2}\s*月\s*\d{1,2}\s*日"
+    # Session clock with zone
+    r"|\d{1,2}:\d{2}\s*[–\-−]\s*\d{1,2}:\d{2}\s*(?:SGT|ET|CT|美东)?"
+    r"|\d{1,2}:\d{2}\s*(?:SGT|ET|CT|美东)"
+    # Hazard ratio / risk ratio + optional CI paren
+    r"|HR\s*\d+(?:\.\d+)?(?:\s*[（(][^）)]{0,48}[）)])?"
+    r"|风险比\s*\d+(?:\.\d+)?(?:\s*[（(][^）)]{0,48}[）)])?"
+    r"|95%\s*CI\s*[:：]?\s*[\d.]+(?:\s*[–\-−]\s*[\d.]+)?"
+    r"|[Pp]\s*[=＜<≤]\s*[\d.]+"
+    r"|单侧\s*[Pp]\s*[＜<≤=]\s*[\d.]+"
+    # Endpoint median arm-vs-arm (keep CI parens glued)
+    r"|中位\s*(?:无进展生存期|总生存期|PFS|OS|DOR)?\s*\d+(?:\.\d+)?(?:\s*[（(][^）)]{0,48}[）)])?\s*对\s*\d+(?:\.\d+)?(?:\s*[（(][^）)]{0,48}[）)])?(?:\s*个月)?"
+    r"|(?:PFS|OS|ORR|DCR|DOR)\s*中位(?:\s*[（(][^）)]{0,24}[）)])?\s*\d+(?:\.\d+)?(?:\s*[（(][^）)]{0,48}[）)])?\s*对\s*\d+(?:\.\d+)?(?:\s*[（(][^）)]{0,48}[）)])?(?:\s*个月)?"
+    r"|\d+(?:\.\d+)?\s*对\s*\d+(?:\.\d+)?(?:\s*个月)?"
+    # Counts
+    r"|n\s*=\s*[\d,]+"
+    r"|入组\s*[\d,]+\s*例"
+    r"|[\d,]+\s*例(?:随机)?"
+    r"|\d+\s*/\s*\d+(?:\s*例)?"
+    r"|\d+(?:\.\d+)?%"
+    # Form 8-K and similar
+    r"|\d+-K"
+    # Latin drug / trial / company tokens, keep short English runs intact
+    r"|[A-Za-z][A-Za-z0-9'’./_-]*(?:[ \u00a0]+[A-Za-z0-9][A-Za-z0-9'’./_-]*){0,10}"
+    r")"
+)
+
+# Clinical answer numbers worth a quiet weight — not every digit in a date or trial code.
+_CLIN_NUM_EMPH = re.compile(
+    r"(?<![A-Za-z0-9-])("
+    r"\d+(?:\.\d+)?%|"
+    r"\d+(?:\.\d+)?\s*对\s*\d+(?:\.\d+)?|"
+    r"(?:HR|风险比)\s*\d+(?:\.\d+)?|"
+    r"n\s*=\s*[\d,]+|"
+    r"\d+(?:\.\d+)?\s*个月"
+    r")(?![A-Za-z0-9-])"
 )
 
 
 def lock_tokens(text: str) -> str:
-    """Escape text and keep Latin names, registry IDs and ISO dates from breaking mid-token."""
+    """Escape text; keep clinical atoms (HR/CI, arm-vs-arm, IDs, dates) from mid-token wraps."""
     text = text or ""
     parts = []
     last = 0
     for m in _LOCK_TOKEN.finditer(text):
         parts.append(html.escape(text[last:m.start()]))
-        parts.append(f'<span class="nw">{html.escape(m.group(0))}</span>')
+        atom = html.escape(m.group(0))
+        parts.append(f'<span class="nw clin-atom">{atom}</span>')
         last = m.end()
     parts.append(html.escape(text[last:]))
     return "".join(parts)
 
 
+def emphasize_clinical_numbers(html_text: str) -> str:
+    """Weight clinical answer quantities only; skip text inside tags."""
+    if not html_text:
+        return ""
+    out = []
+    for m in re.finditer(r"(<[^>]+>)|([^<]+)", html_text):
+        tag, plain = m.group(1), m.group(2)
+        if tag:
+            out.append(tag)
+            continue
+        out.append(_CLIN_NUM_EMPH.sub(lambda mm: f'<span class="num">{mm.group(1)}</span>', plain))
+    return "".join(out)
+
+
 def typographic_html(text: str) -> str:
-    """Escape like lock_tokens, and prefer wrapping after punctuation."""
-    return re.sub(r"([，。；、：！？])", r"\1<wbr>", lock_tokens(text))
+    """Escape like lock_tokens, prefer wrapping after punctuation, weight clinical nums."""
+    locked = lock_tokens(text)
+    locked = re.sub(r"([，。；、：！？])", r"\1<wbr>", locked)
+    return emphasize_clinical_numbers(locked)
+
+
+_SENSE_RULES = (
+    ("safety", re.compile(r"TRAE|安全性|不良事件|停用|死亡|贫血|QoL|生活质量")),
+    (
+        "efficacy",
+        re.compile(
+            r"\bHR\b|风险比|中位|PFS|OS|ORR|DCR|DOR|pCR|缓解|对\s*\d|"
+            r"无进展生存期|总生存期|客观缓解|探索性分析|主要终点|次要终点"
+        ),
+    ),
+    (
+        "reg",
+        re.compile(
+            r"受理|获批|CRL|PDUFA|BLA|医保|优先审评|CDE|FDA|申报|批准|完整回复|"
+            r"支付范围|协议期|医保目录|药品目录|谈判目录"
+        ),
+    ),
+    (
+        "upcoming",
+        re.compile(
+            r"将于|即将|禁运|解禁|LBA\d*|壁报|口头报告|会上|SABCS|ESMO|"
+            r"专场|会期|General Session|预告"
+        ),
+    ),
+    (
+        "design",
+        re.compile(
+            r"登记|NCT\d+|ChiCTR|招募|入组完成|设计为|研究者发起|首次发布|"
+            r"Active,\s*Not Recruiting|RECRUITING|PHASE|随机|对照臂|队列"
+        ),
+    ),
+)
+
+
+def sense_of(sentence: str) -> str:
+    """Classify one sentence by clinical role. Display-only; never rewrites text."""
+    s = sentence or ""
+    for name, rx in _SENSE_RULES:
+        if rx.search(s):
+            return name
+    return "other"
+
+
+def split_sentences(text: str) -> list[str]:
+    parts = re.findall(r"[^。！？!?]+[。！？!]?", text or "")
+    return [p.strip() for p in parts if p.strip()]
+
+
+def group_sense_runs(sentences: list[str]) -> list[tuple[str, list[str]]]:
+    """Cluster consecutive sentences that share a clinical role."""
+    if not sentences:
+        return []
+    # Soft breaks inside the same clinical role when the reader needs a new breath.
+    _SOFT_BREAK = re.compile(
+        r"^(?:已核全球|另有|官方定性|下面按日期|同日\s*\d|安全性方面|方法与|在中国、)"
+    )
+    groups: list[tuple[str, list[str]]] = []
+    cur_sense = sense_of(sentences[0])
+    cur = [sentences[0]]
+    for sent in sentences[1:]:
+        sense = sense_of(sent)
+        if sense == "other" and len(sent) <= 48:
+            cur.append(sent)
+            continue
+        soft = bool(_SOFT_BREAK.search(sent)) and len(cur) >= 1
+        if sense == cur_sense and not soft:
+            cur.append(sent)
+            continue
+        if sense == "other" and cur_sense == "other" and not soft:
+            cur.append(sent)
+            continue
+        groups.append((cur_sense, cur))
+        cur_sense, cur = sense, [sent]
+    groups.append((cur_sense, cur))
+    return groups
+
+
+def render_sense_groups(
+    text: str,
+    entry_anchors: dict | None = None,
+    entry: dict | None = None,
+    prefix: str | None = None,
+    p_class: str = "",
+    inline_fn=None,
+) -> str:
+    """Split display into meaning groups without changing wording."""
+    inline_fn = inline_fn or (
+        lambda t: md_inline(t, entry_anchors=entry_anchors, entry=entry, prefix=prefix)
+    )
+    text = (text or "").strip()
+    if not text:
+        return ""
+    sents = split_sentences(text)
+    if not sents:
+        cls = f' class="{p_class}"' if p_class else ""
+        return f"<p{cls}>{inline_fn(text)}</p>"
+
+    if len(sents) == 1 or (len(text) < 160 and len({sense_of(s) for s in sents}) == 1):
+        cls = f' class="{p_class}"' if p_class else ""
+        return f"<p{cls}>{inline_fn(text)}</p>"
+
+    groups = group_sense_runs(sents)
+    blocks = []
+    for sense, chunk in groups:
+        body = "".join(chunk)
+        classes = " ".join(c for c in (p_class, f"sense-{sense}") if c)
+        cls_attr = f' class="{classes}"' if classes else ""
+        blocks.append(f"<p{cls_attr}>{inline_fn(body)}</p>")
+    if len(groups) == 1:
+        return blocks[0]
+    return f'<div class="sense-stack" role="group">{"".join(blocks)}</div>'
 
 
 def situation_rows(slugs, by_slug, prefix: str) -> str:
@@ -1073,17 +1303,15 @@ def render_hub_details(hub: dict, prefix: str) -> str:
     status = entry_status_line(entry)
     status_html = f'<p class="guide-status">{html.escape(status)}</p>' if status else ""
     raw_status = (entry.get("status") or "").strip()
-    if raw_status and _ENTRY_DAY_REF_RE.search(raw_status):
+    if raw_status and ( _ENTRY_DAY_REF_RE.search(raw_status) or len(raw_status) > 160 ):
         anchors = timeline_date_anchors(entry)
-        parts = re.findall(r"[^。！？!?]+[。！？!]?", raw_status)
-        parts = [p.strip() for p in parts if p.strip()]
-        if len(parts) > 1:
-            body = "".join(
-                f'<p>{md_inline(p, entry_anchors=anchors, entry=entry, prefix=prefix)}</p>'
-                for p in parts
-            )
-        else:
-            body = f"<p>{md_inline(raw_status, entry_anchors=anchors, entry=entry, prefix=prefix)}</p>"
+        body = render_sense_groups(
+            raw_status,
+            entry_anchors=anchors,
+            entry=entry,
+            prefix=prefix,
+            p_class="guide-status-line",
+        )
         status_html += (
             '<section class="guide-current" aria-labelledby="guide-current-'
             + html.escape(slug)
@@ -1266,15 +1494,12 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
     if status:
         year_hint = str(entry.get("updated") or entry.get("date") or "")[:4]
         status_body, status_notes = split_corrections(status, year_hint)
-        # Keep wording intact; split on sentence end only for scan rhythm.
-        status_parts = re.findall(r"[^。！？!?]+[。！？!]?", status_body)
-        status_parts = [p.strip() for p in status_parts if p.strip()]
-        if len(status_parts) > 1:
-            status_paras = "".join(
-                f'<p class="status-text">{md_inline(p, entry_anchors=entry_anchors)}</p>' for p in status_parts
-            )
-        else:
-            status_paras = f'<p class="status-text">{md_inline(status_body, entry_anchors=entry_anchors)}</p>'
+        # Keep wording intact; cluster by clinical meaning for scan rhythm.
+        status_paras = render_sense_groups(
+            status_body,
+            entry_anchors=entry_anchors,
+            p_class="status-text",
+        )
         status_html = f"""<section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
   {status_paras}
@@ -1711,28 +1936,19 @@ def daily_adjacent_nav(day: dict, dailies) -> str:
 
 
 def render_verified_scan(body: str, entry_anchors: dict | None = None) -> str:
-    """Display-only: split verified body into sentence blocks without changing wording."""
+    """Display-only: split verified body into meaning blocks without changing wording."""
     text = (body or "").strip()
     if not text:
         return ""
     blocks = []
     for para in [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]:
-        parts = re.findall(r"[^。！？!?]+[。！？!]?", para)
-        parts = [p.strip() for p in parts if p.strip()]
-        if not parts:
-            parts = [para]
-        rejoined = "".join(parts)
-        if rejoined != para:
-            blocks.append(f"<p>{md_inline(para, entry_anchors=entry_anchors)}</p>")
-            continue
-        for p in parts:
-            html_line = md_inline(p, entry_anchors=entry_anchors)
-            html_line = re.sub(
-                r"(?<![\w.])(\d+(?:\.\d+)?%?)(?!\d)",
-                r'<span class="num">\1</span>',
-                html_line,
+        blocks.append(
+            render_sense_groups(
+                para,
+                entry_anchors=entry_anchors,
+                p_class="verified-line",
             )
-            blocks.append(f'<p class="verified-line">{html_line}</p>')
+        )
     return "".join(blocks)
 
 

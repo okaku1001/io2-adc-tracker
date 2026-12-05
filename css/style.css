@@ -3154,6 +3154,122 @@ body:not(.page-home) .brand-sub {
   margin: 0 0 0.45rem 0.1rem;
 }
 
+
+/* —— Typography by meaning: clinical atoms + sense groups —— */
+.clin-atom {
+  white-space: nowrap;
+}
+a.day-ref {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.sense-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.sense-stack > p {
+  margin: 0;
+}
+/* Quiet rhythm shift when clinical role changes */
+.status-box .sense-stack,
+.guide-current .sense-stack,
+.verified-body .sense-stack {
+  gap: 1.15rem;
+}
+/* Soft hairline between meaning layers (not a hard rule card wall) */
+.status-box .sense-stack > p + p,
+.guide-current .sense-stack > p + p {
+  padding-top: 0.55rem;
+  border-top: 1px solid color-mix(in srgb, var(--line) 42%, transparent);
+}
+.status-box .sense-stack > p.sense-efficacy,
+.guide-current .sense-stack > p.sense-efficacy {
+  /* efficacy answer block: slightly roomier leading for number scan */
+  line-height: 1.78;
+  letter-spacing: 0.01em;
+}
+.status-box > .sense-stack {
+  margin: 0;
+}
+.status-box .status-text,
+.guide-current .guide-status-line {
+  margin: 0 0 0.55rem;
+  line-height: 1.72;
+}
+.status-box .sense-stack .status-text,
+.guide-current .sense-stack .guide-status-line {
+  margin: 0;
+  padding-bottom: 0.15rem;
+}
+/* Meaning-layer cue: slightly stronger separation before safety / upcoming after efficacy */
+.sense-stack > p.sense-safety,
+.sense-stack > p.sense-upcoming,
+.sense-stack > p.sense-design {
+  margin-top: 0.15rem;
+}
+.timeline .sense-stack {
+  gap: 0.75rem;
+  margin: 0 0 0.85rem;
+  max-width: 38rem;
+}
+.timeline .sense-stack > p {
+  margin: 0;
+  font-size: 1.06rem;
+  line-height: 1.82;
+  max-width: 38rem;
+  line-break: strict;
+  word-break: keep-all;
+}
+.timeline p.sense-efficacy + p.sense-safety,
+.timeline .sense-stack > p.sense-efficacy + p.sense-safety {
+  padding-top: 0.2rem;
+}
+.verified-body .sense-stack {
+  gap: 0.72rem;
+}
+.verified-body .verified-line {
+  margin: 0;
+  line-height: 1.68;
+  font-variant-numeric: tabular-nums lining-nums;
+  padding: 0.05rem 0 0.35rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
+}
+.verified-body .sense-stack .verified-line:last-child,
+.verified-body > .verified-line:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.verified-body .num,
+.status-box .num,
+.timeline .num,
+.lead-blurb .num,
+.guide-current .num {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.guide-current {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 0.35rem 0 0.75rem;
+}
+.guide-current .sense-stack {
+  gap: 0.7rem;
+}
+@media (max-width: 480px) {
+  /* Long arm-vs-arm atoms may need to wrap on narrow screens; keep day-refs intact. */
+  .clin-atom {
+    white-space: normal;
+    word-break: keep-all;
+    line-break: strict;
+  }
+  a.day-ref,
+  a.day-ref .clin-atom {
+    white-space: nowrap;
+  }
+}
+
 /* Entry: verified + status scan typography */
 .verified-numbers,
 .status-box {
