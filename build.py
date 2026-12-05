@@ -1509,7 +1509,7 @@ def render_verified_numbers(entry: dict) -> str:
     body = (block.get("body") or "").strip()
     if not title and not body:
         return ""
-    heading = html.escape(title or "先看这些已经核实的数字")
+    heading = html.escape(title or "已核数字")
     return f"""<section class="verified-numbers" aria-labelledby="verified-numbers-h">
   <h2 id="verified-numbers-h">{heading}</h2>
   {md_blocks(body)}
@@ -1660,7 +1660,7 @@ def about_page(site):
     body = f"""<div class="about-layout">
 <header class="hero">
   <h1>关于本站</h1>
-  <p class="lede">「管线动态」整理生物医药成药、管线与竞品的已核更新。覆盖以康方已公布的成药、管线和平台技术为底盘，再延伸到能与之形成竞争或合作的具体品种；相关政策与交易规则核实后也会单独成条。不把与康方不构成竞争或合作的公司整线搬进来。覆盖仍在按已核材料补全，不表示已经穷尽。</p>
+  <p class="lede">相关政策与交易规则核实后也会单独成条。不把与康方不构成竞争或合作的公司整线搬进来。覆盖仍在按已核材料补全，不表示已经穷尽。</p>
 </header>
 <aside class="about-rail" aria-label="入口">
   <p class="guide-quiet-label">从哪进</p>
@@ -1676,7 +1676,7 @@ def about_page(site):
 <div class="read about-body">
   <p>阅读顺序：首页看最近一条更新和近日短列表；整盘按品种排在「管线与竞争」。疾病入口与全部条目索引从管线页进入；全部日期从首页「全部日期」进入。</p>
   <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。每日动态页只作索引，指回这些条目。</p>
-  <p>数字都带来源和日期。公司或会议上不同时点给出的口径，写成轨迹：哪一天怎么说、后来改成了什么、现在以哪一版为准。没有头对头比较时，不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
+  <p>数字带来源和日期；不同时点的口径写成轨迹，并注明以哪一版为准。没有头对头比较时不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
   <p>来源分成四类，条目里会看得见：</p>
   <ul>
     <li><strong>一手</strong>：交易所或公司公告、监管机构、登记库、会议官方摘要、原始论文；</li>
