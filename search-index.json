@@ -5,7 +5,7 @@
       "title": "依沃西",
       "label": "依沃西（管线）",
       "href": "pipeline.html#product-ivonescimab",
-      "search": "依沃西 product-ivonescimab ivonescimab-china harmoni-fda ivonescimab-china harmoni-a harmoni-2 harmoni-3 harmoni-6 harmoni-7 harmoni-10 harmoni-gi1 ea2251 other-harmoni ivonescimab-perioperative ivonescimab-trials ivonescimab-esmo-2026 smt112-216 harmoni-bc1 harmoni-gu1 harmoni-gi3 pumitamig tivunatamig mk-2010 domestic-pd1vegf crescent-cr001 head-to-head-map rc148 sac-tmt summit-az adc-hs20093 adc-sys6043 sone-ve ak146d1 ak138d1 adc-other summit-az adc-hs20093 adc-sys6043 sone-ve adc-other pumitamig rosetta-breast-01 tivunatamig mk-2010 domestic-pd1vegf rc148 crescent-cr001 head-to-head-map sac-tmt"
+      "search": "依沃西 product-ivonescimab ivonescimab-china harmoni-fda ivonescimab-china harmoni-a harmoni-2 harmoni-3 harmoni-6 harmoni-7 harmoni-10 harmoni-gi1 ea2251 other-harmoni ivonescimab-perioperative ivonescimab-trials ivonescimab-esmo-2026 smt112-216 harmoni-bc1 harmoni-gu1 harmoni-gi3 summit-az harmoni-gu1 adc-hs20093 adc-sys6043 sone-ve ak146d1 ak138d1 ak157d1 ak158d1 adc-other pumitamig tivunatamig rc148 mk-2010 io-adc-combo-map crescent-cr001 sac-tmt domestic-pd1vegf head-to-head-map summit-az harmoni-gu1 adc-hs20093 adc-sys6043 sone-ve ak146d1 ak138d1 ak157d1 ak158d1 adc-other harmoni-bc1 io-adc-combo-map io-adc-combo-map summit-az adc-hs20093 adc-sys6043 sone-ve adc-other pumitamig rosetta-breast-01 tivunatamig rc148 mk-2010 crescent-cr001 sac-tmt domestic-pd1vegf head-to-head-map"
     },
     {
       "id": "product-cadonilimab",
@@ -358,6 +358,13 @@
       "kicker": "对照全景",
       "href": "entries/head-to-head-map.html",
       "search": "依沃西的头对头地图 注册性头对头覆盖 K药和 I药，对 O药没有 III 期。已经读出的阳性包括对帕博利珠单抗、对替雷利珠单抗、对度伐利尤单抗。 依沃西的试验设计明显借鉴前人：HARMONi-2 类似 KEYNOTE-024 的筛人思路，HARMONi-9 接近 PACIFIC（但对照是安慰剂），HARMONi-10 和围手术期研究是向早期前移。不同在于，对照组往往是当前最强的 PD-(L)1 方案，难度比 2014 到 2018 年大得多。 按 2026-10-09 对 ClinicalTrials.gov 185 条和 CDE 54 条逐条筛对照药，并纳入此后新登记的 HARMONi-10 与 EA2251。 对照全景 康方生物 Summit 依沃西 卡度尼利 多瘤种 Keytruda Opdivo Imfinzi 头对头 "
+    },
+    {
+      "slug": "io-adc-combo-map",
+      "title": "IO+ADC 联合战略对照",
+      "kicker": "联合战略对照",
+      "href": "entries/io-adc-combo-map.html",
+      "search": "IO+ADC 联合战略对照 把康方依沃西的联用路径，和已核的平起双抗加 ADC、以及 K药加 ADC 对照路径放在同一页索引。只记阶段与登记，不比较疗效优劣。 用户关心的联合战略，是把 PD-(L)1×VEGF 双抗当作免疫骨架再叠 ADC。康方一侧有外采联用、注册性联用和自研 ADC；平起的授权型双抗也在建自家或合作的 ADC 组合；另有一条不换掉 K药、而是把 ADC 搭在 K药上的对照路径。 本页是索引：阶段句分别来自各原条目已核状态；数字与适应症以原条目为准。尚无依沃西联合 ADC 的公开随机疗效读出。 联合战略对照 康方生物 Summit BioNTech 百时美施贵宝 辉瑞 三生制药 荣昌生物 艾伯维 默沙东 礼新医药 科伦博泰 Crescent Biopharma 依沃西 pumitamig tivunatamig RC148 MK-2010 sac-TMT 多瘤种 IO2.0 ADC2.0 联合战略 双抗加ADC IO+ADC "
     },
     {
       "slug": "akeso-platforms",

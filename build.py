@@ -846,7 +846,7 @@ def gather_section_entries(section: dict, by_slug: dict):
                 if child_slug not in seen:
                     seen.add(child_slug)
                     all_entries.append(child)
-            children = sort_by_recency(children)
+            # 管线簇内保留 layout.json 的 slug 顺序（如四大授权对手置顶），不按最近更新重排。
             if children:
                 clusters.append((cluster.get("title", ""), children))
                 child_entries.extend(children)
@@ -903,7 +903,7 @@ BOARD_LIMITS = {
     "policy": 2,
 }
 # 图谱类条目不是品种，首页局面图不露出；完整列表仍在管线页。
-BOARD_SKIP = {"head-to-head-map"}
+BOARD_SKIP = {"head-to-head-map", "io-adc-combo-map"}
 BOARD_LINE_MAX = 72
 _SENT_SPLIT = re.compile(r"(?<=[。！？])")
 
@@ -1530,8 +1530,9 @@ def render_related(entry: dict, layout: dict, entries, prefix: str) -> str:
     blocks = []
     for kind, slugs in groups:
         lis = []
+        # 相关条目顺序与 layout / related_extra 一致，不按最近更新重排。
         children = [by_slug[s] for s in slugs if s in by_slug]
-        for child in sort_by_recency(children):
+        for child in children:
             slug = child["slug"]
             kicker = html.escape(child.get("kicker", ""))
             kicker_html = f'<span class="kicker">{kicker}</span>' if kicker else ""
