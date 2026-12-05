@@ -63,49 +63,89 @@ def load_layout():
     return load_json(path)
 
 
-def md_inline(text: str) -> str:
+_ENTRY_DAY_REF_RE = re.compile(r"见本条目\s*(\d{4}-\d{2}(?:-\d{2})?)\s*条")
+
+
+def timeline_date_anchors(entry: dict) -> dict:
+    """Map timeline date -> first event anchor id (same order as render_entry)."""
+    events = sorted(
+        entry.get("timeline") or [],
+        key=lambda item: date_key(item.get("date") or ""),
+        reverse=True,
+    )
+    out = {}
+    for i, ev in enumerate(events):
+        d = (ev.get("date") or "").strip()
+        if d and d not in out:
+            out[d] = event_anchor(d, i)
+    return out
+
+
+def linkify_same_entry_day_refs(text: str, anchors: dict) -> str:
+    """Turn「见本条目 YYYY-MM-DD 条」into markdown links to #ev-… when the date exists."""
+    if not text or not anchors:
+        return text or ""
+
+    def repl(m):
+        eid = anchors.get(m.group(1))
+        if not eid:
+            return m.group(0)
+        return f"[{m.group(0)}](#{eid})"
+
+    return _ENTRY_DAY_REF_RE.sub(repl, text)
+
+
+def md_inline(text: str, entry_anchors: dict | None = None) -> str:
     if not text:
         return ""
+    if entry_anchors:
+        text = linkify_same_entry_day_refs(text, entry_anchors)
     s = html.escape(text)
 
     def repl_link(m):
-        return f'<a href="{m.group(2)}" rel="noopener noreferrer">{m.group(1)}</a>'
+        href = html.unescape(m.group(2))
+        label = m.group(1)
+        if href.startswith("#"):
+            return f'<a href="{html.escape(href, quote=True)}">{label}</a>'
+        return f'<a href="{html.escape(href, quote=True)}" rel="noopener noreferrer">{label}</a>'
 
-    s = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", repl_link, s)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|#[-A-Za-z0-9]+)\)", repl_link, s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = s.replace("\n", "<br>")
     return s
 
 
-def md_blocks(text: str) -> str:
+def md_blocks(text: str, entry_anchors: dict | None = None) -> str:
     if not text:
         return ""
     parts = [p.strip() for p in text.split("\n\n") if p.strip()]
-    return "".join(f"<p>{md_inline(p)}</p>" for p in parts)
+    return "".join(f"<p>{md_inline(p, entry_anchors=entry_anchors)}</p>" for p in parts)
 
 
-def md_inline_ctx(text: str) -> str:
-    """Inline markdown for clinical_context: allows relative in-site links."""
+def md_inline_ctx(text: str, entry_anchors: dict | None = None) -> str:
+    """Inline markdown for clinical_context: allows relative in-site links and same-entry day refs."""
     if not text:
         return ""
+    if entry_anchors:
+        text = linkify_same_entry_day_refs(text, entry_anchors)
     s = html.escape(text)
 
     def repl_link(m):
         href = html.unescape(m.group(2))
         return f'<a href="{html.escape(href, quote=True)}">{m.group(1)}</a>'
 
-    s = re.sub(r"\[([^\]]+)\]\(((?:https?://|\.\./)[^)\s]+)\)", repl_link, s)
+    s = re.sub(r"\[([^\]]+)\]\(((?:https?://|\.\./|#)[^)\s]+)\)", repl_link, s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = s.replace("\n", "<br>")
     return s
 
 
-def render_clinical_context(entry: dict) -> str:
+def render_clinical_context(entry: dict, entry_anchors: dict | None = None) -> str:
     text = (entry.get("clinical_context") or "").strip()
     if not text:
         return ""
     parts = [p.strip() for p in text.split("\n\n") if p.strip()]
-    body = "".join(f"<p>{md_inline_ctx(p)}</p>" for p in parts)
+    body = "".join(f"<p>{md_inline_ctx(p, entry_anchors=entry_anchors)}</p>" for p in parts)
     return f"""<section class="clinical-context" aria-labelledby="clinical-context-h" id="clinical-context">
   <h2 id="clinical-context-h">临床对照</h2>
   {body}
@@ -220,7 +260,7 @@ def split_corrections(text: str, year_hint: str = "") -> tuple:
     return _tidy_extracted_body(body), notes
 
 
-def render_corrections(notes) -> str:
+def render_corrections(notes, entry_anchors: dict | None = None) -> str:
     bits = []
     for n in notes:
         label = n.get("label") or "更正"
@@ -229,7 +269,7 @@ def render_corrections(notes) -> str:
         bits.append(
             '<aside class="correction">'
             f'<p class="correction-label">{html.escape(label)}</p>'
-            f'<p>{md_inline(n.get("text") or "")}</p>'
+            f'<p>{md_inline(n.get("text") or "", entry_anchors=entry_anchors)}</p>'
             "</aside>"
         )
     return "".join(bits)
@@ -1146,6 +1186,11 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
         labels.append(badge(g))
 
     events = sorted(entry.get("timeline", []), key=lambda item: date_key(item["date"]), reverse=True)
+    entry_anchors = {}
+    for i, ev in enumerate(events):
+        d = (ev.get("date") or "").strip()
+        if d and d not in entry_anchors:
+            entry_anchors[d] = event_anchor(d, i)
     timeline_html = []
     toc_items = []
     for i, ev in enumerate(events):
@@ -1155,8 +1200,8 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
         timeline_html.append(f"""<li id="{html.escape(eid)}">
   <div class="t-date">{html.escape(fmt_date(ev['date']))} {grades}</div>
   <h2>{html.escape(ev['title'])}</h2>
-  {md_blocks(ev_body)}
-  {render_corrections(ev_notes)}
+  {md_blocks(ev_body, entry_anchors=entry_anchors)}
+  {render_corrections(ev_notes, entry_anchors=entry_anchors)}
   {render_table(ev.get('table'))}
   {render_sources(ev.get('sources', []))}
 </li>""")
@@ -1168,7 +1213,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
     if impact.get("text"):
         impact_html = f"""<aside class="impact">
   <h2>对康方的影响</h2>
-  {md_blocks(impact['text'])}
+  {md_blocks(impact['text'], entry_anchors=entry_anchors)}
   <p class="attr">{html.escape(impact.get('attribution', '研究组判断'))}</p>
 </aside>"""
     status = entry.get("status", "")
@@ -1181,20 +1226,20 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
         status_parts = [p.strip() for p in status_parts if p.strip()]
         if len(status_parts) > 1:
             status_paras = "".join(
-                f'<p class="status-text">{md_inline(p)}</p>' for p in status_parts
+                f'<p class="status-text">{md_inline(p, entry_anchors=entry_anchors)}</p>' for p in status_parts
             )
         else:
-            status_paras = f'<p class="status-text">{md_inline(status_body)}</p>'
+            status_paras = f'<p class="status-text">{md_inline(status_body, entry_anchors=entry_anchors)}</p>'
         status_html = f"""<section class="status-box" aria-labelledby="status-heading">
   <h2 id="status-heading" class="status-label">当前状态</h2>
   {status_paras}
-  {render_corrections(status_notes)}
+  {render_corrections(status_notes, entry_anchors=entry_anchors)}
 </section>"""
     related_html = render_related(entry, layout or {}, entries or [], "../")
     summary_body, summary_notes = split_corrections(
         entry.get("summary", ""), str(entry.get("updated") or "")[:4]
     )
-    verified_html = render_verified_numbers(entry)
+    verified_html = render_verified_numbers(entry, entry_anchors=entry_anchors)
     toc_jumps = []
     if verified_html:
         toc_jumps.append(
@@ -1228,13 +1273,13 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
   <header class="entry-header">
     <p class="kicker">{html.escape(entry.get('kicker', '临床条目'))}</p>
     <h1>{html.escape(entry['title'])}</h1>
-    <p class="lede muted">{md_inline(entry.get('subtitle', ''))}</p>
+    <p class="lede muted">{md_inline(entry.get('subtitle', ''), entry_anchors=entry_anchors)}</p>
     <div class="card-foot">{companies}{drugs}{inds}{''.join(labels)}</div>
   </header>
   {verified_html}
   {status_html}
-{up_block}  <section class="summary">{md_blocks(summary_body)}{render_corrections(summary_notes)}</section>
-  {render_clinical_context(entry)}
+{up_block}  <section class="summary">{md_blocks(summary_body, entry_anchors=entry_anchors)}{render_corrections(summary_notes, entry_anchors=entry_anchors)}</section>
+  {render_clinical_context(entry, entry_anchors=entry_anchors)}
   {toc_html}
   <ol class="timeline" id="timeline">
 {''.join(timeline_html)}
@@ -1620,7 +1665,7 @@ def daily_adjacent_nav(day: dict, dailies) -> str:
     )
 
 
-def render_verified_scan(body: str) -> str:
+def render_verified_scan(body: str, entry_anchors: dict | None = None) -> str:
     """Display-only: split verified body into sentence blocks without changing wording."""
     text = (body or "").strip()
     if not text:
@@ -1633,10 +1678,10 @@ def render_verified_scan(body: str) -> str:
             parts = [para]
         rejoined = "".join(parts)
         if rejoined != para:
-            blocks.append(f"<p>{md_inline(para)}</p>")
+            blocks.append(f"<p>{md_inline(para, entry_anchors=entry_anchors)}</p>")
             continue
         for p in parts:
-            html_line = md_inline(p)
+            html_line = md_inline(p, entry_anchors=entry_anchors)
             html_line = re.sub(
                 r"(?<![\w.])(\d+(?:\.\d+)?%?)(?!\d)",
                 r'<span class="num">\1</span>',
@@ -1646,7 +1691,7 @@ def render_verified_scan(body: str) -> str:
     return "".join(blocks)
 
 
-def render_verified_numbers(entry: dict) -> str:
+def render_verified_numbers(entry: dict, entry_anchors: dict | None = None) -> str:
     block = entry.get("verified_numbers") or {}
     title = (block.get("title") or "").strip()
     body = (block.get("body") or "").strip()
@@ -1655,7 +1700,7 @@ def render_verified_numbers(entry: dict) -> str:
     heading = html.escape(title or "已核数字")
     return f"""<section class="verified-numbers" aria-labelledby="verified-numbers-h">
   <h2 id="verified-numbers-h">{heading}</h2>
-  <div class="verified-body">{render_verified_scan(body)}</div>
+  <div class="verified-body">{render_verified_scan(body, entry_anchors=entry_anchors)}</div>
 </section>"""
 
 
