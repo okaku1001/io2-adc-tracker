@@ -382,7 +382,7 @@ def badge(label: str) -> str:
 
 
 def chips(items):
-    return "".join(f'<span class="chip">{html.escape(x)}</span>' for x in items)
+    return "".join(f'<span class="chip">{lock_tokens(x)}</span>' for x in items)
 
 
 def rel_to(prefix: str, target: str) -> str:
@@ -580,7 +580,7 @@ def page(title: str, prefix: str, current: str, site: dict, body: str, extra_hea
 def render_table(table: dict) -> str:
     if not table:
         return ""
-    heads = "".join(f"<th>{html.escape(h)}</th>" for h in table.get("headers", []))
+    heads = "".join(f"<th>{lock_tokens(h)}</th>" for h in table.get("headers", []))
     rows = []
     for row in table.get("rows", []):
         rows.append("<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in row) + "</tr>")
@@ -738,7 +738,7 @@ def entry_status_line(entry: dict) -> str:
 
 def render_guide_row(entry: dict, prefix: str, compact: bool, extra_class: str = "") -> str:
     sub = "" if compact else entry_status_line(entry)
-    sub_html = f'<p class="catalog-sub">{html.escape(sub)}</p>' if sub else ""
+    sub_html = f'<p class="catalog-sub">{prose_html(sub)}</p>' if sub else ""
     cls = f"catalog-row{(' ' + extra_class) if extra_class else ''}"
     return f"""<a class="{cls}" href="{html.escape(entry_url(entry['slug'], prefix))}">
     <p class="kicker">{html.escape(entry.get('kicker', ''))}</p>
@@ -1038,6 +1038,53 @@ def typographic_html(text: str) -> str:
     return emphasize_clinical_numbers(locked)
 
 
+def prose_html(text: str) -> str:
+    """Reader-facing plain prose: clinical atoms + answer weight. Replaces bare html.escape."""
+    return emphasize_clinical_numbers(lock_tokens(text or ""))
+
+
+def lock_html_text_nodes(fragment: str) -> str:
+    """Apply prose_html to text nodes inside an HTML fragment; leave tags intact."""
+    if not fragment:
+        return ""
+    # Strip prior clin-atom / num wrappers so rebuild reapplies latest lock rules.
+    fragment = re.sub(
+        r'</?span\b[^>]*\b(?:clin-atom|num|nw)\b[^>]*>',
+        "",
+        fragment,
+    )
+    out = []
+    for m in re.finditer(r"(<[^>]+>)|([^<]+)", fragment):
+        tag, plain = m.group(1), m.group(2)
+        if tag:
+            out.append(tag)
+            continue
+        if not plain or not plain.strip():
+            out.append(plain)
+            continue
+        out.append(prose_html(html.unescape(plain)))
+    return "".join(out)
+
+
+def polish_static_hub_pages() -> int:
+    """Disease hubs are hand-written HTML; lock clinical atoms in <main> prose only."""
+    folder = OUT / "diseases"
+    if not folder.exists():
+        return 0
+    n = 0
+    for path in sorted(folder.glob("*.html")):
+        raw = path.read_text(encoding="utf-8")
+        m = re.search(r"(<main\b[^>]*>)(.*?)(</main>)", raw, re.S | re.I)
+        if not m:
+            continue
+        polished = lock_html_text_nodes(m.group(2))
+        if polished == m.group(2):
+            continue
+        path.write_text(raw[: m.start(2)] + polished + raw[m.end(2) :], encoding="utf-8")
+        n += 1
+    return n
+
+
 _SENSE_RULES = (
     ("safety", re.compile(r"TRAE|安全性|不良事件|停用|死亡|贫血|QoL|生活质量")),
     (
@@ -1150,7 +1197,7 @@ def situation_rows(slugs, by_slug, prefix: str) -> str:
             continue
         status = entry_board_line(entry)
         status_html = (
-            f'<span class="board-status">{html.escape(status)}</span>' if status else ""
+            f'<span class="board-status">{prose_html(status)}</span>' if status else ""
         )
         rows.append(
             "<li>"
@@ -1240,7 +1287,7 @@ def render_section_lookups(section: dict, prefix: str) -> str:
             f'<div class="guide-lookup"{attr_id}>'
             f'<p class="kicker">{html.escape(kicker)}</p>'
             f'<p class="guide-mod-name">{html.escape(title)}</p>'
-            f'<p class="guide-status">{html.escape(body)}</p>'
+            f'<p class="guide-status">{prose_html(body)}</p>'
             f"{src}"
             "</div>"
         )
@@ -1295,9 +1342,9 @@ def render_hub_details(hub: dict, prefix: str) -> str:
                 f"</div>"
             )
     status = entry_status_line(entry)
-    status_html = f'<p class="guide-status">{html.escape(status)}</p>' if status else ""
+    status_html = f'<p class="guide-status">{prose_html(status)}</p>' if status else ""
     raw_status = (entry.get("status") or "").strip()
-    if raw_status and ( _ENTRY_DAY_REF_RE.search(raw_status) or len(raw_status) > 160 ):
+    if raw_status:
         anchors = timeline_date_anchors(entry)
         body = render_sentence_paras(
             raw_status,
@@ -1596,7 +1643,7 @@ def entries_index(entries, site, layout=None):
         search = entry_search_text(e)
         updated = e.get("updated") or site.get("source_as_of", "2026-11-10")
         sub = e.get("subtitle") or ""
-        sub_html = f'<p class="entry-sub">{html.escape(sub)}</p>' if sub else ""
+        sub_html = f'<p class="entry-sub">{prose_html(sub)}</p>' if sub else ""
         cards.append(
             f"""<a class="entry-row" data-entry-card href="{html.escape(e['slug'])}.html"
               data-group="{html.escape(e.get('group', ''))}"
@@ -1689,9 +1736,9 @@ def daily_page(day, entries_by_slug, site, layout=None, dailies=None):
             title = it.get("headline") or (entries_by_slug.get(it.get("entry"), {}) or {}).get("title", "")
             grades = "".join(badge(g) for g in it.get("grades", []))
             if href:
-                link = f'<a href="{html.escape(href)}">{html.escape(title)}</a>'
+                link = f'<a href="{html.escape(href)}">{lock_tokens(title)}</a>'
             else:
-                link = html.escape(title)
+                link = lock_tokens(title)
             articles.append(
                 f'<article class="day-item" data-feed-item data-group="{html.escape(item_group(it, entries_by_slug))}">'
                 f"<h2>{link}</h2>"
@@ -1709,7 +1756,7 @@ def daily_page(day, entries_by_slug, site, layout=None, dailies=None):
         href = item_href(it, date, "../")
         title = it.get("headline") or ""
         grades = "".join(badge(g) for g in it.get("grades", []))
-        link = f'<a href="{html.escape(href)}">{html.escape(title)}</a>' if href else html.escape(title)
+        link = f'<a href="{html.escape(href)}">{lock_tokens(title)}</a>' if href else lock_tokens(title)
         sections.append(
             f'<article class="day-item" data-feed-item data-group="{html.escape(group)}">'
             f"<h2>{link}</h2>"
@@ -1815,7 +1862,7 @@ def render_upcoming_track(
         bits = []
         for u in items:
             cls = ' class="is-passed"' if passed else ""
-            title = html.escape(u.get("title", ""))
+            title = prose_html(u.get("title", ""))
             slug = u.get("slug")
             if slug:
                 title_html = f'<a class="rail-title" href="{html.escape(entry_url(slug, prefix))}">{title}</a>'
@@ -1827,7 +1874,7 @@ def render_upcoming_track(
                 when = iso or when
             bits.append(
                 f"""<li{cls}>
-  <p class="when">{html.escape(when)}</p>
+  <p class="when">{prose_html(when)}</p>
   {title_html}
 </li>"""
             )
@@ -1883,8 +1930,8 @@ def render_entry_upcoming(entry: dict, site: dict) -> str:
     for u in items:
         bits.append(
             f"""<li>
-  <p class="when">{html.escape(u.get('when', ''))}</p>
-  <p class="rail-title">{html.escape(u.get('title', ''))}</p>
+  <p class="when">{prose_html(u.get('when', ''))}</p>
+  <p class="rail-title">{prose_html(u.get('title', ''))}</p>
 </li>"""
         )
     return f"""<aside class="entry-upcoming" aria-labelledby="entry-upcoming-h">
@@ -2087,7 +2134,7 @@ def pipeline_page(entries, site, layout=None):
     layout = layout or {}
     title = layout.get("page_title") or "管线与竞争"
     intro = (layout.get("intro") or "").strip()
-    intro_html = f'<p class="lede">{html.escape(intro)}</p>' if intro else ""
+    intro_html = f'<p class="lede">{prose_html(intro)}</p>' if intro else ""
     tools = """<div class="pipeline-tools">
   <div class="search-box pipeline-search">
     <input id="pipeline-search" type="search" placeholder="搜索药名、试验名、适应症或公司" aria-label="搜索药名、试验名、适应症或公司" autocomplete="off">
@@ -2146,6 +2193,13 @@ def about_page(site):
 </div>
 </div>
 """
+    body = re.sub(
+        r'(<div class="read about-body">)(.*?)(</div>)',
+        lambda m: m.group(1) + lock_html_text_nodes(m.group(2)) + m.group(3),
+        body,
+        count=1,
+        flags=re.S,
+    )
     return page("关于", "", "about", site, body, body_class="page-about")
 
 
@@ -2313,7 +2367,8 @@ def main():
     sm.append("</urlset>")
     write(OUT / "sitemap.xml", "\n".join(sm) + "\n")
 
-    print(f"built {len(entries)} entries, {len(dailies)} daily pages")
+    disease_n = polish_static_hub_pages()
+    print(f"built {len(entries)} entries, {len(dailies)} daily pages, polished {disease_n} disease pages")
 
 
 if __name__ == "__main__":
