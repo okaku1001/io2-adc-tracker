@@ -2539,6 +2539,7 @@ body.briefing-js .briefing-overview-panel {
     max-width: none;
     width: 100%;
     grid-template-columns: minmax(0, 1fr) minmax(15rem, 17.5rem);
+    grid-template-areas: "news track";
     column-gap: 2.35rem;
     align-items: start;
   }
@@ -2546,7 +2547,7 @@ body.briefing-js .briefing-overview-panel {
     margin-top: 0;
   }
   .page-home .briefing-news {
-    grid-column: 1;
+    grid-area: news;
     min-width: 0;
   }
   .page-home .lead-title,
@@ -2554,8 +2555,7 @@ body.briefing-js .briefing-overview-panel {
     max-width: 40rem;
   }
   .page-home .upcoming-track {
-    grid-column: 2;
-    grid-row: 1;
+    grid-area: track;
     margin-top: 0;
     padding-top: 0.1rem;
     box-shadow: none;
