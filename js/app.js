@@ -805,7 +805,7 @@
   const render = function () {
     const q = input.value.trim();
     if (!q) {
-      results.innerHTML = '<p class="site-search-hint">输入药名、试验名、适应症或公司</p>';
+      results.innerHTML = '';
       return;
     }
     if (!index) {

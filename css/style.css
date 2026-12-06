@@ -3862,3 +3862,260 @@ a.day-ref {
   outline: 2px solid color-mix(in srgb, var(--accent) 65%, transparent);
   outline-offset: 2px;
 }
+
+
+/* ========== Liquid glass chrome (2026-12-06) ========== */
+/* Method from LiquidGlass docs: glass on controls, plain panels.
+   CSS approximation only — milky fill, lip highlight, soft depth.
+   No WebGL refraction. Long reading surfaces stay paper. */
+
+:root {
+  --glass-blur: saturate(1.4) blur(20px);
+  --glass-blur-tight: saturate(1.3) blur(14px);
+  --glass-fill: color-mix(in srgb, var(--bg-elev) 62%, transparent);
+  --glass-fill-strong: color-mix(in srgb, var(--bg-elev) 86%, transparent);
+  --glass-fill-header: color-mix(in srgb, var(--bg) 82%, transparent);
+  --glass-fill-header-scroll: color-mix(in srgb, var(--bg) 95%, transparent);
+  --glass-lip: color-mix(in srgb, #fff 72%, transparent);
+  --glass-lip-soft: color-mix(in srgb, #fff 42%, transparent);
+  --glass-edge: color-mix(in srgb, var(--line) 72%, transparent);
+  --glass-depth: color-mix(in srgb, var(--ink) 7%, transparent);
+  --glass-shadow: 0 10px 28px -18px color-mix(in srgb, var(--ink) 34%, transparent);
+  --glass-shadow-tight: 0 6px 16px -10px color-mix(in srgb, var(--ink) 26%, transparent);
+}
+
+[data-theme="dark"] {
+  --glass-fill: color-mix(in srgb, var(--bg-elev) 48%, transparent);
+  --glass-fill-strong: color-mix(in srgb, var(--bg-elev) 72%, transparent);
+  --glass-fill-header: color-mix(in srgb, var(--bg) 72%, transparent);
+  --glass-fill-header-scroll: color-mix(in srgb, var(--bg) 92%, transparent);
+  --glass-lip: color-mix(in srgb, #fff 22%, transparent);
+  --glass-lip-soft: color-mix(in srgb, #fff 12%, transparent);
+  --glass-edge: color-mix(in srgb, var(--line) 80%, #fff 8%);
+  --glass-depth: color-mix(in srgb, #000 35%, transparent);
+  --glass-shadow: 0 12px 32px -16px color-mix(in srgb, #000 72%, transparent);
+  --glass-shadow-tight: 0 8px 18px -10px color-mix(in srgb, #000 60%, transparent);
+}
+
+/* Header: milky glass bar; scrolled locks opacity so body text cannot read through */
+.site-header {
+  background: var(--glass-fill-header);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--glass-edge);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 var(--glass-depth),
+    0 8px 24px -20px color-mix(in srgb, var(--ink) 22%, transparent);
+}
+@media (min-width: 881px) {
+  .site-header {
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    -webkit-backdrop-filter: saturate(1.25) blur(18px);
+    backdrop-filter: saturate(1.25) blur(18px);
+  }
+}
+.site-header.is-scrolled {
+  background: var(--glass-fill-header-scroll);
+  border-bottom-color: color-mix(in srgb, var(--line) 88%, var(--accent) 8%);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 var(--glass-depth),
+    0 12px 30px -18px color-mix(in srgb, var(--ink) 30%, transparent);
+}
+[data-theme="dark"] .site-header {
+  background: var(--glass-fill-header);
+  border-bottom-color: var(--glass-edge);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 color-mix(in srgb, #000 45%, transparent),
+    0 10px 28px -16px color-mix(in srgb, #000 65%, transparent);
+}
+[data-theme="dark"] .site-header.is-scrolled {
+  background: var(--glass-fill-header-scroll);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 color-mix(in srgb, #000 50%, transparent),
+    0 14px 32px -14px color-mix(in srgb, #000 78%, transparent);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header,
+  .site-header.is-scrolled {
+    background: color-mix(in srgb, var(--bg) 96%, transparent);
+  }
+}
+
+/* Keep chrome text sharp over blur */
+.site-header .brand-title,
+.site-header .nav a,
+.site-header .icon-btn {
+  text-shadow: 0 0 10px color-mix(in srgb, var(--bg) 55%, transparent);
+  color: var(--ink);
+}
+[data-theme="dark"] .site-header .brand-title,
+[data-theme="dark"] .site-header .nav a,
+[data-theme="dark"] .site-header .icon-btn {
+  text-shadow: 0 0 12px color-mix(in srgb, var(--bg) 70%, transparent);
+  color: var(--ink);
+}
+
+/* Spacing so glass capsules do not melt together (~8px+) */
+.nav {
+  gap: 0.55rem;
+}
+.nav-links {
+  gap: 0.4rem;
+}
+
+/* Nav current = lens capsule; hover = quiet glass fill */
+.site-header .nav-links a {
+  background: transparent;
+  border: 1px solid transparent;
+  transition:
+    background-color 160ms var(--ease),
+    border-color 160ms var(--ease),
+    box-shadow 160ms var(--ease),
+    transform 160ms var(--ease),
+    color 160ms var(--ease);
+}
+.site-header .nav-links a:hover {
+  background: var(--glass-fill);
+  border-color: var(--glass-edge);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip-soft),
+    var(--glass-shadow-tight);
+  color: var(--ink);
+}
+.site-header .nav-links a[aria-current="page"] {
+  background: var(--glass-fill-strong);
+  border-color: var(--glass-edge);
+  -webkit-backdrop-filter: var(--glass-blur-tight);
+  backdrop-filter: var(--glass-blur-tight);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 var(--glass-depth),
+    var(--glass-shadow-tight);
+  color: var(--ink);
+  font-weight: 650;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .site-header .nav-links a:hover {
+    transform: scale(1.03);
+  }
+  .site-header .nav-links a:active {
+    transform: scale(0.99);
+  }
+}
+
+/* Icon buttons (search / theme / menu): glass capsules */
+.site-header .icon-btn {
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-edge);
+  -webkit-backdrop-filter: var(--glass-blur-tight);
+  backdrop-filter: var(--glass-blur-tight);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 var(--glass-depth),
+    var(--glass-shadow-tight);
+  color: var(--ink);
+}
+.site-header .icon-btn:hover {
+  background: var(--glass-fill-strong);
+  color: var(--accent);
+}
+.site-header .site-search.is-open .site-search-toggle {
+  background: var(--glass-fill-strong);
+  color: var(--accent);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 var(--glass-depth),
+    0 0 0 1px color-mix(in srgb, var(--accent) 22%, transparent),
+    var(--glass-shadow-tight);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .site-header .icon-btn:hover {
+    transform: scale(1.045);
+  }
+  .site-header .icon-btn:active {
+    transform: scale(0.97);
+  }
+}
+
+/* Search panel: one milky glass surface; sharp type on top */
+.site-search-panel {
+  background: var(--glass-fill-strong);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-edge);
+  border-radius: 1.05rem;
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 1px 0 0 var(--glass-lip-soft),
+    inset 0 -1px 0 var(--glass-depth),
+    0 18px 40px -22px color-mix(in srgb, var(--ink) 42%, transparent);
+  padding: 0.7rem 0.75rem 0.75rem;
+}
+[data-theme="dark"] .site-search-panel {
+  background: color-mix(in srgb, var(--bg-elev) 78%, transparent);
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    inset 0 -1px 0 color-mix(in srgb, #000 40%, transparent),
+    0 20px 44px -18px color-mix(in srgb, #000 75%, transparent);
+}
+.site-search-input {
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+  border: 1px solid var(--glass-edge);
+  box-shadow: inset 0 1px 0 var(--glass-lip-soft);
+  color: var(--ink);
+}
+.site-search-input::placeholder {
+  color: var(--ink-soft);
+  opacity: 0.9;
+}
+.site-search-input:focus {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  background: color-mix(in srgb, var(--bg-elev) 88%, transparent);
+  outline: none;
+  box-shadow:
+    inset 0 1px 0 var(--glass-lip),
+    0 0 0 2px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.site-search-hint,
+.site-search-empty {
+  /* quiet helper under the field — not a second fake input */
+  margin: 0.45rem 0.15rem 0.05rem;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.nav .site-search-list a,
+.site-search-list a {
+  border-radius: 0.65rem;
+  color: var(--ink);
+}
+.nav .site-search-list a:hover,
+.site-search-list a:hover {
+  background: color-mix(in srgb, var(--chip) 55%, transparent);
+}
+
+/* Mobile open nav sheet: keep readable; light glass wash only on chrome row already covered */
+@media (max-width: 880px) {
+  .nav.is-open .nav-links {
+    background: color-mix(in srgb, var(--bg-elev) 92%, transparent);
+    -webkit-backdrop-filter: saturate(1.2) blur(16px);
+    backdrop-filter: saturate(1.2) blur(16px);
+    border: 1px solid var(--glass-edge);
+    border-radius: 1rem;
+    box-shadow:
+      inset 0 1px 0 var(--glass-lip),
+      0 18px 40px -24px color-mix(in srgb, var(--ink) 40%, transparent);
+    padding: 0.45rem;
+    gap: 0.35rem;
+  }
+  .nav.is-open .nav-links a {
+    border-radius: 0.75rem;
+  }
+}
+
+/* Explicit non-goals: do not glass the reading surfaces */
+/* .lead / .guide-mod / .card / chips stay paper — unchanged above */
