@@ -3682,3 +3682,183 @@ a.day-ref {
     letter-spacing: 0.08em;
   }
 }
+
+/* ========== Delight / interaction polish (2026-12-06) ========== */
+/* One main moment remains homepage lead「落纸」. Other motion is feedback only. */
+
+.site-header {
+  transition: box-shadow 220ms var(--ease), border-color 220ms var(--ease), background-color 220ms var(--ease);
+}
+.site-header.is-scrolled {
+  border-bottom-color: color-mix(in srgb, var(--line) 92%, var(--accent));
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, #fff 55%, transparent),
+    0 10px 28px -20px color-mix(in srgb, var(--ink) 28%, transparent);
+}
+[data-theme="dark"] .site-header.is-scrolled {
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, #fff 14%, transparent),
+    0 12px 30px -18px color-mix(in srgb, #000 70%, transparent);
+}
+
+/* Lead paper: keep settle as the only main moment; hover is quiet lift */
+@media (prefers-reduced-motion: no-preference) {
+  .page-home .lead {
+    animation: lead-settle 820ms var(--ease) both;
+    transition: transform 220ms var(--ease), box-shadow 220ms var(--ease);
+  }
+  .page-home .lead:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 1px 0 color-mix(in srgb, var(--ink) 5%, transparent),
+      0 16px 34px -22px color-mix(in srgb, var(--ink) 34%, transparent);
+  }
+  .page-home .lead:active {
+    transform: translateY(0);
+  }
+  .page-home .lead-date::after {
+    animation: lead-date-mark 680ms var(--ease) 240ms both;
+  }
+}
+@keyframes lead-settle {
+  from {
+    opacity: 0;
+    transform: translateY(0.72rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Pipeline directory: tactile open marker (+ rotates toward ×) */
+.guide-mod > .guide-mod-head::after {
+  content: "+";
+  font-weight: 500;
+  line-height: 1;
+  transform: translateY(-50%);
+  transition: transform 180ms var(--ease), color 180ms var(--ease);
+}
+.guide-mod[open] > .guide-mod-head::after {
+  content: "+";
+  transform: translateY(-50%) rotate(45deg);
+  color: var(--accent);
+}
+.guide-mod > .guide-mod-head {
+  transition: background-color 160ms var(--ease);
+}
+.guide-mod > .guide-mod-head:hover {
+  background: color-mix(in srgb, var(--bg-elev) 70%, transparent);
+}
+.guide-mod > .guide-mod-head:active {
+  background: color-mix(in srgb, var(--chip) 55%, transparent);
+}
+/* Open accent via inset mark — no padding jump */
+.guide-mod.is-section[open] > .guide-mod-head {
+  box-shadow: inset 3px 0 0 color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.guide-mod.is-hub[open] > .guide-mod-head {
+  box-shadow: inset 3px 0 0 color-mix(in srgb, var(--accent) 42%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .guide-mod[open] > .guide-mod-body {
+    animation: guide-mod-in 200ms var(--ease);
+  }
+}
+@keyframes guide-mod-in {
+  from { opacity: 0; transform: translateY(-0.35rem); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Deep-link attention: brief inset mark, not a celebration */
+@media (prefers-reduced-motion: no-preference) {
+  .guide-mod.is-hash-target > .guide-mod-head,
+  .guide-lookup.is-hash-target {
+    animation: hash-focus 1100ms var(--ease);
+  }
+}
+@keyframes hash-focus {
+  0% {
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+  100% {
+    background: transparent;
+    box-shadow: inset 3px 0 0 transparent;
+  }
+}
+
+.catalog-row {
+  transition: background-color 150ms var(--ease), transform 150ms var(--ease);
+}
+.catalog-row:hover {
+  background: color-mix(in srgb, var(--bg-elev) 80%, transparent);
+}
+.catalog-row:active {
+  transform: translateY(1px);
+}
+
+/* Site search panel: fade/slide in when opened (JS toggles hidden after leave) */
+.site-search-panel {
+  transform-origin: top right;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .site-search:not(.is-open) .site-search-panel:not([hidden]) {
+    opacity: 0;
+    transform: translateY(-0.35rem) scale(0.985);
+  }
+  .site-search.is-open .site-search-panel {
+    opacity: 1;
+    transform: none;
+    transition: opacity 160ms var(--ease), transform 160ms var(--ease);
+  }
+}
+
+.guide-modules.is-filtering .guide-mod.is-search-hit > .guide-mod-head {
+  box-shadow: inset 3px 0 0 color-mix(in srgb, var(--accent) 70%, transparent);
+}
+
+/* Entry related list: quieter hover lift for scanability */
+.related-list a {
+  transition: background-color 150ms var(--ease), color 150ms var(--ease);
+}
+.related-list a:hover {
+  background: color-mix(in srgb, var(--bg-elev) 85%, transparent);
+}
+
+@media (max-width: 599px) {
+  .page-home .lead {
+    padding: 0.95rem 0.9rem 1.05rem;
+  }
+}
+
+/* Filter / card: quieter press feedback without layout thrash */
+.filter-btn {
+  transition: background-color 140ms var(--ease), border-color 140ms var(--ease), color 140ms var(--ease);
+}
+.card {
+  transition: border-color 160ms var(--ease), box-shadow 160ms var(--ease);
+}
+.icon-btn,
+.site-search-toggle,
+.nav-toggle {
+  transition: background-color 140ms var(--ease), color 140ms var(--ease), transform 140ms var(--ease);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .icon-btn:active,
+  .site-search-toggle:active,
+  .nav-toggle:active {
+    transform: scale(0.96);
+  }
+}
+
+/* Focus ring: readable without jumping layout */
+.guide-mod-head:focus-visible,
+.catalog-row:focus-visible,
+.nav a:focus-visible,
+.site-search-input:focus-visible,
+.filter-btn:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--accent) 65%, transparent);
+  outline-offset: 2px;
+}
