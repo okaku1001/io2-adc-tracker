@@ -2028,10 +2028,40 @@
       "IIT",
       "注册性"
     ],
-    "updated": "2026-12-01",
+    "updated": "2026-12-08",
     "status": "截至本次写入，可核清单为 II 至 III 期 141 项（纳入 2026-11-24 首次发布的 NCT07955363）、注册性或 III 期 17 项。康方官网产品中心中英文页写依沃西已针对 40 多项适应症开展近 100 项临床研究，其中 17 项注册性/III 期，包括 7 项国际多中心注册性 III 期。这是官网产品介绍口径，不能改写已核的逐条清单，也不能与 2026 中报「联合疗法超过 60 项、覆盖超过 40 个适应症、17 项注册性 II/III、8 项头对头」直接划等号。 SABCS 2026 常规摘要 P4-10-04 为 Cedars-Sinai 单中心新辅助 II 期（NCT07017673）的中期病理数据，不是 HARMONi-BC1，也不改变上述清单计数。",
     "summary": "公司关于「注册性或 III 期、国际多中心、头对头」的数字，要按时间线读，不是把不同月份的说法当成互相否定的口径冲突。能看清的主干是：试验在增加，公司数字大体上随之走高；同一周里出现回落，或「超过 17」和「超过 18」并用时，才需要单独说明。「60 项」是康方中报「超过 60 项联合疗法临床试验」（全阶段），不是 II 至 III 期数。「80 项」或「87 项」对不上任何一种严格口径。",
     "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "ClinicalTrials.gov 首次发布 NCT07980687（I-TNT）：研究者发起的依沃西联合全程新辅助治疗用于 II 期或 III 期直肠癌 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-08 首次发布 NCT07980687（机构方案号 STUDY00029908；简称 I-TNT）；本站于 2026-12-09 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。这是研究者发起研究；Summit 是合作方，不是康方或 Summit 申办的公司试验。\n\n官方简题：Ivonescimab and Total Neoadjuvant Therapy for the Treatment of Stage II or III Rectal Cancer, I-TNT Trial。设计为单组、开放、干预性 II 期（PHASE2；SINGLE_GROUP；allocation NA；masking NONE）；状态尚未招募（NOT_YET_RECRUITING）。申办方为 OHSU Knight Cancer Institute（OTHER）。合作方：Oregon Health and Science University（OTHER）；Summit Therapeutics（INDUSTRY）。责任研究者：Hagen F Kennecke。\n\n人群为局部晚期直肠腺癌，AJCC v8 II 期或 III 期；入组要求 pMMR/MSS。流程：Part A 依沃西 + IMRT 放化疗（卡培他滨或氟尿嘧啶）；Part B 停治 4 周；Part C FOLFOX + 依沃西。登记正文未写依沃西剂量。\n\n主要终点为 Part C 依沃西联合 FOLFOX 后的完全临床缓解（cCR2），与历史率 42% 比较，单侧单样本二项检验，alpha 0.1。地点：OHSU Knight Cancer Institute, Portland, United States。\n\n首次提交 2026-11-30；首次发布 2026-12-08（ACTUAL）。开始日期 2026-12-16（ESTIMATED，估计开始，不是已开始）。估计主要完成日 2028-12-01（ESTIMATED）；计划入组 23 例（ESTIMATED）。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07980687（首次发布日 2026-12-08；2026-12-09 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07980687",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "ClinicalTrials.gov 首次发布 NCT07977580（UNION-HNSCC-04）：研究者发起的依沃西新辅助联合 AP 后适应性手术 vs 标准手术 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-07 首次发布 NCT07977580（机构方案号 UNION-HNSCC-004；简称 UNION-HNSCC-04）；本站于 2026-12-08 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论；也不是康方或 Summit 申办的公司试验。\n\n官方简题：Neoadjuvant AK112 Plus AP Followed by Adaptive Surgery vs Standard Surgery in PD-L1-positive HPV-negative LA-HNSCC: A Phase II RCT。设计为前瞻、随机、对照、开放、多中心、非劣效 II 期（PHASE2；RANDOMIZED；PARALLEL）；状态尚未招募（NOT_YET_RECRUITING）。参与者、医护和研究者开放；结局评估由盲态独立影像与中心病理解读（OUTCOMES_ASSESSOR）。申办方为华中科技大学同济医学院附属协和医院（登记页写作 Union Hospital, Tongji Medical College, Huazhong University of Science and Technology，OTHER）。记录中无合作方列表。这是研究者发起研究。\n\n人群为 PD-L1 CPS ≥ 1、局部晚期头颈鳞癌（口腔、口咽、下咽、喉）。口咽须 p16 阴性；口腔、下咽、喉不按 p16 限定。不要把全部部位笼统写成 HPV 阴性。\n\n全部入组者先接受 2 周期新辅助 AK112（ivonescimab）20 mg/kg + AP（白蛋白结合型紫杉醇 230 mg/m² + 顺铂 75 mg/m²），每 3 周一次。原发灶缩小 ≥ 50% 且无确认进展者按 1:1 随机至适应性手术或标准手术，随机后再接受第 3 周期；缩小 < 50% 者不随机，停止研究治疗，由研究者决定标准治疗，仅做安全与生存随访。\n\n主要终点为随机后 24 个月局部控制率（2y-LCR），盲态独立影像评估（RECIST v1.1）；非劣效界值 12.5%，单侧 95% CI。登记未列研究地点。\n\n首次提交 2026-11-15；首次发布 2026-12-07（ACTUAL）。开始日期 2026-11-30（ESTIMATED，估计开始，不是已开始）。估计主要完成日 2030-11-30（ESTIMATED，估计主要完成日不等于读出）；计划入组 92 例（ESTIMATED）。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07977580（首次发布日 2026-12-07；2026-12-08 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07977580",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-08-05",
         "title": "康方新闻：HARMONi-GU1 是第 16 项注册性或 III 期、第 6 项国际多中心",
@@ -4115,9 +4145,24 @@
       "GOG-3095"
     ],
     "updated": "2026-12-04",
-    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。",
+    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。另有科伦博泰申办的单臂 II 期 SKB264-II-22（NCT07977671）于 2026-12-07 首次发布：SKB264 联合 SKB118，用于局部晚期或转移性胆道癌，见本条目 2026-12-07 条。本登记页未写 CR-001。",
     "summary": "这是「用 ADC 替掉化疗、搭在 K药上」的路径，和依沃西代表的「换掉 K药本身」不是同一件事，但抢的是 ADC2.0 组合里的免疫骨架位置。科伦博泰还在中国进行 CR-001（SKB118）联合 sac-TMT 的多项 II 期，读出时点见 Crescent 条目，不在本页重复。",
     "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "ClinicalTrials.gov 首次发布 NCT07977671（SKB264-II-22）：SKB264 联合 SKB118 用于胆道癌的单臂 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-07 首次发布 NCT07977671（机构方案号 SKB264-II-22）；本站于 2026-12-08 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。\n\n官方简题：SKB264 in Combination With SKB118 for Biliary Tract Cancer。设计为单臂、开放 II 期（PHASE2；SINGLE_GROUP；allocation NA；masking NONE）；状态尚未招募（NOT_YET_RECRUITING）。申办方为四川科伦博泰生物医药股份有限公司（Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.，INDUSTRY）。记录中无合作方列表。\n\n干预原文：臂组描述为 SKB264 at 4 mg/kg combined with SKB118 at 10 mg/kg, 20 mg/kg；给药为静脉输注，每 28 天周期第 1、15 天。本登记页只写 SKB118，没有写出 CR-001。\n\n主要终点为安全性与耐受性（DLT；AE/SAE，CTCAE v6.0）和研究者评估客观缓解率（ORR，RECIST v1.1）。次要终点含疾病控制率（DCR）、缓解持续时间（DOR）、无进展生存期（PFS）、总生存期（OS）。\n\n登记列出研究地点：Zhongshan Hospital, Fudan University，Shanghai，China。首次提交 2026-11-26；首次发布 2026-12-07（ACTUAL）。开始日期 2027-01-31（ESTIMATED）。估计主要完成日 2027-12-31（ESTIMATED，估计主要完成日不等于读出）；计划入组 94 例（ESTIMATED）。无疗效数字。估计完成日不进「即将到来」。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07977671（首次发布日 2026-12-07；2026-12-08 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07977671",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-04",
         "title": "ClinicalTrials.gov 首次发布 NCT07974707（Gyn-QS）：研究者发起的 QL1706 联合 sac-TMT 单臂 II 期，用于复发或转移的罕见病理类型妇科肿瘤",
@@ -4448,10 +4493,25 @@
       "PS13-2",
       "NCT06786026"
     ],
-    "updated": "2026-12-04",
+    "updated": "2026-12-08",
     "status": "一线宫颈癌补充申请已于 2026-05 获 CDE 受理。NSCLC、鼻咽癌、局限期小细胞肺癌等 III 期进行中。SABCS 2026 常规摘要已于 2026-11-23 解禁：PS13-2（QUEEN-NATURE）臂 1 已有读出，见本条目 2026-11-23 条；P4-12-01 仍在入组，摘要没有疗效数字。齐鲁 2026-11-10 稿当时只预告了题目和场次，并写完整数据将于大会期间发布。ESMO Asia Congress 2026 官方摘要 486P 为局部晚期宫颈癌新辅助探索（ChiCTR2500105737）：16 例入组，13 例完成 3 个周期并手术，pCR 38.5%，ORR 100%；摘要写试验仍在入组和随访。另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。",
     "summary": "QL1706 是 MabPair 形式的 PD-1 加 CTLA-4 组合抗体，不是双抗分子，但在宫颈癌一线和二线与卡度尼利正面竞争。一线 III 期的总生存数字，第 3 期周报曾只见到二手报道并标为未核实；后来用齐鲁制药 2026-10-27 新闻（披露 ESMO 2026 口头报告）补上对照、中位值和风险比，属于核实升级，不是数字打架。",
     "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "ClinicalTrials.gov 首次发布 NCT07980128（CSIIT-Q137）：研究者发起的 QL1706 联合西达本胺、CAPEOX 与贝伐珠单抗一线治疗晚期结直肠癌",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-08 首次发布 NCT07980128（机构方案号 CSIIT-Q137）；本站于 2026-12-09 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。这是研究者发起研究。\n\n官方简题：QL1706 Plus Chidamide, CAPEOX, and Bevacizumab for Advanced Colorectal Cancer。同一登记里分期写法不一致，三种并列：phases 为 PHASE1；正式题写 Phase 2；概述写 phase Ib。设计为单中心、单臂、开放，3+3 剂量递增（SINGLE_GROUP；allocation NA；masking NONE）；状态为邀请入组（ENROLLING_BY_INVITATION）。申办方为 Cancer Hospital Chinese Academy of Medical Science, Shenzhen Center（OTHER）。\n\nQL1706 联合西达本胺、CAPEOX 和贝伐珠单抗，一线治疗不可切除局部晚期或复发/转移结直肠癌（MSS/pMMR）。剂量：西达本胺 10/15/20 mg，每周两次；贝伐珠单抗 7.5 mg/kg。QL1706 为固定剂量，登记未写数值。\n\n主要终点为不良事件。次要终点：ORR、PFS、OS、DCR。地点：Cancer Hospital Chinese Academy of Medical Sciences, Shenzhen, China。\n\n首次提交 2026-11-30；首次发布 2026-12-08（ACTUAL）。开始日期 2026-03-01（ACTUAL）。估计主要完成日 2027-03-01（ESTIMATED）；计划入组 12 例（ESTIMATED），概述另写 6 至 12 例。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07980128（首次发布日 2026-12-08；2026-12-09 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07980128",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-04",
         "title": "ClinicalTrials.gov 首次发布 NCT07974707（Gyn-QS）：研究者发起的 QL1706 联合 sac-TMT 单臂 II 期，用于复发或转移的罕见病理类型妇科肿瘤",
@@ -5047,9 +5107,24 @@
       "CR-003"
     ],
     "updated": "2026-11-13",
-    "status": "CR-001 全球 I/II 期 ASCEND 已完成剂量爬坡。公司称单药初步数据（含一线 NSCLC 最多 12 例的缓解率）计划于 2027 年一季度读出，化疗联用及与 sac-TMT 联用的初步数据计划于 2027 年年中读出。CR-002 的全球 I/II 期 APOLLO 已在 2026 年 11 月上旬完成首例患者给药，初步数据时点为 2027 年下半年。人体疗效数据尚未读出。",
+    "status": "CR-001 全球 I/II 期 ASCEND 已完成剂量爬坡。公司称单药初步数据（含一线 NSCLC 最多 12 例的缓解率）计划于 2027 年一季度读出，化疗联用及与 sac-TMT 联用的初步数据计划于 2027 年年中读出。CR-002 的全球 I/II 期 APOLLO 已在 2026 年 11 月上旬完成首例患者给药，初步数据时点为 2027 年下半年。人体疗效数据尚未读出。ClinicalTrials.gov 于 2026-12-07 首次发布 NCT07977671（SKB264-II-22）：SKB264 联合 SKB118 用于胆道癌的单臂 II 期；本登记页只写 SKB118，没有写出 CR-001。见本条目 2026-12-07 条。这不替代中国 CTR/CDE 原页核对。",
     "summary": "这是同一条「双抗做骨架再叠 ADC」路上的项目：CR-001 做免疫骨架，再与科伦博泰的 TROP2 ADC sac-TMT 等联用，并另有自家的 PD-L1 ADC CR-002。时间线以 2026-11-12 公司三季报新闻稿为主。",
     "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "ClinicalTrials.gov 首次发布 NCT07977671（SKB264-II-22）：SKB264 联合 SKB118 用于胆道癌的单臂 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-07 首次发布 NCT07977671（机构方案号 SKB264-II-22）；本站于 2026-12-08 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。\n\n官方简题：SKB264 in Combination With SKB118 for Biliary Tract Cancer。设计为单臂、开放 II 期（PHASE2；SINGLE_GROUP；allocation NA；masking NONE）；状态尚未招募（NOT_YET_RECRUITING）。申办方为四川科伦博泰生物医药股份有限公司（Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.，INDUSTRY）。记录中无合作方列表。\n\n干预原文：臂组描述为 SKB264 at 4 mg/kg combined with SKB118 at 10 mg/kg, 20 mg/kg；给药为静脉输注，每 28 天周期第 1、15 天。本登记页只写 SKB118，没有写出 CR-001。\n\n主要终点为安全性与耐受性（DLT；AE/SAE，CTCAE v6.0）和研究者评估客观缓解率（ORR，RECIST v1.1）。次要终点含疾病控制率（DCR）、缓解持续时间（DOR）、无进展生存期（PFS）、总生存期（OS）。\n\n登记列出研究地点：Zhongshan Hospital, Fudan University，Shanghai，China。首次提交 2026-11-26；首次发布 2026-12-07（ACTUAL）。开始日期 2027-01-31（ESTIMATED）。估计主要完成日 2027-12-31（ESTIMATED，估计主要完成日不等于读出）；计划入组 94 例（ESTIMATED）。无疗效数字。估计完成日不进「即将到来」。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07977671（首次发布日 2026-12-07；2026-12-08 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07977671",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-11-12",
         "title": "三季报：APOLLO 已给首例；CR-001 读出时点为 2027 年",

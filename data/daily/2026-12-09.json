@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "title": "ClinicalTrials.gov 首次发布两条：依沃西 I-TNT；QL1706 联合西达本胺、CAPEOX 与贝伐珠单抗一线结直肠癌",
+  "note": "两条均为 ClinicalTrials.gov 首次发布（首次发布日 2026-12-08，打开与核实日 2026-12-09）。不是疗效读出，也不是注册结论。",
+  "items": [
+    {
+      "entry": "ivonescimab-trials",
+      "headline": "ClinicalTrials.gov 首次发布 NCT07980687（I-TNT）：研究者发起的依沃西联合全程新辅助治疗用于 II 期或 III 期直肠癌 II 期",
+      "blurb": "登记库于 2026-12-08 首次上线，2026-12-09 打开核对。\n\nOHSU Knight Cancer Institute 申办（OTHER），研究者发起；合作方含 Summit Therapeutics（INDUSTRY），Summit 不是申办方；状态尚未招募；计划入组 23 例。\n\n人群为局部晚期直肠腺癌，AJCC v8 II 期或 III 期，要求 pMMR/MSS。\n\n开始日期 2026-12-16（ESTIMATED）；估计主要完成日 2028-12-01（ESTIMATED）。\n\n这不是疗效读出，也不是公司注册性试验。\n\n已并入依沃西试验清单原条目时间线。",
+      "grades": [
+        "一手"
+      ]
+    },
+    {
+      "entry": "ql1706",
+      "headline": "ClinicalTrials.gov 首次发布 NCT07980128（CSIIT-Q137）：研究者发起的 QL1706 联合西达本胺、CAPEOX 与贝伐珠单抗一线治疗晚期结直肠癌",
+      "blurb": "登记库于 2026-12-08 首次上线，2026-12-09 打开核对。\n\nCancer Hospital Chinese Academy of Medical Science, Shenzhen Center 申办（OTHER），研究者发起；邀请入组；计划入组 12 例。\n\n同一登记里分期写法不一致：phases 为 PHASE1；正式题写 Phase 2；概述写 phase Ib。\n\n开始日期 2026-03-01（ACTUAL）；估计主要完成日 2027-03-01（ESTIMATED）。\n\n这不是疗效读出，也不是注册结论。\n\n已并入 QL1706 原条目时间线。",
+      "grades": [
+        "一手"
+      ]
+    }
+  ]
+}

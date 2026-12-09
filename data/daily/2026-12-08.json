@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "title": "ClinicalTrials.gov 首次发布两条：依沃西 UNION-HNSCC-04；SKB264 联合 SKB118 胆道癌 II 期",
+  "note": "两条均为 ClinicalTrials.gov 首次发布（首次发布日 2026-12-07，打开与核实日 2026-12-08）。不是疗效读出，也不是注册结论。中间无 2026-12-07 日更页。",
+  "items": [
+    {
+      "entry": "ivonescimab-trials",
+      "headline": "ClinicalTrials.gov 首次发布 NCT07977580（UNION-HNSCC-04）：研究者发起的依沃西新辅助联合 AP 后适应性手术 vs 标准手术 II 期",
+      "blurb": "登记库于 2026-12-07 首次上线，2026-12-08 打开核对。\n\n华中科技大学同济医学院附属协和医院申办（OTHER），研究者发起，不是康方或 Summit 申办；状态尚未招募；计划入组 92 例。\n\n人群为 PD-L1 CPS ≥ 1 的局部晚期头颈鳞癌；口咽须 p16 阴性，口腔/下咽/喉不按 p16 限定。\n\n开始日期 2026-11-30（ESTIMATED）；估计主要完成日 2030-11-30（ESTIMATED），该日期不等于读出。\n\n这不是疗效读出，也不是公司注册性试验。\n\n已并入依沃西试验清单原条目时间线。",
+      "grades": [
+        "一手"
+      ]
+    },
+    {
+      "entry": "sac-tmt",
+      "headline": "ClinicalTrials.gov 首次发布 NCT07977671（SKB264-II-22）：SKB264 联合 SKB118 用于胆道癌的单臂 II 期",
+      "blurb": "登记库于 2026-12-07 首次上线，2026-12-08 打开核对。\n\n科伦博泰申办（INDUSTRY）；单臂开放 II 期；状态尚未招募；计划入组 94 例。\n\n干预原文：SKB264 at 4 mg/kg combined with SKB118 at 10 mg/kg, 20 mg/kg；静脉输注，每 28 天周期第 1、15 天。本登记页未写 CR-001。\n\n开始日期 2027-01-31（ESTIMATED）；估计主要完成日 2027-12-31（ESTIMATED），该日期不等于读出。\n\n这不是疗效读出，也不是注册结论。\n\n已并入 sac-TMT 与 Crescent CR-001（SKB118）原条目时间线。",
+      "grades": [
+        "一手"
+      ]
+    }
+  ]
+}
