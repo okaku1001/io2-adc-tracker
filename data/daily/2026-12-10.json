@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "title": "SABCS 2026 GS1-8（OptiTROP-Breast03）官方摘要正文解禁；ClinicalTrials.gov 首次发布 NCT07982637（QL1706 联合仑伐替尼与 TILA-TACE）",
+  "note": "两项已核：SABCS 2026 GS1-8（OptiTROP-Breast03）官方摘要正文解禁（2026-12-10 打开核实）；ClinicalTrials.gov 首次发布 NCT07982637（首次发布日 2026-12-09，打开与核实日 2026-12-10）。摘要正文不是会上幻灯更新，也不是注册结论；登记条目不是疗效读出。",
+  "items": [
+    {
+      "entry": "sac-tmt",
+      "headline": "SABCS 2026 GS1-8：OptiTROP-Breast03 官方摘要正文已解禁（一线 sac-TMT 对照化疗，TNBC）",
+      "blurb": "官方场次页摘要正文已解禁，本站于 2026-12-10 打开核实。这是官方摘要正文，不是会上幻灯更新，也不是注册结论。\n\nBICR 中位 PFS 12.1 对 6.0 个月，HR 0.41（95% CI 0.32 to 0.52）；BICR ORR 68.9% 对 51.9%。\n\nOS 期中未成熟。同期 NEJM 摘要与 AACR 新闻稿分列于条目时间线。\n\n已并入 sac-TMT 原条目时间线。",
+      "grades": [
+        "一手"
+      ]
+    },
+    {
+      "entry": "ql1706",
+      "headline": "ClinicalTrials.gov 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌 II 期",
+      "blurb": "登记库于 2026-12-09 首次上线，2026-12-10 打开核对。\n\nSecond Affiliated Hospital, Zhejiang University, School of Medicine 申办（OTHER），研究者发起；状态在研、暂不招募；计划入组 32 例。\n\n无疗效数字。估计完成日不进「即将到来」。\n\n已并入 QL1706 原条目时间线。",
+      "grades": [
+        "一手"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,20 @@
   <link>https://okaku1001.github.io/io2-adc-tracker/</link>
   <description>以康方生物已公布的成药、管线和平台技术为底盘，记录已核临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。</description>
   <language>zh-cn</language>
-  <lastBuildDate>2026-12-09 08:28 +0800</lastBuildDate>
+  <lastBuildDate>2026-12-10 08:15 +0800</lastBuildDate>
+    <item>
+  <title>SABCS 2026 GS1-8：OptiTROP-Breast03 官方摘要正文已解禁（一线 sac-TMT 对照化疗，TNBC）</title>
+  <link>https://okaku1001.github.io/io2-adc-tracker/entries/sac-tmt.html#ev-2026-12-09-0</link>
+  <guid>https://okaku1001.github.io/io2-adc-tracker/entries/sac-tmt.html#ev-2026-12-09-0#2026-12-10</guid>
+  <pubDate>2026-12-10</pubDate>
+  <description>SABCS 2026 GS1-8 官方摘要正文已解禁，2026-12-10 打开核实。BICR 中位 PFS 12.1 对 6.0 个月，HR 0.41（95% CI 0.32 to 0.52）；BICR ORR 68.9% 对 51.9%。这是官方摘要正文，不是会上幻灯更新，也不是注册结论；OS 期中未成熟。同期 NEJM 摘要与 AACR 新闻稿分列。已并入 sac-TMT 原条目时间线。</description>
+</item><item>
+  <title>ClinicalTrials.gov 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌 II 期</title>
+  <link>https://okaku1001.github.io/io2-adc-tracker/entries/ql1706.html#ev-2026-12-09-0</link>
+  <guid>https://okaku1001.github.io/io2-adc-tracker/entries/ql1706.html#ev-2026-12-09-0#2026-12-10</guid>
+  <pubDate>2026-12-10</pubDate>
+  <description>登记库于 2026-12-09 首次上线，2026-12-10 打开核对。Second Affiliated Hospital, Zhejiang University, School of Medicine 申办（OTHER），研究者发起；状态在研、暂不招募；计划入组 32 例。无疗效数字。已并入 QL1706 原条目时间线。</description>
+</item>
     <item>
   <title>ClinicalTrials.gov 首次发布 NCT07980687（I-TNT）：研究者发起的依沃西联合全程新辅助治疗用于 II 期或 III 期直肠癌 II 期</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ivonescimab-trials.html#ev-2026-12-08-0</link>

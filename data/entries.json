@@ -4144,10 +4144,35 @@
       "ENGOT-EN23",
       "GOG-3095"
     ],
-    "updated": "2026-12-04",
-    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。另有科伦博泰申办的单臂 II 期 SKB264-II-22（NCT07977671）于 2026-12-07 首次发布：SKB264 联合 SKB118，用于局部晚期或转移性胆道癌，见本条目 2026-12-07 条。本登记页未写 CR-001。",
+    "updated": "2026-12-09",
+    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。GS1-8 官方摘要正文已解禁，2026-12-10 打开，见时间线 2026-12-09 条。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。另有科伦博泰申办的单臂 II 期 SKB264-II-22（NCT07977671）于 2026-12-07 首次发布：SKB264 联合 SKB118，用于局部晚期或转移性胆道癌，见本条目 2026-12-07 条。本登记页未写 CR-001。",
     "summary": "这是「用 ADC 替掉化疗、搭在 K药上」的路径，和依沃西代表的「换掉 K药本身」不是同一件事，但抢的是 ADC2.0 组合里的免疫骨架位置。科伦博泰还在中国进行 CR-001（SKB118）联合 sac-TMT 的多项 II 期，读出时点见 Crescent 条目，不在本页重复。",
     "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "SABCS 2026 GS1-8：OptiTROP-Breast03 官方摘要正文已解禁（一线 sac-TMT 对照化疗，TNBC）",
+        "grades": [
+          "一手"
+        ],
+        "body": "SABCS 2026 GS1-8 官方场次页摘要正文已解禁；本站于 2026-12-10 打开核实。这是官方摘要正文，不是会上幻灯或讲稿相对摘要的更新，也不是注册结论。口头专场 General Session 1 当地 2026-12-09 09:30–11:45 CST（北京时间 12-09 23:30 至 12-10 01:45）已举行；官方页未给出 GS1-8 在专场内的精确分钟。同期 NEJM 论文摘要与 AACR 会议新闻稿作为同一读出的另两层来源分列如下，不是另一次读出。\n\n【SABCS 官方场次页摘要正文】题目：First-line sacituzumab tirumotecan (sac-TMT) vs chemotherapy in unresectable recurrent or metastatic triple-negative breast cancer (TNBC) with PD-L1 CPS <10 or prior early-stage PD-(L)1 exposure: randomized phase 3 OptiTROP-Breast03 trial。报告人 Lei Fan（复旦大学附属肿瘤医院）。设计为 III 期、开放标签、1:1；sac-TMT 5 mg/kg Q2W 对照研究者选择化疗（紫杉醇、白蛋白紫杉醇、卡培他滨、艾日布林或卡铂）。分层：无病间期（de novo / 6–12 个月 / >12 个月）、肝转移。入组：中心确认 PD-L1 CPS <10（22C3）或早期阶段接受过 PD-(L)1 抑制剂。537 例：sac-TMT 267 / 化疗 270；中位年龄 55 岁。数据截止 2026-03-25；中位随访 13.2 个月；仍在研究治疗 123/267（46.1%）对 56/270（20.7%）。BICR 中位 PFS 12.1 对 6.0 个月，HR 0.41（95% CI 0.32 to 0.52）。BICR ORR 68.9% 对 51.9%。中位 DoR 10.5 对 6.5 个月，HR 0.50（95% CI 0.40-0.70）；9 个月 DoR 率 63.1% 对 35.9%。EORTC QLQ-C30 GHS/QoL 至恶化时间中位 7.5 对 3.9 个月，HR 0.68（95% CI 0.54 to 0.86）。≥3 级不良事件 53.6% 对 56.3%。sac-TMT 组最常见 ≥3 级：中性粒细胞计数下降 36.7%、白细胞计数下降 19.5%、口腔炎 11.6%。TEAE 导致停药 1.5% 对 2.3%。ILD/肺炎：sac-TMT 0.4%（n=1，1 级），化疗 1.9%。摘要结论句支持 sac-TMT 作为该人群一线潜在标准治疗选择（potential first-line standard treatment option）——这是摘要结论，不是监管结论。官方场次页结果段有两处比较符号及部分文字缺失（“99.8% had PD-L1 CPS 12 months.”、“P200) tumors”），该页本身读不出 PFS 的 P 值与 TROP2 H-score 阈值。\n\n【NEJM 论文摘要（PubMed PMID 43158512；DOI 10.1056/NEJMoa2611997；电子出版 2026-12-09）】中国 71 个中心。共同主要终点：BICR-PFS 与 OS。536 例（99.8%）PD-L1 CPS <10。中位 PFS 12.1 对 6.0 个月，HR 0.41（0.32 to 0.52），P<0.001（NEJM 摘要）；预设 treatment-policy 补充分析 HR 同为 0.41（0.32 to 0.52）。OS 期中未成熟。治疗相关眼表事件 31.5%，其中 3 级 1 例（0.4%）。眼表事件与 SABCS/AACR 所记 ILD/肺炎是不同不良事件，虽都出现 0.4%，不合并。这是期刊摘要，不是论文全文。\n\n【AACR 2026-12-09 会议新闻稿】536（99.8%）基线 PD-L1 CPS<10；7 例（1.3%）既往接受过 PD-1/PD-L1 抑制剂。中位 PFS 12.1 对 6 个月，“a 59% lower risk”；ORR 68.9% 对 51.9%。亚组（新闻稿只给百分比，无 HR 数值）：无病间期 6–12 个月 69% less likely；肝转移 65% less likely；≥3 个转移部位 55% less likely。TROP-2 高、低表达亚组 PFS 获益一致。OS 未成熟。局限性：人群限于中国；既往 PD-(L)1 暴露比例小。资助：四川科伦博泰。新闻稿不冒充监管文件。",
+        "sources": [
+          {
+            "label": "SABCS 2026 官方场次页 General Session 1（GS1-8 摘要正文；2026-12-10 打开核实）",
+            "url": "https://sabcs.org/events/2026/general-session-1-2/",
+            "grade": "一手"
+          },
+          {
+            "label": "NEJM 摘要经 PubMed，PMID 43158512，DOI 10.1056/NEJMoa2611997（电子出版 2026-12-09）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+            "grade": "一手"
+          },
+          {
+            "label": "AACR 会议新闻稿 2026-12-09（OptiTROP-Breast03 / sac-TMT）",
+            "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-07",
         "title": "ClinicalTrials.gov 首次发布 NCT07977671（SKB264-II-22）：SKB264 联合 SKB118 用于胆道癌的单臂 II 期",
@@ -4493,10 +4518,25 @@
       "PS13-2",
       "NCT06786026"
     ],
-    "updated": "2026-12-08",
-    "status": "一线宫颈癌补充申请已于 2026-05 获 CDE 受理。NSCLC、鼻咽癌、局限期小细胞肺癌等 III 期进行中。SABCS 2026 常规摘要已于 2026-11-23 解禁：PS13-2（QUEEN-NATURE）臂 1 已有读出，见本条目 2026-11-23 条；P4-12-01 仍在入组，摘要没有疗效数字。齐鲁 2026-11-10 稿当时只预告了题目和场次，并写完整数据将于大会期间发布。ESMO Asia Congress 2026 官方摘要 486P 为局部晚期宫颈癌新辅助探索（ChiCTR2500105737）：16 例入组，13 例完成 3 个周期并手术，pCR 38.5%，ORR 100%；摘要写试验仍在入组和随访。另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。",
+    "updated": "2026-12-09",
+    "status": "ClinicalTrials.gov 于 2026-12-09 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌单臂 II 期，见本条目 2026-12-09 条。一线宫颈癌补充申请已于 2026-05 获 CDE 受理。NSCLC、鼻咽癌、局限期小细胞肺癌等 III 期进行中。SABCS 2026 常规摘要已于 2026-11-23 解禁：PS13-2（QUEEN-NATURE）臂 1 已有读出，见本条目 2026-11-23 条；P4-12-01 仍在入组，摘要没有疗效数字。齐鲁 2026-11-10 稿当时只预告了题目和场次，并写完整数据将于大会期间发布。ESMO Asia Congress 2026 官方摘要 486P 为局部晚期宫颈癌新辅助探索（ChiCTR2500105737）：16 例入组，13 例完成 3 个周期并手术，pCR 38.5%，ORR 100%；摘要写试验仍在入组和随访。另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。",
     "summary": "QL1706 是 MabPair 形式的 PD-1 加 CTLA-4 组合抗体，不是双抗分子，但在宫颈癌一线和二线与卡度尼利正面竞争。一线 III 期的总生存数字，第 3 期周报曾只见到二手报道并标为未核实；后来用齐鲁制药 2026-10-27 新闻（披露 ESMO 2026 口头报告）补上对照、中位值和风险比，属于核实升级，不是数字打架。",
     "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "ClinicalTrials.gov 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-09 首次发布 NCT07982637（机构方案号 20251421）；本站于 2026-12-10 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。这是研究者发起研究。\n\n官方简题：Iparomlimab and Tuvonralimab（QL-1706） Combined With Lenvatinib and TILA-TACE as First-Line Therapy for Locally Advanced Hepatocellular Carcinoma。正式题末写 A Prospective, Single Arm, Phase II Clinical Trial。设计为单臂、开放、非随机、干预性 II 期（PHASE2；SINGLE_GROUP；allocation NON_RANDOMIZED；masking NONE），与历史对照比较；状态为在研、暂不招募（ACTIVE_NOT_RECRUITING）。申办方为 Second Affiliated Hospital, Zhejiang University, School of Medicine（OTHER），研究者发起。\n\n人群：原发肝细胞癌，BCLC C 期，研究者评估不适合手术；Child-Pugh A（或 B 经保肝治疗后改善至 A）；无门静脉癌栓；既往未接受系统抗肿瘤治疗或免疫检查点抑制剂；18–75 岁。干预：QL1706 7.5 mg/kg 静脉每 3 周，最长 24 个月；仑伐替尼体重 ≥60 kg 12 mg/日、<60 kg 8 mg/日；TILA-TACE 1–4 次，首次 TACE 后 16 周内完成。主要终点：PFS（研究者评估，RECIST v1.1）。地点：浙江大学医学院附属第二医院，杭州。\n\n首次提交 2026-01-27；首次提交质控 2026-12-07；首次发布 2026-12-09（ACTUAL）。开始日期 2026-02-28（ACTUAL）。估计主要完成日 2028-12-31（ESTIMATED，不等于读出）；估计研究完成日 2029-12-31（ESTIMATED）；计划入组 32 例（ESTIMATED）。登记正文另写 “The study period is from September 2025 to December 2029”，与开始日期并列，不取舍。无疗效数字。估计完成日不进「即将到来」。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07982637（首次发布日 2026-12-09；2026-12-10 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07982637",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-08",
         "title": "ClinicalTrials.gov 首次发布 NCT07980128（CSIIT-Q137）：研究者发起的 QL1706 联合西达本胺、CAPEOX 与贝伐珠单抗一线治疗晚期结直肠癌",
