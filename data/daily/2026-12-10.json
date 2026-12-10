@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "title": "SABCS 2026 GS1-8（OptiTROP-Breast03）官方摘要正文解禁；ClinicalTrials.gov 首次发布 NCT07982637（QL1706 联合仑伐替尼与 TILA-TACE）",
-  "note": "两项已核：SABCS 2026 GS1-8（OptiTROP-Breast03）官方摘要正文解禁（2026-12-10 打开核实）；ClinicalTrials.gov 首次发布 NCT07982637（首次发布日 2026-12-09，打开与核实日 2026-12-10）。摘要正文不是会上幻灯更新，也不是注册结论；登记条目不是疗效读出。",
+  "title": "SABCS 2026 GS1-8（OptiTROP-Breast03）官方摘要正文解禁；ClinicalTrials.gov 首次发布 NCT07982637（QL1706 联合仑伐替尼与 TILA-TACE）；穆勒纳尔与塞申斯就 COINS 拟议规则提交书面意见",
+  "note": "三项已核：SABCS 2026 GS1-8（OptiTROP-Breast03）官方摘要正文解禁（2026-12-10 打开核实）；ClinicalTrials.gov 首次发布 NCT07982637（首次发布日 2026-12-09，打开与核实日 2026-12-10）。摘要正文不是会上幻灯更新，也不是注册结论；登记条目不是疗效读出。穆勒纳尔与塞申斯 2026-12-07 就 COINS 拟议规则提交的书面意见（一手），不是财政部发布的最终规则。",
   "items": [
     {
       "entry": "sac-tmt",
@@ -15,6 +15,14 @@
       "entry": "ql1706",
       "headline": "ClinicalTrials.gov 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌 II 期",
       "blurb": "登记库于 2026-12-09 首次上线，2026-12-10 打开核对。\n\nSecond Affiliated Hospital, Zhejiang University, School of Medicine 申办（OTHER），研究者发起；状态在研、暂不招募；计划入组 32 例。\n\n无疗效数字。\n\n已并入 QL1706 原条目时间线。",
+      "grades": [
+        "一手"
+      ]
+    },
+    {
+      "entry": "coins-outbound-pharma",
+      "headline": "穆勒纳尔与塞申斯就拟议规则提交书面意见",
+      "blurb": "众议院美中战略竞争特别委员会主席 John Moolenaar 与众议员 Pete Sessions 联名致信财政部长 Scott Bessent，信函落款 2026 年 12 月 7 日，针对案卷 TREAS-DO-2026-0595 的拟议规则。这是两名议员提交的书面意见，不是财政部发布的最终规则。\n\n信中请财政部在最终规则中保留生物技术的禁止类地位和药物化合物，在权限允许的范围内尽量覆盖许可和共同开发安排，并确认「合资」覆盖共同开发、共同商业化、NewCo 等结构。\n\n已并入 COINS 原条目时间线。",
       "grades": [
         "一手"
       ]

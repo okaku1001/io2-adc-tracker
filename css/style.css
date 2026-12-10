@@ -4119,3 +4119,19 @@ a.day-ref {
 
 /* Explicit non-goals: do not glass the reading surfaces */
 /* .lead / .guide-mod / .card / chips stay paper — unchanged above */
+
+/* Long clinical English must wrap inside its column, not paint into the side toc. */
+.entry-layout > .timeline,
+.timeline > li,
+.timeline h2,
+.timeline p,
+.sense-stack,
+.sense-stack > p {
+  min-width: 0;
+  max-width: 100%;
+}
+.nw,
+.clin-atom {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
