@@ -968,10 +968,25 @@
       "AK112-3010",
       "PACIFIC"
     ],
-    "updated": "2026-11-19",
-    "status": "Summit 于 2026-11-18 宣布计划启动全球 III 期 HARMONi-10；康方 2026-11-19 中文官网写该国际多中心注册性 III 期「已启动」。双方对国际 III 期计数口径不同，并列记录，不裁定。既有轨迹保留 CDE 于 2026-10-09 首次公示的目标入组国内 342 / 全球 830。Summit 与康方稿均未写剂量、疗程、随机比例、分层因素，以及是否排除 EGFR/ALK。",
+    "updated": "2026-12-11",
+    "status": "Summit 于 2026-11-18 宣布计划启动全球 III 期 HARMONi-10；康方 2026-11-19 中文官网写该国际多中心注册性 III 期「已启动」。双方对国际 III 期计数口径不同，并列记录，不裁定。既有轨迹保留 CDE 于 2026-10-09 首次公示的目标入组国内 342 / 全球 830。Summit 与康方稿均未写剂量、疗程、随机比例、分层因素，以及是否排除 EGFR/ALK。 ClinicalTrials.gov 于 2026-12-10 首次发布 NCT07986290（SMT112-3010）：尚未招募，估计开始 2026-12-31。排除标准列有激活型 EGFR；登记未列 ALK。登记首次上线不是中心已启动。",
     "summary": "HARMONi-10（CTR20263641，方案号 AK112-3010）针对同步放化疗（至少 2 周期含铂化疗同步放疗，60–66 Gy）后未进展的不可切除 III 期 NSCLC。开放、随机、国际多中心，设数据监察委员会。主要终点是独立评审的 PFS。这是依沃西第二项头对头度伐的 III 期（第一项是 HARMONi-GI1）。",
     "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "ClinicalTrials.gov 首次发布 NCT07986290（HARMONi-10）",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-10 首次发布 NCT07986290（机构方案号 SMT112-3010；缩写 HARMONi-10）；本站于 2026-12-11 打开并核对登记页。这是登记库首次上线，不是疗效读出，不是监管结论，也不是中心已经启动。\n\n申办方 Summit Therapeutics。机构方案号 SMT112-3010；站上既有的 CDE 方案号 AK112-3010 并列保留。开放标签 III 期，依沃西对照度伐利尤单抗，用于根治性含铂同步放化疗后未进展的局部晚期、不可切除 III 期 NSCLC 巩固治疗。状态尚未招募。估计开始 2026-12-31（ESTIMATED）。估计主要完成 2030-12-31（ESTIMATED，不等于读出）。计划入组 830 例（ESTIMATED），与既有 CDE 全球 830 一致。排除标准列有激活型 EGFR 基因突变；登记未列 ALK。Summit 2026-11-18 写计划启动，全球中心启动预计 2026 年第四季度；康方 2026-11-19 写已启动；本次登记为尚未招募、估计开始 2026-12-31。三处并列，不裁定。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07986290（首次发布日 2026-12-10；2026-12-11 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07986290",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-10-09",
         "title": "CDE 首次公示",
@@ -2043,10 +2058,25 @@
       "IIT",
       "注册性"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "status": "截至本次写入，可核清单为 II 至 III 期 141 项（纳入 2026-11-24 首次发布的 NCT07955363）、注册性或 III 期 17 项。康方官网产品中心中英文页写依沃西已针对 40 多项适应症开展近 100 项临床研究，其中 17 项注册性/III 期，包括 7 项国际多中心注册性 III 期。这是官网产品介绍口径，不能改写已核的逐条清单，也不能与 2026 中报「联合疗法超过 60 项、覆盖超过 40 个适应症、17 项注册性 II/III、8 项头对头」直接划等号。 SABCS 2026 常规摘要 P4-10-04 为 Cedars-Sinai 单中心新辅助 II 期（NCT07017673）的中期病理数据，不是 HARMONi-BC1，也不改变上述清单计数。",
     "summary": "公司关于「注册性或 III 期、国际多中心、头对头」的数字，要按时间线读，不是把不同月份的说法当成互相否定的口径冲突。能看清的主干是：试验在增加，公司数字大体上随之走高；同一周里出现回落，或「超过 17」和「超过 18」并用时，才需要单独说明。「60 项」是康方中报「超过 60 项联合疗法临床试验」（全阶段），不是 II 至 III 期数。「80 项」或「87 项」对不上任何一种严格口径。",
     "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "ClinicalTrials.gov 首次发布 NCT07986563：芝加哥大学研究者发起的新辅助依沃西联合化疗 II 期，HPV 阳性头颈鳞癌",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-10 首次发布 NCT07986563（机构方案号 IRB26-1564；次要编号 IST-2025-IVO-046，domain Summit）；本站于 2026-12-11 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。申办方 University of Chicago。合作方 Summit Therapeutics。这是研究者发起研究，不是康方或 Summit 申办的公司注册性试验。\n\n新辅助依沃西联合紫杉醇、卡铂 9 周（3 个 21 天周期），之后按疗效分层接受手术或放化疗。登记未写依沃西剂量。主要终点：新辅助结束时的深度缓解率。状态尚未招募。估计开始 2027-05（ESTIMATED）。计划入组 72 例（ESTIMATED）。与已入库的 NCT07977580（UNION-HNSCC-04）同为依沃西头颈研究者发起研究，但是另一项研究。无疗效数字。估计完成日不进「即将到来」。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07986563（首次发布日 2026-12-10；2026-12-11 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07986563",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-08",
         "title": "ClinicalTrials.gov 首次发布 NCT07980687（I-TNT）：研究者发起的依沃西联合全程新辅助治疗用于 II 期或 III 期直肠癌 II 期",
@@ -4159,17 +4189,32 @@
       "ENGOT-EN23",
       "GOG-3095"
     ],
-    "updated": "2026-12-09",
-    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。GS1-8 官方摘要正文已解禁，2026-12-10 打开，见时间线 2026-12-09 条。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。另有科伦博泰申办的单臂 II 期 SKB264-II-22（NCT07977671）于 2026-12-07 首次发布：SKB264 联合 SKB118，用于局部晚期或转移性胆道癌，见本条目 2026-12-07 条。本登记页未写 CR-001。",
+    "updated": "2026-12-11",
+    "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。GS1-8 官方摘要正文已解禁，2026-12-10 打开，见时间线 2026-12-09 条。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。另有科伦博泰申办的单臂 II 期 SKB264-II-22（NCT07977671）于 2026-12-07 首次发布：SKB264 联合 SKB118，用于局部晚期或转移性胆道癌，见本条目 2026-12-07 条。本登记页未写 CR-001。 ClinicalTrials.gov 于 2026-12-10 首次发布 NCT07986173（SKB264-Ⅱ-23）。科伦博泰 2026-12-10 港交所自愿公告补出 GS1-8 会后公司稿 OS HR 0.66（0.44–1.00，尚未成熟）。",
     "summary": "这是「用 ADC 替掉化疗、搭在 K药上」的路径，和依沃西代表的「换掉 K药本身」不是同一件事，但抢的是 ADC2.0 组合里的免疫骨架位置。科伦博泰还在中国进行 CR-001（SKB118）联合 sac-TMT 的多项 II 期，读出时点见 Crescent 条目，不在本页重复。",
     "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "ClinicalTrials.gov 首次发布 NCT07986173（SKB264-Ⅱ-23）：SKB264 联合 SKB118，尿路上皮癌和前列腺癌 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-10 首次发布 NCT07986173（机构方案号 SKB264-Ⅱ-23）；本站于 2026-12-11 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。\n\n设计为开放、单组 II 期，分安全性导入和剂量扩展；状态尚未招募。申办方四川科伦博泰。臂组原文：SKB264 (4 mg/kg or other dose levels) combined with SKB118 (10 mg/kg, 20 mg/kg, or other dose levels)。每 28 天周期第 1、15 天静脉输注。人群：局部晚期或转移性尿路上皮癌；转移性去势抵抗性前列腺癌。概述写 multi-center；登记地点列表目前只有 Fudan University Shanghai Cancer Center，Shanghai，China。估计开始 2026-12-31（ESTIMATED）。计划入组 84 例（ESTIMATED）。与 2026-12-07 首次发布的 NCT07977671（SKB264-II-22，胆道癌）是同一组合、不同瘤种的另一项登记。无疗效数字。估计完成日不进「即将到来」。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07986173（首次发布日 2026-12-10；2026-12-11 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07986173",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-09",
         "title": "SABCS 2026 GS1-8：OptiTROP-Breast03 官方摘要正文已解禁（一线 sac-TMT 对照化疗，TNBC）",
         "grades": [
           "一手"
         ],
-        "body": "SABCS 2026 GS1-8 官方场次页摘要正文已解禁；本站于 2026-12-10 打开核实。这是官方摘要正文，不是会上幻灯或讲稿相对摘要的更新，也不是注册结论。口头专场 General Session 1 当地 2026-12-09 09:30–11:45 CST（北京时间 12-09 23:30 至 12-10 01:45）已举行。同期 NEJM 论文摘要与 AACR 会议新闻稿作为同一读出的另两层来源分列如下，不是另一次读出。\n\n【SABCS 官方场次页摘要正文】题目：First-line sacituzumab tirumotecan (sac-TMT) vs chemotherapy in unresectable recurrent or metastatic triple-negative breast cancer (TNBC) with PD-L1 CPS <10 or prior early-stage PD-(L)1 exposure: randomized phase 3 OptiTROP-Breast03 trial。报告人 Lei Fan（复旦大学附属肿瘤医院）。设计为 III 期、开放标签、1:1；sac-TMT 5 mg/kg Q2W 对照研究者选择化疗（紫杉醇、白蛋白紫杉醇、卡培他滨、艾日布林或卡铂）。分层：无病间期（de novo / 6–12 个月 / >12 个月）、肝转移。入组：中心确认 PD-L1 CPS <10（22C3）或早期阶段接受过 PD-(L)1 抑制剂。537 例：sac-TMT 267 / 化疗 270；中位年龄 55 岁。数据截止 2026-03-25；中位随访 13.2 个月；仍在研究治疗 123/267（46.1%）对 56/270（20.7%）。BICR 中位 PFS 12.1 对 6.0 个月，HR 0.41（95% CI 0.32 to 0.52）。BICR ORR 68.9% 对 51.9%。中位 DoR 10.5 对 6.5 个月，HR 0.50（95% CI 0.40-0.70）；9 个月 DoR 率 63.1% 对 35.9%。EORTC QLQ-C30 GHS/QoL 至恶化时间中位 7.5 对 3.9 个月，HR 0.68（95% CI 0.54 to 0.86）。≥3 级不良事件 53.6% 对 56.3%。sac-TMT 组最常见 ≥3 级：中性粒细胞计数下降 36.7%、白细胞计数下降 19.5%、口腔炎 11.6%。TEAE 导致停药 1.5% 对 2.3%。ILD/肺炎：sac-TMT 0.4%（n=1，1 级），化疗 1.9%。摘要结论句支持 sac-TMT 作为该人群一线潜在标准治疗选择（potential first-line standard treatment option）——这是摘要结论，不是监管结论。\n\n【NEJM 论文摘要（PubMed PMID 43158512；DOI 10.1056/NEJMoa2611997；电子出版 2026-12-09）】中国 71 个中心。共同主要终点：BICR-PFS 与 OS。536 例（99.8%）PD-L1 CPS <10。中位 PFS 12.1 对 6.0 个月，HR 0.41（0.32 to 0.52），P<0.001（NEJM 摘要）；预设 treatment-policy 补充分析 HR 同为 0.41（0.32 to 0.52）。OS 期中未成熟。治疗相关眼表事件 31.5%，其中 3 级 1 例（0.4%）。\n\n【AACR 2026-12-09 会议新闻稿】536（99.8%）基线 PD-L1 CPS<10；7 例（1.3%）既往接受过 PD-1/PD-L1 抑制剂。中位 PFS 12.1 对 6 个月，“a 59% lower risk”；ORR 68.9% 对 51.9%。亚组（新闻稿只给百分比，无 HR 数值）：无病间期 6–12 个月 69% less likely；肝转移 65% less likely；≥3 个转移部位 55% less likely。TROP-2 高、低表达亚组 PFS 获益一致。OS 未成熟。局限性：人群限于中国；既往 PD-(L)1 暴露比例小。资助：四川科伦博泰。",
+        "body": "SABCS 2026 GS1-8 官方场次页摘要正文已解禁；本站于 2026-12-10 打开核实。这是官方摘要正文，不是会上幻灯或讲稿相对摘要的更新，也不是注册结论。口头专场 General Session 1 当地 2026-12-09 09:30–11:45 CST（北京时间 12-09 23:30 至 12-10 01:45）已举行。同期 NEJM 论文摘要与 AACR 会议新闻稿作为同一读出的另两层来源分列如下，不是另一次读出。\n\n【SABCS 官方场次页摘要正文】题目：First-line sacituzumab tirumotecan (sac-TMT) vs chemotherapy in unresectable recurrent or metastatic triple-negative breast cancer (TNBC) with PD-L1 CPS <10 or prior early-stage PD-(L)1 exposure: randomized phase 3 OptiTROP-Breast03 trial。报告人 Lei Fan（复旦大学附属肿瘤医院）。设计为 III 期、开放标签、1:1；sac-TMT 5 mg/kg Q2W 对照研究者选择化疗（紫杉醇、白蛋白紫杉醇、卡培他滨、艾日布林或卡铂）。分层：无病间期（de novo / 6–12 个月 / >12 个月）、肝转移。入组：中心确认 PD-L1 CPS <10（22C3）或早期阶段接受过 PD-(L)1 抑制剂。537 例：sac-TMT 267 / 化疗 270；中位年龄 55 岁。数据截止 2026-03-25；中位随访 13.2 个月；仍在研究治疗 123/267（46.1%）对 56/270（20.7%）。BICR 中位 PFS 12.1 对 6.0 个月，HR 0.41（95% CI 0.32 to 0.52）。BICR ORR 68.9% 对 51.9%。中位 DoR 10.5 对 6.5 个月，HR 0.50（95% CI 0.40-0.70）；9 个月 DoR 率 63.1% 对 35.9%。EORTC QLQ-C30 GHS/QoL 至恶化时间中位 7.5 对 3.9 个月，HR 0.68（95% CI 0.54 to 0.86）。≥3 级不良事件 53.6% 对 56.3%。sac-TMT 组最常见 ≥3 级：中性粒细胞计数下降 36.7%、白细胞计数下降 19.5%、口腔炎 11.6%。TEAE 导致停药 1.5% 对 2.3%。ILD/肺炎：sac-TMT 0.4%（n=1，1 级），化疗 1.9%。摘要结论句支持 sac-TMT 作为该人群一线潜在标准治疗选择（potential first-line standard treatment option）——这是摘要结论，不是监管结论。\n\n【NEJM 论文摘要（PubMed PMID 43158512；DOI 10.1056/NEJMoa2611997；电子出版 2026-12-09）】中国 71 个中心。共同主要终点：BICR-PFS 与 OS。536 例（99.8%）PD-L1 CPS <10。中位 PFS 12.1 对 6.0 个月，HR 0.41（0.32 to 0.52），P<0.001（NEJM 摘要）；预设 treatment-policy 补充分析 HR 同为 0.41（0.32 to 0.52）。OS 期中未成熟。治疗相关眼表事件 31.5%，其中 3 级 1 例（0.4%）。\n\n【AACR 2026-12-09 会议新闻稿】536（99.8%）基线 PD-L1 CPS<10；7 例（1.3%）既往接受过 PD-1/PD-L1 抑制剂。中位 PFS 12.1 对 6 个月，“a 59% lower risk”；ORR 68.9% 对 51.9%。亚组（新闻稿只给百分比，无 HR 数值）：无病间期 6–12 个月 69% less likely；肝转移 65% less likely；≥3 个转移部位 55% less likely。TROP-2 高、低表达亚组 PFS 获益一致。OS 未成熟。局限性：人群限于中国；既往 PD-(L)1 暴露比例小。资助：四川科伦博泰。\n\n【2026-12-10 科伦博泰港交所自愿公告】GS1-8 会后公司稿。公告写：OS 数据尚未成熟，但已观察到早期获益趋势（HR 0.66，95% CI 0.44–1.00）。置信区间上限为 1.00。这是公司公告口径，不是 OS 阳性。同一公告 PFS：中位 PFS 12.1 对 6.0 个月，HR 0.41（95% CI 0.32–0.52），P<0.0001；与本页 NEJM 摘要已写的 P<0.001 并列。事后探索性分析显示 PFS2 亦呈现有利结果，无数字。公告称一线治疗 PD-L1 CPS<10 或早期接受过 PD-1/PD-L1 抑制剂的复发或转移性 TNBC 新适应症上市申请已获 NMPA 受理并纳入优先审评，并称这是第六项——这是公司公告说法。",
         "sources": [
           {
             "label": "SABCS 2026 官方场次页 General Session 1（GS1-8 摘要正文；2026-12-10 打开核实）",
@@ -4184,6 +4229,16 @@
           {
             "label": "AACR 会议新闻稿 2026-12-09（OptiTROP-Breast03 / sac-TMT）",
             "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/",
+            "grade": "一手"
+          },
+          {
+            "label": "科伦博泰港交所自愿公告中文（2026-12-10）",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000074_c.pdf",
+            "grade": "一手"
+          },
+          {
+            "label": "科伦博泰港交所自愿公告英文（2026-12-10）",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000073.pdf",
             "grade": "一手"
           }
         ]

@@ -4,21 +4,9 @@
   "description": "以康方生物已公布的成药、管线和平台技术为底盘，记录已核临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。",
   "base_url": "https://okaku1001.github.io/io2-adc-tracker",
   "repo_url": "https://github.com/okaku1001/io2-adc-tracker",
-  "source_as_of": "2026-12-10",
+  "source_as_of": "2026-12-11",
   "disclaimer": "本站为公开信息整理，不构成投资建议。数字均来自已核对的一手或已标注来源，不代表康方、Summit 或其他公司立场。",
   "upcoming": [
-    {
-      "when": "2026-12-10 07:00–08:30 CST（北京时间 21:00–22:30；P4-12-01 为当日 17:00–18:30 CST）",
-      "title": "SABCS：QL1706 两项三阴性乳腺癌 II 期展示",
-      "detail": "常规摘要已于 2026-11-23 解禁：PS13-2（QUEEN-NATURE）臂 1 已有读出，见 QL1706 条目；P4-12-01 摘要仍无疗效数字。壁报专场与墙报将于当地 12-10 展示。",
-      "slug": "ql1706"
-    },
-    {
-      "when": "2026-12-10 17:00–18:30 CST（北京时间 12-11 07:00–08:30）",
-      "title": "SABCS Poster Session 4：P4-10-04 依沃西新辅助 II 期墙报",
-      "detail": "常规摘要已于 2026-11-23 解禁并已写入依沃西试验清单。这不是 HARMONi-BC1。墙报将于当地 12-10 展示。",
-      "slug": "ivonescimab-trials"
-    },
     {
       "when": "2026-12-11 12:30–14:00 CST（北京时间 12-12 02:30–04:00）",
       "title": "SABCS Poster Session 5：P5-8-20 pumitamig 全球 II 期墙报",
@@ -41,5 +29,5 @@
       "detail": "Summit 官方管线列出一项阿斯利康申办的 III 期：一线三阴性乳腺癌，依沃西联合 TROP2 导向 ADC，研究名称与招募地区均写 TBD，状态为尚未招募。2026-10-02 宣布稿已点名 Datroway，与管线表用词并列。MSK 的 NCT07535437 不是这项 III 期。"
     }
   ],
-  "generated": "2026-12-10 08:15"
+  "generated": "2026-12-11 08:25"
 }
