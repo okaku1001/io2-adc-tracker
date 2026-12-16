@@ -2449,12 +2449,54 @@
       "COMPLUS-5",
       "NCT05008783",
       "NCT06762080",
-      "NCT05063916"
+      "NCT05063916",
+      "NCT07994649",
+      "CCGLC-021",
+      "480",
+      "609",
+      "204",
+      "TPS333",
+      "ASCO GI 2027"
     ],
-    "updated": "2026-11-30",
+    "updated": "2026-12-16",
     "status": "三个适应症已获批。2026 年版国家医保药品目录载明三项支付范围：含铂化疗失败后的复发或转移性宫颈癌，一线持续、复发或转移性宫颈癌（联合紫杉醇和铂类，可加或不加贝伐珠单抗），以及一线局部晚期不可切除或转移性胃或胃食管结合部腺癌（联合含氟尿嘧啶类和铂类化疗）。协议期 2027-01-01 至 2028-12-31。COMPLUS-5 的登记页预计主要完成日期在 2026-11，计划日期不等于读出。NCT06341335 状态为招募中，登记页最后更新为 2024-06-24，预计主要完成仍写 2026-11。 ESMO Asia Congress 2026 官方摘要（2026-11-30 可见）有两项研究者发起 II 期结果：CCGLC-011（320P）和二线胃癌 1069P，另有单例病例 YO30，详见时间线；都不是新的注册性读出。",
     "summary": "卡度尼利（AK104，商品名开坦尼）是 PD-1/CTLA-4 四价双抗，IgG1 Fc-null。公司称在两靶点共表达处亲合力约高 10 倍。定位是另一条 IO2.0 骨架，主攻冷肿瘤或 PD-L1 低表达，与依沃西的「免疫加抗血管」互补。两项关键 III 期的人群都在中国。COMPASSION-15 期中和最终的中位 OS（14.1 和 13.9 个月）低于 2024 年 AACR 口头报告（15.0 对 10.8），以已发表数据为准。阿斯利康 volrustomig 在官方管线（截至 2026-10-30）中的机制表述为 PD-1/CTLA-4 双特异性单抗，详见独立条目。两者是同类机制上的竞争，无头对头数据，不写优劣。",
     "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "ASCO GI 2027 摘要标题上线：卡度尼利相关 480、609、204、TPS333",
+        "grades": [
+          "一手"
+        ],
+        "body": "ASCO Gastrointestinal Cancers Symposium 2027 摘要标题已上线；官方预定标题上线日为 2026-12-15，本站于 2026-12-16 打开核实。这些标题说明 2027 年 1 月 ASCO GI 将报告哪些卡度尼利相关消化道肿瘤研究，目前只有题目，没有摘要正文，也没有结果数字。\n\n常规摘要正文解禁：程序字段 abstractReleaseDate＝2027-01-19 08:00 UTC＝北京 2027-01-19 16:00；页面占位文字 Jan 19 at 05:00 PM ET＝北京 2027-01-20 06:00。两种官方写法并列。TPS 为 Trials in Progress（在研试验）。\n\n480（壁报；17478 / E25）：LM-302, cadonilimab, S-1 and intraperitoneal paclitaxel as conversion therapy for claudin 18.2-positive gastric/gastroesophageal junction adenocarcinoma with peritoneal metastasis: DRAGON-12 trial.\n609（壁报；17479 / C18）：Cadonilimab plus regorafenib as later-line therapy for advanced hepatocellular carcinoma: A prospective, single-arm, phase Ib/II trial.\n204（壁报；17480 / H15）：Cadonilimab combined with chemotherapy for conversion therapy in initially unresectable colorectal cancer: A prospective exploratory clinical study.\nTPS333（Trials in Progress 壁报；17489 / N15）：Chidamide plus fruquintinib and cadonilimab in refractory metastatic colorectal cancer: A single-arm, open-label phase Ib/II study.",
+        "sources": [
+          {
+            "label": "ASCO GI 首页（Abstract Titles Available；官方预定标题上线日 2026-12-15；2026-12-16 打开核实）",
+            "url": "https://www.asco.org/gi/",
+            "grade": "一手"
+          },
+          {
+            "label": "ASCO GI 2027 Program Guide",
+            "url": "https://meetings.asco.org/meetings/2027-asco-gastrointestinal-cancers-symposium/340/program-guide/scheduled-sessions",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "title": "ClinicalTrials.gov 首次发布 NCT07994649（CCGLC-021）：卡度尼利经肝动脉输注联合洛铂-雷替曲塞 HAIC 与仑伐替尼，不可切除肝细胞癌转化治疗 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-15 首次发布 NCT07994649（简称 CCGLC-021；机构方案号 TJ-IRB202611114）；本站于 2026-12-16 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。这是研究者发起研究。\n\n官方简题：Hepatic Arterial Infusion of Cadonilimab Plus Lobaplatin-Raltitrexed HAIC and Lenvatinib for Unresectable Hepatocellular Carcinoma。设计为开放、单臂 II 期；状态尚未招募。申办方同济医院（Tongji Hospital），研究者发起。合作方列 Akeso Biopharma、正大天晴南京顺欣、贵州益佰。\n\n卡度尼利 125 mg 经肝动脉导管输注，联合洛铂-雷替曲塞 HAIC 与仑伐替尼，用于初始不可切除肝细胞癌的转化治疗；前 6 例为固定剂量安全性导入。主要终点：MDT 判定的转化成功率。估计开始 2026-12-10（ESTIMATED）。计划入组 40 例（ESTIMATED）。估计完成日不进「即将到来」。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07994649（首次发布日 2026-12-15；2026-12-16 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07994649",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2022-06",
         "title": "附条件批准：二线及以后复发或转移宫颈癌，单药",
@@ -2928,12 +2970,29 @@
       "NCT07899086",
       "GSK5764227",
       "risvutatug rezetecan",
-      "GSK'227"
+      "GSK'227",
+      "NCT07996521",
+      "HS-20093-312"
     ],
-    "updated": "2026-11-10",
-    "status": "翰森申办的 NCT07899086 计划 2026-11-10 开始，截至 2026-11-10 仍尚未招募，最后更新 2026-10-27。I 期不计入依沃西 II 至 III 期清单。",
+    "updated": "2026-12-16",
+    "status": "ClinicalTrials.gov 于 2026-12-15 首次发布 NCT07996521（HS-20093-312）：公司申办的一线非鳞 NSCLC III 期，本登记不含依沃西，与 NCT07899086 不是同一研究；见本条目 2026-12-15 条。翰森申办的 NCT07899086 计划 2026-11-10 开始，截至 2026-11-10 仍尚未招募，最后更新 2026-10-27。I 期不计入依沃西 II 至 III 期清单。",
     "summary": "HS-20093 即 GSK'227（risvutatug rezetecan，GSK5764227），靶点是 B7-H3。存在两条联用路径：Summit 与 GSK 的非独家 I/II 期，以及翰森在中国申办的 I 期。翰森同时把 HS-20093 与恒瑞 SHR-4610 做跨公司联用申报（小细胞肺癌），两边都在押。",
     "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "ClinicalTrials.gov 首次发布 NCT07996521（HS-20093-312）：HS-20093 联合阿得贝利单抗对照替雷利珠单抗联合化疗，一线非鳞 NSCLC III 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-15 首次发布 NCT07996521（机构方案号 HS-20093-312）；本站于 2026-12-16 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。本登记不含依沃西。与 NCT07899086（HS-20093 联合依沃西的 I 期）不是同一研究。\n\n官方简题：A Phase III Study of HS-20093 Injection in Combination With Adebrelimab Versus Tislelizumab in Combination With Chemotherapy as First-line Treatment in Patients With Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer Without Actionable Genomic Alterations。设计为多中心、随机、开放、对照 III 期；状态尚未招募。申办方翰森（Hansoh BioMedical R&D Company）。\n\n试验组：HS-20093 8.0 mg/kg 联合阿得贝利单抗 1200 mg，Q3W。对照组：替雷利珠单抗 200 mg 联合培美曲塞及卡铂或顺铂。主要终点：BICR 评估的 PFS。估计开始 2027-01-31（ESTIMATED）。计划入组 450 例（ESTIMATED）。估计完成日不进「即将到来」。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07996521（首次发布日 2026-12-15；2026-12-16 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07996521",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-09-09",
         "title": "Summit 与 GSK 的非独家 I/II 期开始",
@@ -4187,12 +4246,34 @@
       "LBA5",
       "NCT06132958",
       "ENGOT-EN23",
-      "GOG-3095"
+      "GOG-3095",
+      "LBA348",
+      "ASCO GI 2027"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-16",
     "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。GS1-8 官方摘要正文已解禁，2026-12-10 打开，见时间线 2026-12-09 条。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。另有科伦博泰申办的单臂 II 期 SKB264-II-22（NCT07977671）于 2026-12-07 首次发布：SKB264 联合 SKB118，用于局部晚期或转移性胆道癌，见本条目 2026-12-07 条。本登记页未写 CR-001。 ClinicalTrials.gov 于 2026-12-10 首次发布 NCT07986173（SKB264-Ⅱ-23）。科伦博泰 2026-12-10 港交所自愿公告补出 GS1-8 会后公司稿 OS HR 0.66（0.44–1.00，尚未成熟）。",
     "summary": "这是「用 ADC 替掉化疗、搭在 K药上」的路径，和依沃西代表的「换掉 K药本身」不是同一件事，但抢的是 ADC2.0 组合里的免疫骨架位置。科伦博泰还在中国进行 CR-001（SKB118）联合 sac-TMT 的多项 II 期，读出时点见 Crescent 条目，不在本页重复。",
     "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "ASCO GI 2027 LBA348：TroFuse-015 摘要标题上线（sac-TMT 对照 TPC，既往治疗的晚期胃食管腺癌）",
+        "grades": [
+          "一手"
+        ],
+        "body": "ASCO Gastrointestinal Cancers Symposium 2027 摘要标题已上线；官方预定标题上线日为 2026-12-15，本站于 2026-12-16 打开核实。目前只有题目，没有摘要正文，也没有结果数字。\n\nLBA348 列入 Oral Abstract Session A: Cancers of the Esophagus and Stomach（场次 17475），口头报告；展示时刻北京时间 2027-01-22 00:25–00:35。\n\n官方标题：Sacituzumab tirumotecan (sac-TMT) vs treatment of physician’s choice (TPC) for previously treated advanced gastroesophageal adenocarcinoma (GEA): Phase 3 TroFuse-015 study.\n\n正文解禁按 LBA 页占位文字为 Jan 21 at 10:00 AM ET＝北京 2027-01-21 23:00。\n\n这是 TroFuse-015 的会议报告标题。标题本身不含疗效数字。",
+        "sources": [
+          {
+            "label": "ASCO GI 2027 LBA348 详情页（标题层；官方预定标题上线日 2026-12-15；2026-12-16 打开核实）",
+            "url": "https://meetings.asco.org/abstracts-presentations/272171/",
+            "grade": "一手"
+          },
+          {
+            "label": "ASCO GI 首页",
+            "url": "https://www.asco.org/gi/",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-10",
         "title": "ClinicalTrials.gov 首次发布 NCT07986173（SKB264-Ⅱ-23）：SKB264 联合 SKB118，尿路上皮癌和前列腺癌 II 期",
@@ -4586,12 +4667,53 @@
       "DUBHE-C-301",
       "QUEEN-NATURE",
       "PS13-2",
-      "NCT06786026"
+      "NCT06786026",
+      "NCT07994376",
+      "615",
+      "127",
+      "130",
+      "TPS721",
+      "ASCO GI 2027"
     ],
-    "updated": "2026-12-09",
-    "status": "ClinicalTrials.gov 于 2026-12-09 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌单臂 II 期，见本条目 2026-12-09 条。一线宫颈癌补充申请已于 2026-05 获 CDE 受理。NSCLC、鼻咽癌、局限期小细胞肺癌等 III 期进行中。SABCS 2026 常规摘要已于 2026-11-23 解禁：PS13-2（QUEEN-NATURE）臂 1 已有读出，见本条目 2026-11-23 条；P4-12-01 仍在入组，摘要没有疗效数字。齐鲁 2026-11-10 稿当时只预告了题目和场次，并写完整数据将于大会期间发布。ESMO Asia Congress 2026 官方摘要 486P 为局部晚期宫颈癌新辅助探索（ChiCTR2500105737）：16 例入组，13 例完成 3 个周期并手术，pCR 38.5%，ORR 100%；摘要写试验仍在入组和随访。另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。",
+    "updated": "2026-12-16",
+    "status": "ASCO GI 2027 摘要标题已上线：本条目相关 615、127、130、TPS721；目前只有题目。详见本条目 2026-12-16 条。ClinicalTrials.gov 于 2026-12-15 首次发布 NCT07994376：研究者发起的 QL1706 联合 TACE 与贝伐珠单抗转化治疗单臂 II 期，见本条目 2026-12-15 条。ClinicalTrials.gov 于 2026-12-09 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌单臂 II 期，见本条目 2026-12-09 条。一线宫颈癌补充申请已于 2026-05 获 CDE 受理。NSCLC、鼻咽癌、局限期小细胞肺癌等 III 期进行中。SABCS 2026 常规摘要已于 2026-11-23 解禁：PS13-2（QUEEN-NATURE）臂 1 已有读出，见本条目 2026-11-23 条；P4-12-01 仍在入组，摘要没有疗效数字。齐鲁 2026-11-10 稿当时只预告了题目和场次，并写完整数据将于大会期间发布。ESMO Asia Congress 2026 官方摘要 486P 为局部晚期宫颈癌新辅助探索（ChiCTR2500105737）：16 例入组，13 例完成 3 个周期并手术，pCR 38.5%，ORR 100%；摘要写试验仍在入组和随访。另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。",
     "summary": "QL1706 是 MabPair 形式的 PD-1 加 CTLA-4 组合抗体，不是双抗分子，但在宫颈癌一线和二线与卡度尼利正面竞争。一线 III 期的总生存数字，第 3 期周报曾只见到二手报道并标为未核实；后来用齐鲁制药 2026-10-27 新闻（披露 ESMO 2026 口头报告）补上对照、中位值和风险比，属于核实升级，不是数字打架。",
     "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "ASCO GI 2027 摘要标题上线：QL1706 相关 615、127、130、TPS721",
+        "grades": [
+          "一手"
+        ],
+        "body": "ASCO Gastrointestinal Cancers Symposium 2027 摘要标题已上线；官方预定标题上线日为 2026-12-15，本站于 2026-12-16 打开核实。这些标题说明 2027 年 1 月 ASCO GI 将报告哪些 QL1706 相关消化道肿瘤研究，目前只有题目，没有摘要正文，也没有结果数字。\n\n常规摘要正文解禁：程序字段 abstractReleaseDate＝2027-01-19 08:00 UTC＝北京 2027-01-19 16:00；页面占位文字 Jan 19 at 05:00 PM ET＝北京 2027-01-20 06:00。两种官方写法并列。TPS 为 Trials in Progress（在研试验）。\n\n615（壁报；17479 / C24）：Neoadjuvant iparomlimab and tuvonralimab (QL1706) plus lenvatinib for resectable hepatocellular carcinoma (HCC) at high risk of recurrence: A prospective, single-arm, phase II study (INTENT).\n127（壁报；17480 / E16）：Neoadjuvant iparomlimab and tuvonralimab (QL1706) combined with total neoadjuvant therapy (TNT) in pMMR/MSS locally advanced rectal cancer (LARC): A prospective, single-arm, phase II study (QUARTZ).\n130（壁报；17480 / E19）：Neoadjuvant chemoradiotherapy followed by QL1706 plus CAPOX in locally advanced rectal cancer (LARC): A prospective phase II trial.\nTPS721（Trials in Progress 壁报；17488 / P4）：Innovative quadruple strategy of QL1706 (iparomlimab and tuvonralimab) plus lenvatinib, HAIC, and SBRT as first-line treatment for hepatocellular carcinoma with portal vein tumor thrombus: A single-arm phase II trial design (UHCC-A1c).",
+        "sources": [
+          {
+            "label": "ASCO GI 首页（Abstract Titles Available；官方预定标题上线日 2026-12-15；2026-12-16 打开核实）",
+            "url": "https://www.asco.org/gi/",
+            "grade": "一手"
+          },
+          {
+            "label": "ASCO GI 2027 Program Guide",
+            "url": "https://meetings.asco.org/meetings/2027-asco-gastrointestinal-cancers-symposium/340/program-guide/scheduled-sessions",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "title": "ClinicalTrials.gov 首次发布 NCT07994376：QL1706 联合 TACE 与贝伐珠单抗，初始不可切除肝细胞癌转化治疗 II 期",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-15 首次发布 NCT07994376（机构方案号 B2026-565R）；本站于 2026-12-16 打开并核对登记页。这是登记库首次上线，不是疗效读出，也不是注册结论。这是研究者发起研究。\n\n官方简题：Iparomlimab and Tuvonralimab Combined With TACE and Bevacizumab as Conversion Therapy for Initially Unresectable Hepatocellular Carcinoma。设计为单中心、单臂 II 期；状态尚未招募。申办方上海中山医院（Shanghai Zhongshan Hospital），研究者发起。\n\nQL1706 7.5 mg/kg Q3W，联合按需 TACE 与贝伐珠单抗，用于初始不可切除 CNLC IIb–IIIa 期肝细胞癌的转化治疗；术后辅助 QL1706 联合贝伐珠单抗。主要终点：ORR（至 24 周）。估计开始 2026-12-30（ESTIMATED）。计划入组 46 例（ESTIMATED）。估计完成日不进「即将到来」。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07994376（首次发布日 2026-12-15；2026-12-16 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07994376",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-09",
         "title": "ClinicalTrials.gov 首次发布 NCT07982637：研究者发起的 QL1706 联合仑伐替尼与 TILA-TACE 一线局部晚期肝细胞癌 II 期",
