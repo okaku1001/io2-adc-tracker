@@ -2058,10 +2058,25 @@
       "IIT",
       "注册性"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-18",
     "status": "截至本次写入，可核清单为 II 至 III 期 141 项（纳入 2026-11-24 首次发布的 NCT07955363）、注册性或 III 期 17 项。康方官网产品中心中英文页写依沃西已针对 40 多项适应症开展近 100 项临床研究，其中 17 项注册性/III 期，包括 7 项国际多中心注册性 III 期。这是官网产品介绍口径，不能改写已核的逐条清单，也不能与 2026 中报「联合疗法超过 60 项、覆盖超过 40 个适应症、17 项注册性 II/III、8 项头对头」直接划等号。 SABCS 2026 常规摘要 P4-10-04 为 Cedars-Sinai 单中心新辅助 II 期（NCT07017673）的中期病理数据，不是 HARMONi-BC1，也不改变上述清单计数。",
     "summary": "公司关于「注册性或 III 期、国际多中心、头对头」的数字，要按时间线读，不是把不同月份的说法当成互相否定的口径冲突。能看清的主干是：试验在增加，公司数字大体上随之走高；同一周里出现回落，或「超过 17」和「超过 18」并用时，才需要单独说明。「60 项」是康方中报「超过 60 项联合疗法临床试验」（全阶段），不是 II 至 III 期数。「80 项」或「87 项」对不上任何一种严格口径。",
     "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "ClinicalTrials.gov 首次发布 NCT07999797（GECP 25/01_SABINE）：Fundación GECP 申办的依沃西联合卡铂和紫杉醇新辅助治疗可切除 NSCLC 的 II 期单臂研究",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-17 首次发布 NCT07999797（机构方案号 GECP 25/01_SABINE；次要编号 CTIS 2026-525303-27-00；简称 SABINE）；本站于 2026-12-18 打开并核对登记页。这是该试验在 ClinicalTrials.gov 的首次上线，不是疗效读出，也不是注册结论。申办方 Fundación GECP（OTHER）；负责方类型 SPONSOR。登记合作方栏未列康方或 Summit。\n\n官方简题：Study Of Ivonescimab In Neoadjuvant Treatment For Non-small Cell Lung Cancer Patients。正式题：A Phase II Clinical Trial of Neoadjuvant Treatment With Ivonescimab and Chemotherapy For Starge IIA-IIB-IIIA And IIIB (T3N2) Non-small Cell Lung Cancert (NSCLC) Patients。\n\n人群：既往未治疗、组织学或细胞学确诊的可切除 IIA、IIB、IIIA、IIIB（仅 T3N2）期 NSCLC（按 IASLC 第 9 版分期）；ECOG 0–1。设计为 II 期、单臂、开放标签、多中心（PHASE2；SINGLE_GROUP；allocation NA；masking NONE）。\n\n干预：新辅助 3 周期依沃西 + 卡铂 + 紫杉醇，每 21 天一次，之后手术。化疗为紫杉醇（paclitaxel）200 mg/m2 + 卡铂（carboplatin）AUC6，Q3W。登记的干预描述中，依沃西剂量句止于 “The recommended dose of ivonescimab was determined to be 20 mg/kg Q3W based on the large body”，该句在登记文本中截断。\n\n主要终点：ITT 人群病理完全缓解率（pCR），定义为术后肺和淋巴结无残留肿瘤。次要终点：12 个月 EFS 率、12 个月 OS 率、降期率、R0 切除率。研究中心：登记列出 26 个地点，西班牙 24 个、爱尔兰 2 个；登记未给各中心状态。\n\n状态尚未招募（NOT_YET_RECRUITING）；计划入组 49 例（ESTIMATED）。首次提交 2026-11-23，首次发布 2026-12-17（ACTUAL）。估计开始 2026-12-15（ESTIMATED），估计主要完成 2030-08-30（ESTIMATED），估计研究完成 2031-04-30（ESTIMATED）；hasResults 为 false。估计开始日不等于已开中心。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07999797（首次发布日 2026-12-17；2026-12-18 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07999797",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-10",
         "title": "ClinicalTrials.gov 首次发布 NCT07986563：芝加哥大学研究者发起的新辅助依沃西联合化疗 II 期，HPV 阳性头颈鳞癌",
