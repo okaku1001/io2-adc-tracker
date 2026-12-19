@@ -280,7 +280,7 @@
       "NCT05184712",
       "CTR20213079"
     ],
-    "updated": "2026-06-18",
+    "updated": "2026-12-19",
     "status": "已读出最终 OS，并作为 2024-05-24 中国首个获批适应症的依据。",
     "summary": "HARMONi-A（NCT05184712 / CTR20213079）入组 322 人。最终 OS：中位随访 32.5 个月，中位 OS 16.8 对 14.1 个月，分层 HR 0.74（95%CI 0.58–0.95），P=0.02；30 个月 OS 率 29.1% 对 18.4%；3 级及以上 TEAE 67.1% 对 54.7%。全球 HARMONi 研究同一适应症，但是独立试验，OS 结果不能互相替代。",
     "timeline": [
@@ -313,6 +313,21 @@
           },
           {
             "label": "康方新闻 2026-06-18",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "ClinicalTrials.gov 登记更新 NCT05184712（HARMONi-A / AK112-301）：状态更新为已完成，研究完成日为 2026-05-28（实际）",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-18 发布 NCT05184712（方案号 AK112-301，HARMONi-A）的登记更新；登记方提交日 2026-12-11，本站于 2026-12-19 打开核对。\n\n总体状态由先前的进行中、不再招募（ACTIVE_NOT_RECRUITING）更新为已完成（COMPLETED）；研究完成日由先前的 2026-09（估计）更新为 2026-05-28（实际）。\n\n申办方 Akeso（INDUSTRY）；III 期（PHASE3）；入组 322 例（实际）。开始日仍为 2022-01-25（实际），主要完成日仍为 2023-03-10（实际）；hasResults 为 false。\n\n这是登记状态和研究完成日期的记录更新，不是新的疗效读出或结果公布。无新的疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05184712（登记更新发布日 2026-12-18；2026-12-19 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT05184712",
             "grade": "一手"
           }
         ]
@@ -2359,8 +2374,8 @@
       "CTR20263290",
       "AK112-216"
     ],
-    "updated": "2026-11-13",
-    "status": "Summit 于 2026-10-19 宣布开中心，第三季度称已开始入组。主要完成估计 2029-04-12。",
+    "updated": "2026-12-19",
+    "status": "Summit 于 2026-10-19 宣布开中心，第三季度称已开始入组。主要完成估计 2029-04-12。ClinicalTrials.gov 于 2026-12-18 发布的登记更新显示，NCT07877194 状态为招募中（RECRUITING），实际开始日 2026-10-28。",
     "summary": "这是随机 II 期，约 100 人，五组设计，主要终点是 ORR 和安全性。对照是纳武利尤单抗联合伊匹木单抗（O 药加 Y 药），不是「O 药加 I 药」——在中文语境里，I 药常被用来称度伐利尤单抗。它和 ESMO 3592O 的一线低危单药研究不是同一人群。",
     "timeline": [
       {
@@ -2424,6 +2439,21 @@
           {
             "label": "ClinicalTrials.gov NCT05536141（末次更新发布日 2026-11-13）",
             "url": "https://clinicaltrials.gov/study/NCT05536141",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "ClinicalTrials.gov 登记更新 NCT07877194（SMT112-216）：状态由尚未招募更新为招募中",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-18 发布 NCT07877194（方案号 SMT112-216）的登记更新；登记方提交日 2026-12-11，本站于 2026-12-19 打开核对。\n\n简题：A Clinical Study of Ivonescimab in Combination With Cadonilimab or Ipilimumab for Advanced Renal Cancer。申办方 Summit Therapeutics（INDUSTRY）；II 期（PHASE2）；计划入组 100 例（估计）。\n\n总体状态由先前的尚未招募（NOT_YET_RECRUITING）更新为招募中（RECRUITING）。登记显示实际开始日 2026-10-28（实际），估计主要完成 2029-04-12（估计），估计完成 2029-12-12（估计）；hasResults 为 false。\n\n这是登记招募状态更新，不是疗效读出。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07877194（登记更新发布日 2026-12-18；2026-12-19 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07877194",
             "grade": "一手"
           }
         ]
@@ -3254,10 +3284,25 @@
       "AK138D1",
       "NCT07560124"
     ],
-    "updated": "2026-06-15",
-    "status": "联合或不联合依沃西的乳腺癌 Ib/II 期 NCT07560124，尚未招募（以当时材料为准）。尚无随机疗效数据。",
+    "updated": "2026-12-19",
+    "status": "联合或不联合依沃西的乳腺癌 Ib/II 期 NCT07560124（AK138D1-202）：ClinicalTrials.gov 于 2026-12-18 发布的登记更新显示，状态为招募中（RECRUITING），实际开始日 2026-06-11。尚无随机疗效数据。",
     "summary": "AK138D1 是 HER3 ADC，已与依沃西联用进入早期临床。目前还没有可以拿来讨论疗效的随机数据。",
     "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "ClinicalTrials.gov 登记更新 NCT07560124（AK138D1-202）：状态由尚未招募更新为招募中",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-18 发布 NCT07560124（方案号 AK138D1-202）的登记更新；登记方提交日 2026-12-11，本站于 2026-12-19 打开核对。\n\n简题：A Study of AK138D1 Alone or in Combination With Ivonescimab in Advanced Breast Cancer。申办方 Akeso（INDUSTRY）；Ib/II 期（PHASE1 / PHASE2）；计划入组 286 例（估计）。\n\n总体状态由先前的尚未招募（NOT_YET_RECRUITING）更新为招募中（RECRUITING）。登记显示实际开始日 2026-06-11（实际），估计主要完成 2028-06-06（估计），估计完成 2030-09-14（估计）；hasResults 为 false。\n\n这是登记招募状态更新，不是疗效读出。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07560124（登记更新发布日 2026-12-18；2026-12-19 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07560124",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-06-15",
         "title": "AK138D1 联合或不联合依沃西的乳腺癌 Ib/II 期见诸新闻",
@@ -3346,8 +3391,8 @@
       "NCT07939919",
       "AK158D1-101"
     ],
-    "updated": "2026-11-16",
-    "status": "AK158D1 是 EGFR/TROP2 双抗 ADC，2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。",
+    "updated": "2026-12-19",
+    "status": "AK158D1 是 EGFR/TROP2 双抗 ADC，2026 年 7 月递交临床试验申请，9 月获批 I 期的标题已核对。首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。ClinicalTrials.gov 于 2026-12-18 发布的登记更新显示，该试验仍为尚未招募（NOT_YET_RECRUITING），估计开始日调整为 2027-03-16（估计）。",
     "summary": "AK158D1 是 EGFR/TROP2 双抗 ADC。首次人体 I 期尚未招募，尚无可以拿来讨论疗效的随机数据。",
     "timeline": [
       {
@@ -3374,6 +3419,21 @@
         "sources": [
           {
             "label": "ClinicalTrials.gov NCT07939919（首次发布日 2026-11-16；2026-11-26 查阅）",
+            "url": "https://clinicaltrials.gov/study/NCT07939919",
+            "grade": "一手"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "ClinicalTrials.gov 登记更新 NCT07939919（AK158D1-101）：仍为尚未招募，估计开始日由 2026-11-16 调整为 2027-03-16",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-18 发布 NCT07939919（方案号 AK158D1-101）的登记更新；登记方提交日 2026-12-17，本站于 2026-12-19 打开核对。\n\n简题：A Study of AK158D1 in Advanced Solid Tumors。申办方 Akeso（INDUSTRY）；I 期（PHASE1）；计划入组 349 例（估计）。\n\n总体状态仍为尚未招募（NOT_YET_RECRUITING）；估计开始日由先前的 2026-11-16（估计）调整为 2027-03-16（估计）。估计主要完成 2028-04-30（估计），估计完成 2030-04-30（估计）；hasResults 为 false。\n\n这是登记估计开始日期的调整，试验仍处于尚未招募状态，不是疗效读出。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07939919（登记更新发布日 2026-12-18；2026-12-19 打开核对）",
             "url": "https://clinicaltrials.gov/study/NCT07939919",
             "grade": "一手"
           }
@@ -4267,10 +4327,25 @@
       "NCT07998107",
       "SKB264-SSIP-038"
     ],
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "status": "本条目此前按约 17 项 III 期记录 TroFuse 系列；默沙东 2026-11-20 稿写 currently consists of 18 ongoing global Phase 3 trials，两套口径并列，不改写成唯一计数。科伦 2026-10-27 称 Lung06 已被 CDE 受理。TroFuse-005（子宫内膜癌）获 FDA 优先审评，PDUFA 2027-06-15。TroFuse-015（三线及以后胃食管腺癌）公司稿称已达到总生存期主要终点，PFS 次要终点未达到，具体数字未给。 TroFuse-005 亚洲入组人群将于 ESMO Asia Congress 2026 LBA5（2026-12-04 14:15–14:25 SGT，Hall 407）报告。截至 2026-11-30，官方目录已有标题、未见摘要正文。官方摘要正文已于 2026-12-03 00:05 SGT（北京时间同日 00:05）解禁后可见：在中国、日本、马来西亚、新加坡和韩国入组 166 例（sac-TMT 78 例，TPC 88 例），数据截止与已核全球分析同为 2026-03-23；PFS 中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；OS 中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值，不是一次新的注册主要分析，也不是 12-04 专场的会上更新。已核全球分析（776 例；PFS 7.2 对 3.9 个月，HR 0.59；OS 19.0 对 12.1 个月，HR 0.68）并列保留，详见 2026-12-03 时间线条目。 SABCS 2026 GS1-8（OptiTROP-Breast03）目前只见到官方标题，正文禁运至报告当日（当地 2026-12-09 General Session 1），因此没有可写的疗效或安全性数字。GS1-8 官方摘要正文已解禁，2026-12-10 打开，见时间线 2026-12-09 条。 另有武汉大学中南医院申办的研究者发起单臂 II 期 Gyn-QS（NCT07974707）于 2026-12-04 首次发布：QL1706 联合 sac-TMT，用于复发或转移罕见病理类型妇科肿瘤，见本条目 2026-12-04 条。另有科伦博泰申办的单臂 II 期 SKB264-II-22（NCT07977671）于 2026-12-07 首次发布：SKB264 联合 SKB118，用于局部晚期或转移性胆道癌，见本条目 2026-12-07 条。本登记页未写 CR-001。 ClinicalTrials.gov 于 2026-12-10 首次发布 NCT07986173（SKB264-Ⅱ-23）。科伦博泰 2026-12-10 港交所自愿公告补出 GS1-8 会后公司稿 OS HR 0.66（0.44–1.00，尚未成熟）。 另有同济医院申办的研究者发起随机 II 期 SKB264-SSIP-038（NCT07998107）于 2026-12-16 首次发布：sac-TMT 联合贝伐珠单抗对照研究者选择的单药化疗联合贝伐珠单抗，晚期铂耐药复发卵巢癌，见本条目 NCT07998107 条。",
     "summary": "这是「用 ADC 替掉化疗、搭在 K药上」的路径，和依沃西代表的「换掉 K药本身」不是同一件事，但抢的是 ADC2.0 组合里的免疫骨架位置。科伦博泰还在中国进行 CR-001（SKB118）联合 sac-TMT 的多项 II 期，读出时点见 Crescent 条目，不在本页重复。",
     "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "ClinicalTrials.gov 登记更新 NCT07750704（CTONG2602）：研究者发起的洛拉替尼联合 sac-TMT 一线 ALK 融合阳性 NSCLC II 期，状态更新为招募中",
+        "grades": [
+          "一手"
+        ],
+        "body": "ClinicalTrials.gov 于 2026-12-18 发布 NCT07750704（方案号 CTONG2602）的登记更新；登记方提交日 2026-12-11，本站于 2026-12-19 打开核对。\n\n简题：Lorlatinib Plus Sacituzumab Tirumotecan With Peripheral ctDNA Guidance as First-Line Therapy for ALK Fusion-Positive NSCLC。方案为洛拉替尼（lorlatinib）联合芦康沙妥珠单抗（sac-TMT），在外周 ctDNA 指导下用于 ALK 融合阳性 NSCLC 一线治疗。\n\n申办方 Guangdong Association of Clinical Trials（广东省临床试验协会，OTHER），研究者发起研究；II 期（PHASE2）；计划入组 153 例（估计）。\n\n该登记首次发布于 2026-08-06（实际）。此次总体状态由先前的尚未招募（NOT_YET_RECRUITING）更新为招募中（RECRUITING）；登记显示实际开始日 2026-11-30（实际），估计主要完成 2029-09（估计），估计完成 2030-03（估计）；hasResults 为 false。\n\n这是研究者发起研究的登记招募状态更新，不是疗效读出。无疗效数字。",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07750704（登记更新发布日 2026-12-18；2026-12-19 打开核对）",
+            "url": "https://clinicaltrials.gov/study/NCT07750704",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-12-16",
         "title": "ASCO GI 2027 LBA348：TroFuse-015 摘要标题上线（sac-TMT 对照 TPC，既往治疗的晚期胃食管腺癌）",

@@ -5,7 +5,42 @@
   <link>https://okaku1001.github.io/io2-adc-tracker/</link>
   <description>以康方生物已公布的成药、管线和平台技术为底盘，记录已核临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。</description>
   <language>zh-cn</language>
-  <lastBuildDate>2026-12-18</lastBuildDate>
+  <lastBuildDate>2026-12-19</lastBuildDate>
+    <item>
+  <title>ClinicalTrials.gov 登记更新 NCT05184712（HARMONi-A / AK112-301）：状态更新为已完成，研究完成日为 2026-05-28（实际）</title>
+  <link>https://okaku1001.github.io/io2-adc-tracker/entries/harmoni-a.html#ev-2026-12-18-0</link>
+  <guid>https://okaku1001.github.io/io2-adc-tracker/entries/harmoni-a.html#ev-2026-12-18-0#2026-12-19</guid>
+  <pubDate>2026-12-19</pubDate>
+  <description>登记库于 2026-12-18 发布更新，2026-12-19 打开核对。总体状态更新为已完成（COMPLETED），研究完成日为 2026-05-28（实际）。这是登记状态和研究完成日期的记录更新，不是新的疗效读出或结果公布。</description>
+</item>
+    <item>
+  <title>ClinicalTrials.gov 登记更新 NCT07560124（AK138D1-202）：状态由尚未招募更新为招募中</title>
+  <link>https://okaku1001.github.io/io2-adc-tracker/entries/ak138d1.html#ev-2026-12-18-0</link>
+  <guid>https://okaku1001.github.io/io2-adc-tracker/entries/ak138d1.html#ev-2026-12-18-0#2026-12-19</guid>
+  <pubDate>2026-12-19</pubDate>
+  <description>登记库于 2026-12-18 发布更新，2026-12-19 打开核对。AK138D1-202 晚期乳腺癌 Ib/II 期，总体状态由尚未招募更新为招募中（RECRUITING）；实际开始日 2026-06-11。这是登记招募状态更新，不是疗效读出。</description>
+</item>
+    <item>
+  <title>ClinicalTrials.gov 登记更新 NCT07877194（SMT112-216）：状态由尚未招募更新为招募中</title>
+  <link>https://okaku1001.github.io/io2-adc-tracker/entries/smt112-216.html#ev-2026-12-18-0</link>
+  <guid>https://okaku1001.github.io/io2-adc-tracker/entries/smt112-216.html#ev-2026-12-18-0#2026-12-19</guid>
+  <pubDate>2026-12-19</pubDate>
+  <description>登记库于 2026-12-18 发布更新，2026-12-19 打开核对。SMT112-216 晚期肾透明细胞癌 II 期，总体状态由尚未招募更新为招募中（RECRUITING）；实际开始日 2026-10-28。这是登记招募状态更新，不是疗效读出。</description>
+</item>
+    <item>
+  <title>ClinicalTrials.gov 登记更新 NCT07750704（CTONG2602）：研究者发起的洛拉替尼联合 sac-TMT 一线 ALK 融合阳性 NSCLC II 期，状态更新为招募中</title>
+  <link>https://okaku1001.github.io/io2-adc-tracker/entries/sac-tmt.html#ev-2026-12-18-0</link>
+  <guid>https://okaku1001.github.io/io2-adc-tracker/entries/sac-tmt.html#ev-2026-12-18-0#2026-12-19</guid>
+  <pubDate>2026-12-19</pubDate>
+  <description>登记库于 2026-12-18 发布更新，2026-12-19 打开核对。CTONG2602 研究者发起的洛拉替尼联合 sac-TMT 一线 ALK 融合阳性 NSCLC II 期，总体状态更新为招募中（RECRUITING）；实际开始日 2026-11-30。这是登记招募状态更新，不是疗效读出。</description>
+</item>
+    <item>
+  <title>ClinicalTrials.gov 登记更新 NCT07939919（AK158D1-101）：仍为尚未招募，估计开始日由 2026-11-16 调整为 2027-03-16</title>
+  <link>https://okaku1001.github.io/io2-adc-tracker/entries/ak158d1.html#ev-2026-12-18-0</link>
+  <guid>https://okaku1001.github.io/io2-adc-tracker/entries/ak158d1.html#ev-2026-12-18-0#2026-12-19</guid>
+  <pubDate>2026-12-19</pubDate>
+  <description>登记库于 2026-12-18 发布更新，2026-12-19 打开核对。AK158D1-101 仍为尚未招募（NOT_YET_RECRUITING），估计开始日由 2026-11-16 调整为 2027-03-16（估计）。这是登记估计开始日期的调整，不是疗效读出。</description>
+</item>
     <item>
   <title>ClinicalTrials.gov 首次发布 NCT07999797（GECP 25/01_SABINE）</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ivonescimab-trials.html#ev-2026-12-17-0</link>
