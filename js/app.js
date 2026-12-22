@@ -1014,12 +1014,14 @@
 
 /* Entry timeline: open the folded older events when a link points inside them (clarity step 6 preview). */
 (function () {
-  var more = document.querySelector("details.timeline-more");
-  if (!more) return;
+  var mores = document.querySelectorAll("details.timeline-more");
+  if (!mores.length) return;
   function openFor(id) {
     if (!id) return;
     var el = document.getElementById(id);
-    if (el && more.contains(el) && !more.open) more.open = true;
+    if (!el) return;
+    var more = el.closest("details.timeline-more");
+    if (more && !more.open) more.open = true;
   }
   function fromHash() {
     var h = (location.hash || "").slice(1);

@@ -698,6 +698,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     "header"
     "verified"
     "status"
+    "statusdetail"
     "upcoming"
     "summary"
     "clinical"
@@ -1077,6 +1078,7 @@ table.data th { background: var(--chip); font-weight: 600; }
       "header toc"
       "verified toc"
       "status toc"
+      "statusdetail toc"
       "upcoming toc"
       "summary toc"
       "clinical toc"
@@ -4221,13 +4223,13 @@ a.day-ref {
     "header"
     "verified"
     "status"
+    "statusdetail"
     "upcoming"
     "summary"
     "clinical"
     "toc"
     "timeline"
     "timelinemore"
-    "statusdetail"
     "impact"
     "related"
     "updated";
@@ -4238,12 +4240,12 @@ a.day-ref {
       "header toc"
       "verified toc"
       "status toc"
+      "statusdetail toc"
       "upcoming toc"
       "summary toc"
       "clinical toc"
       "timeline toc"
       "timelinemore toc"
-      "statusdetail toc"
       "impact toc"
       "related toc"
       "updated toc";
@@ -4323,4 +4325,48 @@ a.day-ref {
     margin-left: 0;
     justify-content: flex-end;
   }
+}
+
+/* Follow-up 2026-12-22 preview */
+/* Pinned key results kept visible between folded groups */
+.timeline-pinned {
+  grid-area: timelinemore;
+  margin: 0.2rem 0 0.6rem;
+}
+/* Upcoming on the daily index: readable text colour and link affordance */
+.page-daily-index .upcoming-track .date-rail .when { color: var(--ink-soft); font-size: 0.82rem; }
+.page-daily-index .upcoming-track .rail-title { color: var(--ink); font-size: 0.95rem; font-weight: 600; }
+.page-daily-index .upcoming-track a.rail-title { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-underline-offset: 0.18em; }
+.page-daily-index .upcoming-track a.rail-title:hover { color: var(--accent); }
+
+/* Follow-up 2026-12-22: narrow pipeline names stay horizontal; search panel opaque */
+@media (max-width: 480px) {
+  .guide-mod > .guide-mod-head {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "kicker" "name" "meta";
+    row-gap: 0.18rem;
+  }
+  .guide-mod > .guide-mod-head .guide-mod-meta {
+    justify-self: start;
+    text-align: left;
+  }
+  .guide-mod > .guide-mod-head .guide-mod-name {
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+}
+.site-search-panel,
+[data-theme="dark"] .site-search-panel {
+  background: var(--bg-elev);
+}
+
+/* Follow-up round 2 2026-12-22: keep folded groups and pinned key results in one stacked timeline block */
+.timeline-block {
+  grid-area: timeline;
+  min-width: 0;
+  max-width: 100%;
+}
+.timeline-block > .timeline-more,
+.timeline-block > .timeline-pinned {
+  grid-area: auto;
 }
