@@ -1011,3 +1011,26 @@
     });
   }
 })();
+
+/* Entry timeline: open the folded older events when a link points inside them (clarity step 6 preview). */
+(function () {
+  var more = document.querySelector("details.timeline-more");
+  if (!more) return;
+  function openFor(id) {
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && more.contains(el) && !more.open) more.open = true;
+  }
+  function fromHash() {
+    var h = (location.hash || "").slice(1);
+    try { h = decodeURIComponent(h); } catch (e) {}
+    openFor(h);
+  }
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    openFor((a.getAttribute("href") || "").slice(1));
+  }, true);
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+})();

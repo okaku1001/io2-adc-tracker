@@ -4135,3 +4135,192 @@ a.day-ref {
   white-space: normal;
   overflow-wrap: break-word;
 }
+
+/* Home: recent days grouped by date (clarity step 1, 2026-12-21 preview) */
+.page-home .recent-days { margin-top: 0.15rem; }
+.page-home .recent-day { margin: 0; }
+.page-home .recent-day + .recent-day { margin-top: 0.9rem; }
+.page-home .recent-day-h {
+  margin: 0 0 0.1rem;
+  padding: 0.55rem 0 0.1rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.page-home .recent-day-h a {
+  color: inherit;
+  text-decoration: none;
+  display: inline-block;
+  padding: 0.2rem 0;
+}
+.page-home .recent-day-h a:hover { color: var(--accent-2); }
+.page-home .recent-day .story-item {
+  grid-template-columns: minmax(0, 1fr);
+}
+.page-home .recent-day .story-main { min-width: 0; max-width: 100%; }
+.page-home .recent-more {
+  margin: 1.1rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  font-size: 0.92rem;
+}
+.page-home .recent-more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.page-home .recent-day-continues { margin-top: 0.35rem; }
+.page-home .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Title source line: registry id + source under the title (clarity step 2, 2026-12-21 preview) */
+.src-line {
+  display: block;
+  margin: 0.18rem 0 0;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 450;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+.page-home .lead .src-line {
+  margin: -0.25rem 0 0.6rem;
+  font-size: 0.84rem;
+}
+.day-item > p.src-line {
+  margin: 0.1rem 0 0.45rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.day-item > .src-line + .day-grades {
+  margin-top: 0;
+}
+
+/* Entry page clarity step 6 (2026-12-22 preview): short status, folded older timeline, short toc labels */
+.entry-layout {
+  grid-template-areas:
+    "header"
+    "verified"
+    "status"
+    "upcoming"
+    "summary"
+    "clinical"
+    "toc"
+    "timeline"
+    "timelinemore"
+    "statusdetail"
+    "impact"
+    "related"
+    "updated";
+}
+@media (min-width: 980px) {
+  .page-entry .entry-layout {
+    grid-template-areas:
+      "header toc"
+      "verified toc"
+      "status toc"
+      "upcoming toc"
+      "summary toc"
+      "clinical toc"
+      "timeline toc"
+      "timelinemore toc"
+      "statusdetail toc"
+      "impact toc"
+      "related toc"
+      "updated toc";
+  }
+}
+.status-box.status-detail {
+  grid-area: statusdetail;
+  margin-top: 1.6rem;
+  scroll-margin-top: 5rem;
+}
+.status-more {
+  margin: 0.6rem 0 0;
+  font-size: 0.86rem;
+}
+.status-more a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.timeline-more {
+  grid-area: timelinemore;
+  margin: 0.4rem 0 0.6rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.timeline-more > summary {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.2rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  list-style: none;
+}
+.timeline-more > summary::-webkit-details-marker { display: none; }
+.timeline-more > summary::before {
+  content: "＋";
+  margin-right: 0.35rem;
+}
+.timeline-more[open] > summary::before { content: "－"; }
+.timeline-more[open] > summary { margin-bottom: 0.9rem; }
+.timeline-older {
+  border-left: 2px solid var(--line);
+}
+.toc-events .toc-title {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+  overflow-wrap: break-word;
+}
+
+/* Entry header on narrow screens (step 7 preview): keep site name and buttons from overlapping */
+@media (max-width: 979px) {
+  .page-entry .header-inner:has(.status-jump:not([hidden])) {
+    flex-wrap: wrap;
+    row-gap: 0.4rem;
+  }
+  .page-entry .header-inner:has(.status-jump:not([hidden])) .nav {
+    flex: 1 0 100%;
+    margin-left: 0;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 379px) {
+  .page-entry .header-inner {
+    flex-wrap: wrap;
+    row-gap: 0.4rem;
+    padding-left: 0.8rem;
+    padding-right: 0.8rem;
+  }
+  .page-entry .header-inner .nav {
+    flex: 1 0 100%;
+    margin-left: 0;
+    justify-content: flex-end;
+  }
+}
