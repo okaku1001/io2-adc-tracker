@@ -2520,7 +2520,7 @@
     ],
     "updated": "2026-12-22",
     "status": "三个适应症已获批。2026 年版国家医保药品目录载明三项支付范围：含铂化疗失败后的复发或转移性宫颈癌，一线持续、复发或转移性宫颈癌（联合紫杉醇和铂类，可加或不加贝伐珠单抗），以及一线局部晚期不可切除或转移性胃或胃食管结合部腺癌（联合含氟尿嘧啶类和铂类化疗）。协议期 2027-01-01 至 2028-12-31。COMPLUS-5 的登记页预计主要完成日期在 2026-11，计划日期不等于读出。NCT06341335 状态为招募中，登记页最后更新为 2024-06-24，预计主要完成仍写 2026-11。 ESMO Asia Congress 2026 官方摘要（2026-11-30 可见）有两项研究者发起 II 期结果：CCGLC-011（320P）和二线胃癌 1069P，另有单例病例 YO30，详见时间线；都不是新的注册性读出。ClinicalTrials.gov 于 2026-12-21 发布的登记更新显示，卡度尼利健康中国男性药代相似性 I 期 NCT07619001（AK104-103，新生产场地与原场地）为已完成，实际入组 158 例。",
-    "summary": "卡度尼利（AK104，商品名开坦尼）是 PD-1/CTLA-4 四价双抗，IgG1 Fc-null。公司称在两靶点共表达处亲合力约高 10 倍。定位是另一条 IO2.0 骨架，主攻冷肿瘤或 PD-L1 低表达，与依沃西的「免疫加抗血管」互补。两项关键 III 期的人群都在中国。COMPASSION-15 期中和最终的中位 OS（14.1 和 13.9 个月）低于 2024 年 AACR 口头报告（15.0 对 10.8），以已发表数据为准。阿斯利康 volrustomig 在官方管线（截至 2026-10-30）中的机制表述为 PD-1/CTLA-4 双特异性单抗，详见独立条目。两者是同类机制上的竞争，无头对头数据，不写优劣。",
+    "summary": "卡度尼利（AK104，商品名开坦尼）是 PD-1/CTLA-4 四价双抗，IgG1 Fc-null。公司称在两靶点共表达处亲合力约高 10 倍。定位是另一条 IO2.0 骨架，主攻冷肿瘤或 PD-L1 低表达，与依沃西的「免疫加抗血管」互补。两项关键 III 期的人群都在中国。COMPASSION-15 期中和最终的中位 OS（14.1 和 13.9 个月）低于 2024 年 AACR 口头报告（15.0 对 10.8），以已发表数据为准。阿斯利康 volrustomig 在官方管线（截至 2026-10-30）中的机制表述为 PD-1/CTLA-4 双特异性单抗；该管线当时仍列 eVOLVE-Cervical、eVOLVE-HNSCC、eVOLVE-Meso 三项 III 期。2026-12-22，阿斯利康宣布中止整个 volrustomig 临床开发项目。详见独立条目。两者是同类机制上的竞争，无头对头数据，不写优劣。",
     "timeline": [
       {
         "date": "2026-12-21",
@@ -5148,7 +5148,7 @@
   {
     "slug": "volrustomig",
     "title": "volrustomig（MEDI5752）",
-    "subtitle": "阿斯利康的 PD-1/CTLA-4 双特异性单抗。官方管线（截至 2026-10-30）仍列三项 III 期；eVOLVE-Lung02 已因有效性在 III 期终止。",
+    "subtitle": "阿斯利康的 PD-1/CTLA-4 双特异性单抗。阿斯利康 2026-12-22 宣布中止 volrustomig 整个临床开发项目；此前官方管线（截至 2026-10-30）仍列三项 III 期，eVOLVE-Lung02 已因有效性在 III 期终止。",
     "kicker": "PD-1/CTLA-4 双抗",
     "group": "competitor",
     "priority": 17,
@@ -5168,10 +5168,25 @@
       "MEDI5752",
       "eVOLVE"
     ],
-    "updated": "2026-11-10",
-    "status": "阿斯利康官方管线（截至 2026-10-30）写明机制为 PD-1/CTLA-4 bispecific mAb（PD-1/CTLA-4 双特异性单抗）。同页仍列出三项 III 期：eVOLVE-Cervical、eVOLVE-HNSCC、eVOLVE-Meso。eVOLVE-Lung02（一线转移性 NSCLC）在同一管线页标为已终止，中止理由为 Efficacy（有效性），附注为 Terminated in Phase III（在 III 期终止）。eVOLVE-Cervical（NCT06079671）为招募中，计划 800 例（估计），估计主要完成 2027-11-26，最近发布 2026-11-10。eVOLVE-HNSCC（NCT06129864）为招募中，计划 1145 例（估计），估计主要完成 2030-04-17，最近发布 2026-09-30。与卡度尼利同为 PD-1/CTLA-4 双抗机制，无头对头数据，不写优劣。",
-    "summary": "volrustomig（MEDI5752）在阿斯利康官方管线（截至 2026-10-30）中的机制表述为 PD-1/CTLA-4 bispecific mAb（PD-1/CTLA-4 双特异性单抗）。同页仍列出三项 III 期：eVOLVE-Cervical（高危局部晚期宫颈癌）、eVOLVE-HNSCC（未切除的局部晚期头颈鳞癌）、eVOLVE-Meso（一线不可切除恶性胸膜间皮瘤）。eVOLVE-Lung02（一线转移性 NSCLC）在同一管线页标为已终止：中止理由为 Efficacy（有效性），附注为 Terminated in Phase III（在 III 期终止）。ClinicalTrials.gov：eVOLVE-Cervical（NCT06079671，方案号 D7984C00002）为招募中，计划 800 例（估计），估计主要完成 2027-11-26，最近发布 2026-11-10。eVOLVE-HNSCC（NCT06129864，方案号 D798EC00001）官方标题写明 volrustomig (MEDI5752)，为招募中，计划 1145 例（估计），估计主要完成 2030-04-17，最近发布 2026-09-30。eVOLVE-Meso 目前按官方管线表记录适应症和期别。本药与卡度尼利同为 PD-1/CTLA-4 双抗，是同类机制上的竞争，不是头对头试验，不写优劣。",
+    "updated": "2026-12-22",
+    "status": "阿斯利康 2026-12-22 宣布中止 volrustomig 的整个临床开发项目，其中包括头颈鳞癌（eVOLVE-HNSCC）、宫颈癌（eVOLVE-Cervical）和间皮瘤（eVOLVE-Meso）的 III 期。决定依据包括整个项目的数据，以及近期对 eVOLVE-HNSCC III 期的预设无效性分析。公司将与研究者确保患者后续治疗与随访，数据日后公布。此前状态：阿斯利康官方管线（截至 2026-10-30）写明机制为 PD-1/CTLA-4 bispecific mAb（PD-1/CTLA-4 双特异性单抗），同页仍列出三项 III 期：eVOLVE-Cervical、eVOLVE-HNSCC、eVOLVE-Meso。eVOLVE-Lung02（一线转移性 NSCLC）在同一管线页标为已终止，中止理由为 Efficacy（有效性），附注为 Terminated in Phase III（在 III 期终止）。此前登记：eVOLVE-Cervical（NCT06079671）最近发布 2026-11-10 时为招募中，计划 800 例（估计），估计主要完成 2027-11-26。eVOLVE-HNSCC（NCT06129864）最近发布 2026-09-30 时为招募中，计划 1145 例（估计），估计主要完成 2030-04-17。与卡度尼利同为 PD-1/CTLA-4 双抗机制，无头对头数据，不写优劣。",
+    "summary": "volrustomig（MEDI5752）是阿斯利康的 PD-1/CTLA-4 双特异性单抗。阿斯利康 2026-12-22 宣布中止 volrustomig 的整个临床开发项目；该项目包括多个实体瘤试验，其中有头颈鳞状细胞癌、宫颈癌和间皮瘤的 III 期。决定依据包括整个项目的数据，以及近期对 eVOLVE-HNSCC III 期的预设无效性分析；新闻稿没有给出该分析的具体数字。公司将与研究者确保患者治疗的连续性与适当随访，数据将在日后公布。\n\n此前状态：volrustomig（MEDI5752）在阿斯利康官方管线（截至 2026-10-30）中的机制表述为 PD-1/CTLA-4 bispecific mAb（PD-1/CTLA-4 双特异性单抗）。同页仍列出三项 III 期：eVOLVE-Cervical（高危局部晚期宫颈癌）、eVOLVE-HNSCC（未切除的局部晚期头颈鳞癌）、eVOLVE-Meso（一线不可切除恶性胸膜间皮瘤）。eVOLVE-Lung02（一线转移性 NSCLC）在同一管线页标为已终止：中止理由为 Efficacy（有效性），附注为 Terminated in Phase III（在 III 期终止）。ClinicalTrials.gov：eVOLVE-Cervical（NCT06079671，方案号 D7984C00002）最近发布 2026-11-10 时为招募中，计划 800 例（估计），估计主要完成 2027-11-26。eVOLVE-HNSCC（NCT06129864，方案号 D798EC00001）官方标题写明 volrustomig (MEDI5752)，最近发布 2026-09-30 时为招募中，计划 1145 例（估计），估计主要完成 2030-04-17。eVOLVE-Meso 此前按官方管线表记录适应症和期别。本药与卡度尼利同为 PD-1/CTLA-4 双抗，是同类机制上的竞争，不是头对头试验，不写优劣。",
     "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "阿斯利康宣布中止 volrustomig 整个临床开发项目",
+        "grades": [
+          "一手"
+        ],
+        "body": "阿斯利康 2026-12-22 发布新闻稿（页面标注 PUBLISHED 22 December 2026），宣布中止 volrustomig 的临床开发项目。新闻稿称 volrustomig 是 PD-1 与 CTLA-4 双免疫检查点抑制剂双特异性抗体；该项目包括多个实体瘤试验，其中有头颈鳞状细胞癌（HNSCC）、宫颈癌和间皮瘤的 III 期。\n\n新闻稿写明，这一决定使阿斯利康能够优先推进管线的其他领域；整个 volrustomig 临床开发项目的数据为这一决定提供了依据，其中包括近期对 eVOLVE-HNSCC III 期的预设无效性分析。新闻稿没有给出该无效性分析的具体数字。\n\n阿斯利康肿瘤血液研发执行副总裁 Susan Galbraith 表示，公司做出了关闭 volrustomig 项目的艰难决定，并将把所得认识继续用于优先推进其管线，以改善癌症患者的结局。公司将与研究者合作，确保患者治疗的连续性与适当随访；数据将在日后公布。\n\n新闻稿注释列出三项 III 期：eVOLVE-HNSCC（PD-L1 阳性、未切除的局部晚期头颈鳞癌）、eVOLVE-Cervical（高危局部晚期宫颈癌）、eVOLVE-Meso（新诊断的不可切除胸膜间皮瘤）。此前阿斯利康官方管线（截至 2026-10-30）仍列出这三项 III 期。",
+        "sources": [
+          {
+            "label": "阿斯利康新闻稿《Update on volrustomig clinical development programme》（PUBLISHED 22 December 2026）",
+            "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+            "grade": "一手"
+          }
+        ]
+      },
       {
         "date": "2026-10-30",
         "title": "阿斯利康官方管线：机制为 PD-1/CTLA-4 双抗，并列出三项仍在册的 III 期",
@@ -5219,7 +5234,7 @@
       }
     ],
     "impact": {
-      "text": "与卡度尼利同为 PD-1/CTLA-4 双抗机制，是同类机制上的竞争，不是头对头试验。本站不根据机制相同或单项试验读出比较优劣。",
+      "text": "与卡度尼利同为 PD-1/CTLA-4 双抗机制，是同类机制上的竞争，不是头对头试验。本站不根据机制相同或单项试验读出比较优劣。2026-12-22 阿斯利康宣布中止整个 volrustomig 临床开发项目后，局部晚期宫颈癌等方向不再有 volrustomig 作为在研的正面竞争。头颈 III 期的预设无效性分析是这次决定的依据之一；加上此前 eVOLVE-Lung02 因有效性在 III 期终止，这一机制在这些 III 期里没有拿出支持继续开发的结果。",
       "attribution": "研究组判断"
     },
     "grades_present": [

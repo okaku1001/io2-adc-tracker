@@ -1,8 +1,16 @@
 {
   "date": "2026-12-23",
-  "title": "ClinicalTrials.gov 登记更新：sac-TMT 的 RINGQUEST 更新为招募中，开始日为 2026-10-01（实际）；另有五项 sac-TMT 登记的中心列表变化",
-  "note": "六项登记：ClinicalTrials.gov 于 2026-12-22 发布 NCT07716917、NCT06841354、NCT07318558、NCT07216703、NCT07829783、NCT07419295 的登记更新。均为登记状态、开始日或中心列表的更新，不是疗效读出。",
+  "title": "阿斯利康 2026-12-22 宣布中止 volrustomig 整个临床开发项目；ClinicalTrials.gov 登记更新：sac-TMT 的 RINGQUEST 更新为招募中，开始日为 2026-10-01（实际）；另有五项 sac-TMT 登记的中心列表变化",
+  "note": "七项已核：阿斯利康 2026-12-22 发布新闻稿，宣布中止 volrustomig 整个临床开发项目；ClinicalTrials.gov 于 2026-12-22 发布 NCT07716917、NCT06841354、NCT07318558、NCT07216703、NCT07829783、NCT07419295 的登记更新。六项登记均为登记状态、开始日或中心列表的更新，不是疗效读出。",
   "items": [
+    {
+      "entry": "volrustomig",
+      "headline": "阿斯利康宣布中止 volrustomig 整个临床开发项目，包括头颈鳞癌、宫颈癌和间皮瘤的 III 期",
+      "blurb": "阿斯利康 2026-12-22 发布新闻稿，宣布中止 volrustomig（PD-1 与 CTLA-4 双免疫检查点抑制剂双特异性抗体）的临床开发项目。该项目包括多个实体瘤试验，其中有头颈鳞状细胞癌（HNSCC）、宫颈癌和间皮瘤的 III 期。\n\n新闻稿写明，这一决定使阿斯利康能够优先推进管线的其他领域；整个项目的数据为这一决定提供了依据，其中包括近期对 eVOLVE-HNSCC III 期的预设无效性分析。新闻稿没有给出该分析的具体数字。\n\n公司将与研究者合作，确保患者治疗的连续性与适当随访；数据将在日后公布。\n\n此前阿斯利康官方管线（截至 2026-10-30）仍列 eVOLVE-Cervical、eVOLVE-HNSCC、eVOLVE-Meso 三项 III 期；eVOLVE-Lung02 此前已因有效性在 III 期终止。",
+      "grades": [
+        "一手"
+      ]
+    },
     {
       "entry": "sac-tmt",
       "headline": "ClinicalTrials.gov 登记更新 NCT07716917（RINGQUEST）：此前登记为尚未招募，开始日为估计 2026-10；2026-12-22 发布的登记更新为招募中，开始日为 2026-10-01（实际）",
