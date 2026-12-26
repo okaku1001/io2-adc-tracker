@@ -4433,3 +4433,24 @@ a.day-ref {
   .page-daily-index .cal .cal-title { grid-area: title; }
   .page-daily-index .cal .n { grid-area: count; }
 }
+
+/* Pipeline collapsed rows: one existing status sentence under the name */
+.guide-mod > .guide-mod-head .guide-mod-now {
+  grid-column: 1 / -1;
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  margin-top: 0.18rem;
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  overflow-wrap: break-word;
+  word-break: keep-all;
+  line-break: strict;
+}
+@media (max-width: 480px) {
+  .guide-mod > .guide-mod-head .guide-mod-now {
+    grid-column: 1 / -1;
+  }
+}
