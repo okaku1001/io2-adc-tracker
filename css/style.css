@@ -4370,3 +4370,66 @@ a.day-ref {
 .timeline-block > .timeline-pinned {
   grid-area: auto;
 }
+
+/* 2026-12-26 preview: daily index lists each date with that day's headline */
+.page-daily-index .cal {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+.page-daily-index .cal a {
+  display: grid;
+  grid-template-columns: 6.6rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 0.9rem;
+  row-gap: 0.2rem;
+  min-height: 0;
+  min-width: 0;
+  padding: 0.72rem 0.15rem 0.72rem 0.75rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.page-daily-index .cal a.has {
+  border-color: var(--line);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.page-daily-index .cal a strong {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.page-daily-index .cal .cal-title {
+  min-width: 0;
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: var(--ink);
+  overflow-wrap: break-word;
+  word-break: keep-all;
+  line-break: strict;
+}
+.page-daily-index .cal .cal-title .nw {
+  white-space: nowrap;
+}
+.page-daily-index .cal a:hover .cal-title {
+  color: var(--accent);
+}
+.page-daily-index .cal .n {
+  white-space: nowrap;
+  justify-self: end;
+}
+@media (max-width: 640px) {
+  .page-daily-index .cal a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "date count"
+      "title title";
+    padding-top: 0.68rem;
+    padding-bottom: 0.68rem;
+  }
+  .page-daily-index .cal a strong { grid-area: date; }
+  .page-daily-index .cal .cal-title { grid-area: title; }
+  .page-daily-index .cal .n { grid-area: count; }
+}
