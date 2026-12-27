@@ -17,10 +17,10 @@ OUT = ROOT
 
 SITE_DEFAULT = {
     "title": "中国创新药管线动态",
-    "tagline": "生物医药成药、管线与竞品的已核更新。",
-    "description": "以康方生物已公布的成药、管线和平台技术为底盘，记录已核临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。",
+    "tagline": "生物医药成药、管线与竞品更新。",
+    "description": "以康方生物已公布的成药、管线和平台技术为基础，记录临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。",
     "base_url": "https://okaku1001.github.io/io2-adc-tracker",
-    "disclaimer": "本站为公开信息整理，不构成投资建议。数字均来自已核对的一手或已标注来源，不代表康方、Summit 或其他公司立场。",
+    "disclaimer": "本站为公开信息整理，不构成投资建议。数字均注明来源，不代表康方、Summit 或其他公司立场。",
 }
 
 
@@ -376,8 +376,10 @@ def fmt_date(iso: str, with_year: bool = True) -> str:
 
 
 def badge(label: str) -> str:
+    if label == "未核实":
+        return ""
     safe = html.escape(label)
-    cls = label if label in ("一手", "二手", "未核实", "推论", "推断") else "chip"
+    cls = label if label in ("一手", "二手", "推论", "推断") else "chip"
     return f'<span class="badge badge-{html.escape(cls)}">{safe}</span>'
 
 
@@ -1342,7 +1344,7 @@ def render_section_lookups(section: dict, prefix: str) -> str:
         nid = note.get("id") or ""
         title = note.get("title") or ""
         body = note.get("body") or ""
-        kicker = note.get("kicker") or "备查"
+        kicker = note.get("kicker") or "相关记录"
         url = note.get("url") or ""
         label = note.get("source_label") or "打开原页"
         src = ""
@@ -1407,7 +1409,7 @@ def render_hub_details(hub: dict, prefix: str) -> str:
             clusters_html.append(
                 f'<div class="guide-cluster">'
                 f"<h4>{html.escape(title)}</h4>"
-                f'<p class="guide-status">已核的研究者发起试验与病例见<a href="{open_href}">本条时间线</a>。</p>'
+                f'<p class="guide-status">研究者发起试验与病例见<a href="{open_href}">本条时间线</a>。</p>'
                 f"</div>"
             )
     status = entry_status_line(entry)
@@ -1593,7 +1595,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
         impact_html = f"""<aside class="impact">
   <h2>对康方的影响</h2>
   {md_blocks(impact['text'], entry_anchors=entry_anchors)}
-  <p class="attr">{html.escape(impact.get('attribution', '研究组判断'))}</p>
+  <p class="attr">{html.escape(impact.get('attribution', '分析'))}</p>
 </aside>"""
     status = entry.get("status", "")
     status_html = ""
@@ -1619,7 +1621,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
     toc_jumps = []
     if verified_html:
         toc_jumps.append(
-            '<li class="toc-jump"><a href="#verified-numbers-h"><span class="toc-title">已核数字</span></a></li>'
+            '<li class="toc-jump"><a href="#verified-numbers-h"><span class="toc-title">主要数字</span></a></li>'
         )
     if status_html:
         toc_jumps.append(
@@ -1663,7 +1665,7 @@ def render_entry(entry: dict, site: dict, layout: dict, entries) -> str:
   </ol>
   {impact_html}
   {related_html}
-  <p class="entry-updated muted">最后写入本条目的资料日期：{html.escape(fmt_date(entry.get('updated', site.get('source_as_of', '2026-11-10'))))}。</p>
+  <p class="entry-updated muted">资料更新至 {html.escape(fmt_date(entry.get('updated', site.get('source_as_of', '2026-11-10'))))}。</p>
 </article>
 """
     return page(entry["title"], "../", "entry", site, body, body_class="page-entry", skips=skips)
@@ -2064,7 +2066,7 @@ def render_verified_numbers(entry: dict, entry_anchors: dict | None = None) -> s
     body = (block.get("body") or "").strip()
     if not title and not body:
         return ""
-    heading = html.escape(title or "已核数字")
+    heading = html.escape(title or "主要数字")
     return f"""<section class="verified-numbers" aria-labelledby="verified-numbers-h">
   <h2 id="verified-numbers-h">{heading}</h2>
   <div class="verified-body">{render_verified_scan(body, entry_anchors=entry_anchors)}</div>
@@ -2146,7 +2148,7 @@ def home(entries, dailies, site, layout=None):
         blurb_html = f'<p class="lead-blurb">{typographic_html(blurb)}</p>' if blurb else ""
         scan = scan_anchor_html(lead.get("entry"))
         lead_html = f"""<a class="lead" href="{html.escape(lead['href'])}">
-  <p class="lead-meta"><span class="lead-date">{html.escape(lead['date'])}</span><span class="lead-kind">已核更新</span></p>
+  <p class="lead-meta"><span class="lead-date">{html.escape(lead['date'])}</span><span class="lead-kind">更新</span></p>
   {scan}
   <h3 class="lead-title">{lock_tokens(lead.get("headline") or "")}</h3>
   {blurb_html}
@@ -2187,7 +2189,7 @@ def home(entries, dailies, site, layout=None):
         track_id="upcoming-preview",
     )
     as_of = html.escape(site.get("source_as_of", "2026-11-10"))
-    body = f"""<p class="site-domain">生物医药 · 已核临床与监管动态</p>
+    body = f"""<p class="site-domain">生物医药 · 公司管线与治疗线竞争</p>
 <p class="meta-row home-as-of">资料截至 {as_of}（北京时间）</p>
 <div class="home-board">
 {news_block}
@@ -2232,7 +2234,7 @@ def about_page(site):
     body = f"""<div class="about-layout">
 <header class="hero">
   <h1>关于本站</h1>
-  <p class="lede">怎么读、数字怎么核、来源怎么分，以及覆盖到哪里为止。</p>
+  <p class="lede">怎么读、来源怎么分。</p>
 </header>
 <aside class="about-rail" aria-label="入口">
   <p class="guide-quiet-label">从哪进</p>
@@ -2248,15 +2250,14 @@ def about_page(site):
 <div class="read about-body">
   <p>同一条试验、同一个药、同一件监管事项只保留一个条目。新进展并进原条目的时间线，不按日期拆成互不相干的短讯。</p>
   <p>数字带来源和日期；不同时点的口径写成轨迹，并注明以哪一版为准。没有头对头比较时不写「优于」或「低于」。跨试验数字只并置，并说明不可比。</p>
-  <p>来源分成四类，条目里会看得见：</p>
+  <p>来源分成三类，条目里会看得见：</p>
   <ul>
     <li><strong>一手</strong>：交易所或公司公告、监管机构、登记库、会议官方摘要、原始论文；</li>
     <li><strong>二手</strong>：媒体、会议转述、第三方数据库；</li>
-    <li><strong>未核实</strong>：尚未看到原文或未能回到原页；</li>
-    <li><strong>推论</strong>：写明依据，以及判断来自研究组而非公司原文。</li>
+    <li><strong>推论</strong>：写明依据，并说明这不是公司原文。</li>
   </ul>
-  <p>本站不收录股价、融资细节、持仓或买卖建议，也不把计划中的日期写成已经读出或已经获批。相关政策与交易规则核实后也会单独成条。不把与康方不构成竞争或合作的公司整线搬进来。覆盖仍在按已核材料补全，不表示已经穷尽。</p>
-  <p>公开站每天约 8:30（北京时间）更新一次，周末也更新。已上线内容若发现错误，会尽快在原条目改正并注明日期和依据。</p>
+  <p>本站不收录股价、融资细节、持仓或买卖建议，也不把计划中的日期写成已经读出或已经获批。相关政策与交易规则也会单独成条。不把与康方不构成竞争或合作的公司整线搬进来。</p>
+  <p>每天约 8:30（北京时间）更新一次，周末也更新。</p>
 </div>
 </div>
 """
@@ -2284,8 +2285,8 @@ def briefing_page(dailies, site):
             "</header>"
             '<div class="empty-state" role="status">'
             '<p class="empty-state-kicker">简报</p>'
-            '<p class="empty-state-title">今天还没有已核进展</p>'
-            '<p class="empty-state-body">有新的已核更新并进条目后，简报会从这里开始读。</p>'
+            '<p class="empty-state-title">今天还没有进展</p>'
+            '<p class="empty-state-body">有新的进展并进条目后，简报会从这里开始读。</p>'
             '<p class="empty-state-actions"><a href="index.html">返回首页</a></p>'
             "</div>"
         )
@@ -2300,7 +2301,7 @@ def briefing_page(dailies, site):
     hint = "空格或点下半屏继续，点上半屏回到上一条。读完后会回到首页。"
     for i, it in enumerate(items, start=1):
         href = item_href(it, date, "")
-        open_label = "打开该条目" if it.get("entry") else "查看备查位置"
+        open_label = "打开该条目" if it.get("entry") else "查看管线页"
         blurb = it.get("blurb") or ""
         blurb_html = f'<p class="briefing-blurb">{typographic_html(blurb)}</p>' if blurb else ""
         hint_html = f'<p class="briefing-hint">{typographic_html(hint)}</p>' if i == 1 else ""
@@ -2319,7 +2320,7 @@ def briefing_page(dailies, site):
     beats.append(
         f'<section class="briefing-beat is-end" id="s{end_i}" data-beat="{end_i}">'
         '<p class="kicker">今日简报</p>'
-        '<h2 class="briefing-title">今天的已核进展已经读完</h2>'
+        '<h2 class="briefing-title">今天的进展已经读完</h2>'
         '<p class="briefing-blurb">可以回到首页，或打开完整的每日动态。</p>'
         '<p class="briefing-open"><a class="briefing-home" href="index.html">返回首页</a>'
         f'<a href="{html.escape("daily/" + date + ".html")}">当日全部条目</a></p>'
@@ -2338,7 +2339,7 @@ def briefing_page(dailies, site):
         '<a href="index.html">返回首页</a>'
         '<button type="button" class="briefing-overview-btn" data-briefing-overview hidden aria-expanded="false" aria-controls="briefing-ov-panel">总览</button>'
         "</p></header>"
-        '<p class="briefing-noscript">没有脚本时，下面按原顺序列出当天已核进展，也可以直接<a href="index.html">返回首页</a>。</p>'
+        '<p class="briefing-noscript">也可以直接<a href="index.html">返回首页</a>。</p>'
         f'<div class="briefing-deck" data-briefing data-home="index.html" data-count="{len(beats)}">'
         f'<p class="briefing-live" data-briefing-status aria-live="polite">1 / {len(beats)}</p>'
         f"{''.join(beats)}"

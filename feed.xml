@@ -3,7 +3,7 @@
 <channel>
   <title>中国创新药管线动态</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/</link>
-  <description>以康方生物已公布的成药、管线和平台技术为底盘，记录已核临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。</description>
+  <description>以康方生物已公布的成药、管线和平台技术为基础，记录临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。</description>
   <language>zh-cn</language>
   <lastBuildDate>2026-12-23</lastBuildDate>
     <item>
@@ -281,7 +281,7 @@
   <link>https://okaku1001.github.io/io2-adc-tracker/pipeline.html#cvl006-241ro</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/pipeline.html#cvl006-241ro#2026-12-06</guid>
   <pubDate>2026-12-06</pubDate>
-  <description>这是 ESMO Asia 2026 241RO 的官方摘要正文（解禁日 2026-11-30），为 CVL006 联合化疗或 ADC 的 I/II 期；不是 12-06 10:45–10:50 口头场次的会上更新，也不是注册结论。CVL006 是与依沃西机制同类的 PD-L1/VEGF 双抗；联用伙伴 SKB264 不是 TroFuse / OptiTROP / LBA5 的 sac-TMT 注册读出。试验 NCT07157956 / CVL006-T1002，申办 Convalife (Shanghai) Co., Ltd.，讲者 Li Zhang。数据截止 2026-07-14。在 22 例 TKI 进展后 EGFR 突变 NSCLC、接受 CVL006 20 mg/kg + SKB264 5 mg/kg 的患者中，11 例可评估：7 PR、3 SD、1 PD；ORR 63.6%、DCR 91% 只属于这一组，不是全体 II 期或 I 期递增人群的结果。I 期 Arm1.1/1.2 递增完成 12 例（3 例/剂量），无 DLT，两臂 RP2D 均为 CVL006 20 mg/kg。II 期已入组 24 例（Arm2.5 19 / Arm2.2 1 / Arm2.3 4）；摘要没有说明这 22 例来自哪一臂。CVL006 相关不良事件主要为 1–2 级；5 例患者发生 6 件 4 级不良事件（化疗相关中性粒细胞减少 n=2、白细胞减少 n=1；SKB264 相关中性粒细胞减少 n=3）；CVL006+SKB264 有 5 件 SAE，CVL006+化疗有 3 件 SAE；1 例输液反应；无 irAE/AESI。备查见管线页 cvl006-241ro。</description>
+  <description>这是 ESMO Asia 2026 241RO 的官方摘要正文（解禁日 2026-11-30），为 CVL006 联合化疗或 ADC 的 I/II 期；不是 12-06 10:45–10:50 口头场次的会上更新，也不是注册结论。CVL006 是与依沃西机制同类的 PD-L1/VEGF 双抗；联用伙伴 SKB264 不是 TroFuse / OptiTROP / LBA5 的 sac-TMT 注册读出。试验 NCT07157956 / CVL006-T1002，申办 Convalife (Shanghai) Co., Ltd.，讲者 Li Zhang。数据截止 2026-07-14。在 22 例 TKI 进展后 EGFR 突变 NSCLC、接受 CVL006 20 mg/kg + SKB264 5 mg/kg 的患者中，11 例可评估：7 PR、3 SD、1 PD；ORR 63.6%、DCR 91% 只属于这一组，不是全体 II 期或 I 期递增人群的结果。I 期 Arm1.1/1.2 递增完成 12 例（3 例/剂量），无 DLT，两臂 RP2D 均为 CVL006 20 mg/kg。II 期已入组 24 例（Arm2.5 19 / Arm2.2 1 / Arm2.3 4）；摘要没有说明这 22 例来自哪一臂。CVL006 相关不良事件主要为 1–2 级；5 例患者发生 6 件 4 级不良事件（化疗相关中性粒细胞减少 n=2、白细胞减少 n=1；SKB264 相关中性粒细胞减少 n=3）；CVL006+SKB264 有 5 件 SAE，CVL006+化疗有 3 件 SAE；1 例输液反应；无 irAE/AESI。详见管线页。</description>
 </item><item>
   <title>ClinicalTrials.gov 首次发布 NCT07974707（Gyn-QS）：研究者发起的 QL1706 联合 sac-TMT 单臂 II 期，用于复发或转移的罕见病理类型妇科肿瘤</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ql1706.html</link>
@@ -293,7 +293,7 @@
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/sac-tmt.html</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/entries/sac-tmt.html#2026-12-03</guid>
   <pubDate>2026-12-03</pubDate>
-  <description>官方延迟摘要于 2026-12-03 00:05 SGT（北京时间同日 00:05）上线，不是 12 月 4 日专场的会上更新。在中国、日本、马来西亚、新加坡和韩国入组 166 例。数据截止 2026-03-23。无进展生存期中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；总生存期中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值。已核全球分析数字并列保留。口头报告在 12 月 4 日，当时尚未举行。详见芦康萨妥珠单抗原条目。</description>
+  <description>官方延迟摘要于 2026-12-03 00:05 SGT（北京时间同日 00:05）上线，不是 12 月 4 日专场的会上更新。在中国、日本、马来西亚、新加坡和韩国入组 166 例。数据截止 2026-03-23。无进展生存期中位 7.5 对 3.7 个月，HR 0.54（0.37–0.78）；总生存期中位 19.2 对 12.5 个月，HR 0.50（0.30–0.84）。官方定性为探索性分析，表中未给 p 值。全球分析数字并列保留。口头报告在 12 月 4 日，当时尚未举行。详见芦康萨妥珠单抗原条目。</description>
 </item><item>
   <title>Summit 8-K 列出 HARMONi-3 鳞癌队列同一次主要 PFS 分析的各臂中位：10.4 对 6.4 个月</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/harmoni-3.html</link>
@@ -353,7 +353,7 @@
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/harmoni-gi1.html</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/entries/harmoni-gi1.html#2026-11-30</guid>
   <pubDate>2026-11-30</pubDate>
-  <description>排在 ESMO 2026 Highlights session I，11:33–11:43。这是对马德里年会的回顾，不是亚洲年会新读出。已核数字仍以本条目既有时间线为准。</description>
+  <description>排在 ESMO 2026 Highlights session I，11:33–11:43。这是对马德里年会的回顾，不是亚洲年会新读出。数字见本条目时间线。</description>
 </item><item>
   <title>486P：QL1706 联合化疗新辅助局部晚期宫颈癌，13 例手术者 pCR 38.5%，ORR 100%</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ql1706.html</link>
@@ -395,7 +395,7 @@
   <link>https://okaku1001.github.io/io2-adc-tracker/pipeline.html#cvl006-241ro</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/pipeline.html#cvl006-241ro#2026-11-30</guid>
   <pubDate>2026-11-30</pubDate>
-  <description>官方标题为 I/II 期联合化疗、ADC 及靶向治疗用于晚期实体瘤。讲者 L. Zhang（中山大学肿瘤防治中心）。场次 Hall 407，2026-12-06 10:45–10:50。截至 2026-11-30 未见摘要正文，没有可写的疗效或安全性数字。正文于 2026-12-06 解禁，见当日日更</description>
+  <description>官方标题为 I/II 期联合化疗、ADC 及靶向治疗用于晚期实体瘤。讲者 L. Zhang（中山大学肿瘤防治中心）。场次 Hall 407，2026-12-06 10:45–10:50。截至 2026-11-30 未见摘要正文，没有可写的疗效或安全性数字。正文于 2026-12-06 解禁，见 2026-12-06 每日动态</description>
 </item><item>
   <title>艾伯维获 RC148 大中华区以外独家权益：首付 6.5 亿美元，里程碑最高 49.5 亿美元</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/rc148.html</link>
@@ -451,7 +451,7 @@
   <pubDate>2026-11-26</pubDate>
   <description>管线截至 2026-10-30，机制原文为 PD-1/CTLA-4 bispecific mAb。仍列 eVOLVE-Cervical、eVOLVE-HNSCC、eVOLVE-Meso 三项 III 期；eVOLVE-Lung02 因有效性在 III 期终止。eVOLVE-Cervical 估计主要完成已改为 2027-11-26。</description>
 </item><item>
-  <title>AK130 摘要 4142 已核到，与康方 6 月稿数字并列</title>
+  <title>AK130 摘要 4142，与康方 6 月稿数字并列</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ak130.html</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/entries/ak130.html#2026-11-26</guid>
   <pubDate>2026-11-26</pubDate>
@@ -469,7 +469,7 @@
   <pubDate>2026-11-26</pubDate>
   <description>研究名称与招募地区均写 TBD。管线表未写出 Datroway 或 Dato-DXd，与 2026-10-02 宣布稿的用词并列。MSK 的 NCT07535437 不是这项 III 期。</description>
 </item><item>
-  <title>古莫奇产品中心引用《中国上市药品目录集》：通用名、商品名奇佑康和银屑病规格已核到</title>
+  <title>古莫奇产品中心引用《中国上市药品目录集》：通用名、商品名奇佑康和银屑病规格</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/gumokimab.html</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/entries/gumokimab.html#2026-11-26</guid>
   <pubDate>2026-11-26</pubDate>
@@ -497,7 +497,7 @@
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/rc148.html</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/entries/rc148.html#2026-11-26</guid>
   <pubDate>2026-11-26</pubDate>
-  <description>NCT07935369 于 2026-11-13 首次发布，尚未招募。与此前二手 CTR 的「国内计划 160 例」并列；已核登记数字以 NCT07935369 的 680 例为准。</description>
+  <description>NCT07935369 于 2026-11-13 首次发布，尚未招募。与此前二手 CTR 的「国内计划 160 例」并列；登记数字以 NCT07935369 的 680 例为准。</description>
 </item><item>
   <title>齐鲁宣布 QL1706 两项三阴性乳腺癌 II 期将在 SABCS 12 月 10 日报告</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ql1706.html</link>
@@ -505,7 +505,7 @@
   <pubDate>2026-11-26</pubDate>
   <description>公司 2026-11-10 稿列出 PS13-2（QUEEN-NATURE）和 P4-12-01。完整数据将于大会期间发布，不是已经读出。</description>
 </item><item>
-  <title>依沃西可核 II 至 III 期清单由 140 项增至 141 项</title>
+  <title>依沃西II 至 III 期清单由 140 项增至 141 项</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ivonescimab-trials.html</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/entries/ivonescimab-trials.html#2026-11-26</guid>
   <pubDate>2026-11-26</pubDate>
@@ -547,11 +547,11 @@
   <pubDate>2026-11-26</pubDate>
   <description>公司 2025-04-18 中英文稿宣布中重度斑块状银屑病成人适应症获批，第 16 周 PASI 75 为 79.4%，第 52 周为 77.9%。2026 中报写该适应症于 2025 年 11 月纳入最新版医保目录。</description>
 </item><item>
-  <title>依沃西：官网「近 100 项」与可核 140 / 17 清单并列</title>
+  <title>依沃西：官网「近 100 项」与 140 / 17 清单并列</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/ivonescimab-trials.html</link>
   <guid>https://okaku1001.github.io/io2-adc-tracker/entries/ivonescimab-trials.html#2026-11-26</guid>
   <pubDate>2026-11-26</pubDate>
-  <description>2026-11-26 康方产品中心中英文页写依沃西已针对 40 多项适应症开展近 100 项临床，其中 17 项注册性/III 期、7 项国际多中心。这与截至 11-17 可核的 140 项 II–III 期清单、以及中报「联合疗法超过 60 项、8 项头对头」不是同一口径，条目里并列，不互相改写。</description>
+  <description>2026-11-26 康方产品中心中英文页写依沃西已针对 40 多项适应症开展近 100 项临床，其中 17 项注册性/III 期、7 项国际多中心。这与截至 11-17 140 项 II–III 期清单、以及中报「联合疗法超过 60 项、8 项头对头」不是同一口径，条目里并列，不互相改写。</description>
 </item><item>
   <title>HARMONi-8A、9、GI2、GI6、HN1：登记号 NCT；GI6 与 GI3 分列</title>
   <link>https://okaku1001.github.io/io2-adc-tracker/entries/other-harmoni.html</link>
