@@ -5179,3 +5179,116 @@ a.day-ref {
   }
 }
 .dl-soc .nw { white-space: nowrap; }
+
+/* ===== Home layout preview 2026-12-27: recent updates under title, compact company directory ===== */
+.home-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.1rem;
+  margin: 0.75rem 0 0;
+  font-size: 0.92rem;
+}
+.home-jump a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.home-jump a:hover { color: var(--accent-2); }
+
+.home-news-top {
+  max-width: none;
+  margin: 0 0 1.8rem;
+  padding: 1rem 0 0.2rem;
+  border-top: 0;
+}
+.recent-brief {
+  list-style: none;
+  margin: 0.2rem 0 0.4rem;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.recent-brief li { margin: 0; border-bottom: 1px solid var(--line); }
+.recent-brief-item {
+  display: grid;
+  grid-template-columns: 6.6rem minmax(0, 1fr);
+  gap: 0.2rem 0.9rem;
+  padding: 0.55rem 0.1rem;
+  color: var(--ink);
+  text-decoration: none;
+  min-width: 0;
+}
+.recent-brief-item:hover .recent-brief-title { color: var(--accent); }
+.recent-brief time {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.18rem;
+  white-space: nowrap;
+}
+.recent-brief-title {
+  min-width: 0;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.recent-more { margin: 0.35rem 0 0.6rem; }
+.recent-more > summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.35rem 0;
+  list-style: none;
+}
+.recent-more > summary::-webkit-details-marker { display: none; }
+.recent-more-body { padding-top: 0.4rem; }
+.page-home .recent-more-body > a.lead { display: block; max-width: 100%; min-width: 0; }
+
+.co-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem 0.7rem;
+  align-items: start;
+}
+.co-panel[open] { grid-column: 1 / -1; }
+.co-panel-head { padding: 0.72rem 2.4rem 0.72rem 0.9rem; }
+.co-panel-head::after { top: 0.78rem; right: 0.8rem; }
+.co-panel-name { font-size: 1.05rem; }
+.co-panel-reps {
+  flex-basis: 100%;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--ink);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.co-panel-stats {
+  flex-basis: 100%;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.co-panel:not([open]) .co-panel-lead { display: none; }
+.co-panel-title-row { gap: 0.15rem 0.55rem; }
+
+@media (max-width: 760px) {
+  .co-panels { grid-template-columns: minmax(0, 1fr); }
+  .recent-brief-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.05rem;
+  }
+  .recent-brief time { padding-top: 0; }
+}
+
+/* Keep the phrase 优先审评 from breaking across lines on phones. */
+.keep-phrase { white-space: nowrap; }
+@media (max-width: 600px) {
+  .home-news-top { padding-top: 0.7rem; margin-bottom: 1.3rem; }
+  .recent-brief-item { padding-top: 0.42rem; padding-bottom: 0.42rem; }
+  .home-masthead { padding-bottom: 0.9rem; }
+}
+.co-panel-scope {
+  margin: 0.85rem 0 0.2rem;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
