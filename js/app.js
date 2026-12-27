@@ -1035,4 +1035,20 @@
   }, true);
   window.addEventListener("hashchange", fromHash);
   fromHash();
+
+  /* Home: company quick-nav cards open target panel and highlight active */
+  const coNavLinks = document.querySelectorAll("[data-open-company]");
+  if (coNavLinks.length) {
+    coNavLinks.forEach(function (link) {
+      link.addEventListener("click", function () {
+        const targetId = link.getAttribute("data-open-company");
+        const panel = targetId ? document.getElementById(targetId) : null;
+        if (panel && panel.tagName === "DETAILS") {
+          panel.open = true;
+        }
+        coNavLinks.forEach(function (el) { el.classList.remove("is-active"); });
+        link.classList.add("is-active");
+      });
+    });
+  }
 })();
