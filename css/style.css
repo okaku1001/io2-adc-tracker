@@ -5436,3 +5436,56 @@ a.catalog-row + .disease-self-links {
   gap: 0.25rem 0.9rem;
   min-width: 0;
 }
+
+/* Term links to the glossary on the about page */
+a.term-link {
+  display: inline;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+a.term-link:hover,
+a.term-link:focus-visible {
+  color: var(--accent);
+}
+.glossary {
+  margin-top: 2rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.glossary h2,
+.glossary h3,
+.glossary p,
+.glossary dt,
+.glossary dd,
+.glossary li {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.glossary h3 { margin-top: 1.4rem; }
+.glossary-list { margin: 0.4rem 0 0; }
+.glossary-item {
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line, #e4e0d8);
+  scroll-margin-top: 5.5rem;
+  min-width: 0;
+}
+.glossary-item dt {
+  font-weight: 650;
+  margin: 0 0 0.2rem;
+}
+.glossary-item dd {
+  margin: 0;
+}
+.glossary-item dd + dd { margin-top: 0.35rem; }
+.glossary-rules {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+}
+.glossary-rules li + li { margin-top: 0.35rem; }
+#learn-terms { scroll-margin-top: 5.5rem; }
