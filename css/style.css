@@ -5391,3 +5391,48 @@ a.gb-drug:hover {
     max-width: 100%;
   }
 }
+
+/* 管线适应症 → 疾病页链接 */
+.disease-self-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.6rem;
+  max-width: 100%;
+  min-width: 0;
+  vertical-align: baseline;
+}
+.co-ind-item > .disease-self-links {
+  display: flex;
+  margin: 0.15rem 0 0.3rem;
+}
+.disease-self-link {
+  display: inline-block;
+  max-width: 100%;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.disease-ind + .disease-self-links,
+.ind-chip + .disease-self-links,
+.ind-group-name + .disease-self-links,
+.catalog-row + .disease-self-links,
+a.catalog-row + .disease-self-links {
+  margin-left: 0.45rem;
+}
+.disease-self-bucket {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.8rem;
+  margin: 0.4rem 0 0.6rem;
+  min-width: 0;
+}
+.dl-page-link.disease-self-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  min-width: 0;
+}
