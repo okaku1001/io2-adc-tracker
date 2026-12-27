@@ -16,7 +16,7 @@ DATA = ROOT / "data"
 OUT = ROOT
 
 SITE_DEFAULT = {
-    "title": "管线动态",
+    "title": "中国创新药管线动态",
     "tagline": "生物医药成药、管线与竞品的已核更新。",
     "description": "以康方生物已公布的成药、管线和平台技术为底盘，记录已核临床与监管变动，并延伸到与之构成竞争或合作的具体品种。同一条试验只保留一个条目，每日动态是索引。",
     "base_url": "https://okaku1001.github.io/io2-adc-tracker",
@@ -1873,8 +1873,8 @@ def daily_page(day, entries_by_slug, site, layout=None, dailies=None):
     # Quiet days are short: one nav is enough. Days with items keep a copy after the content.
     bottom_nav = day_nav if sections else ""
     raw_title = (day.get("title") or "").strip()
-    # Skip generic "管线动态 · YYYY-MM-DD" under an h1 that already shows the date.
-    if raw_title and re.fullmatch(r"管线动态\s*[·•]\s*\d{4}-\d{2}-\d{2}", raw_title):
+    # Skip generic "中国创新药管线动态 · YYYY-MM-DD" under an h1 that already shows the date.
+    if raw_title and re.fullmatch(r"中国创新药管线动态\s*[·•]\s*\d{4}-\d{2}-\d{2}", raw_title):
         lede_html = ""
     elif raw_title:
         lede_html = f'<p class="lede">{html.escape(raw_title)}</p>'
