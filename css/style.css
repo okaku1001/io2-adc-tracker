@@ -4459,3 +4459,133 @@ a.day-ref {
 @media (min-width: 481px) {
   .guide-mod.is-company > .guide-mod-head .kicker { display: none; }
 }
+
+/* Preview 2026-12-27: indication and line groups inside four-company modules; competitors follow the product */
+.ind-groups {
+  display: grid;
+  gap: 0.7rem;
+  min-width: 0;
+}
+.ind-group {
+  min-width: 0;
+  max-width: 100%;
+  border-left: 2px solid var(--line);
+  padding: 0.05rem 0 0.05rem 0.7rem;
+}
+.ind-group.is-ungrouped {
+  border-left-color: transparent;
+}
+.ind-group-head {
+  margin: 0 0 0.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.55rem;
+  min-width: 0;
+}
+.ind-group-name {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.ind-group-line {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.ind-group-line::before {
+  content: "· ";
+}
+.ind-group .guide-status-line {
+  margin-top: 0.2rem;
+}
+.guide-mod.is-comp-follow {
+  margin-left: 0.9rem;
+  border-left: 2px solid var(--line);
+}
+@media (max-width: 480px) {
+  .guide-mod.is-comp-follow { margin-left: 0.45rem; }
+}
+
+/* Preview 2026-12-27: same-indication comparison across companies, inside 按疾病看 */
+.pipeline-disease-compare {
+  margin-top: 0.7rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.pipeline-disease-compare > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.25rem 0;
+}
+.pipeline-disease-note {
+  margin: 0.2rem 0 0.6rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.disease-bucket {
+  border-top: 1px solid var(--line);
+  min-width: 0;
+}
+.disease-bucket > summary {
+  cursor: pointer;
+  padding: 0.45rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.6rem;
+  align-items: baseline;
+}
+.disease-count {
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+.disease-rows {
+  list-style: none;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+  min-width: 0;
+}
+.disease-row {
+  min-width: 0;
+  max-width: 100%;
+  display: block;
+  padding-left: 0.6rem;
+  border-left: 2px solid var(--line);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.disease-row a {
+  color: var(--ink);
+  text-decoration: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.5rem;
+  min-width: 0;
+}
+.disease-row a:hover .disease-name { color: var(--accent); }
+.disease-owner {
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+}
+.disease-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.disease-ind, .disease-line {
+  font-size: 0.88rem;
+  margin-right: 0.35rem;
+}
+.disease-line::before { content: "· "; }
+.disease-ind { display: inline; }
+.disease-status {
+  display: block;
+  margin-top: 0.1rem;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
