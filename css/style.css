@@ -4454,3 +4454,8 @@ a.day-ref {
     grid-column: 1 / -1;
   }
 }
+
+/* Company groups on pipeline: keep the status sentence under the company name on wide screens */
+@media (min-width: 481px) {
+  .guide-mod.is-company > .guide-mod-head .kicker { display: none; }
+}
