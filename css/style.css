@@ -5508,3 +5508,100 @@ a.term-link:focus-visible {
 a.intl-jump { font-size: 0.86rem; text-decoration: none; border-bottom: 1px dotted currentColor; color: var(--accent, #2f5d50); }
 a.intl-jump:hover { border-bottom-style: solid; }
 @media (max-width: 640px) { .intl-slot { grid-template-columns: 1fr; gap: 0.1rem; } }
+
+/* ===== 双抗与 ADC 国际对照 ===== */
+.tc-compare-link {
+  margin: 0.75rem 0 0;
+  font-size: 0.88rem;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.tc-compare-link a { font-weight: 650; }
+.cmp-main { max-width: 72rem; }
+.cmp-header { margin: 0.4rem 0 1.4rem; min-width: 0; }
+.cmp-header h1 {
+  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  line-height: 1.35;
+  margin: 0.2rem 0 0.5rem;
+}
+.cmp-header .lede { margin: 0 0 0.8rem; line-height: 1.7; max-width: 46rem; }
+.cmp-jump { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; }
+.cmp-jump a {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.86rem;
+  text-decoration: none;
+}
+.cmp-group { margin: 0 0 2rem; min-width: 0; scroll-margin-top: 5.5rem; }
+.cmp-group h2 { scroll-margin-top: 5.5rem; }
+.cmp-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+  margin: 0 0 0.6rem;
+}
+.cmp-group-head h2 { margin: 0; font-size: 1.15rem; }
+.cmp-back { font-size: 0.86rem; }
+.cmp-wrap { max-width: 100%; min-width: 0; }
+.cmp-table { table-layout: fixed; min-width: 58rem; }
+.cmp-table th, .cmp-table td {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  line-height: 1.6;
+}
+.cmp-table th:nth-child(1) { width: 15%; }
+.cmp-table th:nth-child(2) { width: 11%; }
+.cmp-table th:nth-child(3) { width: 12%; }
+.cmp-table th:nth-child(4) { width: 21%; }
+.cmp-table th:nth-child(5) { width: 24%; }
+.cmp-table th:nth-child(6) { width: 17%; }
+.cmp-name { font-weight: 650; }
+.cmp-drug { font-weight: 700; }
+span.cmp-drug { color: var(--ink); }
+.cmp-co {
+  display: block;
+  margin-top: 0.2rem;
+  font-weight: 500;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+.cmp-related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+}
+@media (max-width: 760px) {
+  .cmp-table { display: block; min-width: 0; width: 100%; background: transparent; }
+  .cmp-table thead { display: none; }
+  .cmp-table tbody { display: block; }
+  .cmp-table tr {
+    display: block;
+    margin: 0 0 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--bg-elev);
+    padding: 0.55rem 0.7rem;
+  }
+  .cmp-table th, .cmp-table td {
+    display: block;
+    border: 0;
+    padding: 0.18rem 0;
+    width: auto !important;
+    max-width: 100%;
+  }
+  .cmp-table td:empty { display: none; }
+  .cmp-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 650;
+    color: var(--ink-muted);
+  }
+  .cmp-name { padding-bottom: 0.35rem !important; border-bottom: 1px solid var(--line) !important; margin-bottom: 0.25rem; }
+}
