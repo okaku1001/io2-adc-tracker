@@ -5489,3 +5489,22 @@ a.term-link:focus-visible {
 }
 .glossary-rules li + li { margin-top: 0.35rem; }
 #learn-terms { scroll-margin-top: 5.5rem; }
+
+/* Internationalization paths (item 2, 2026-12-27) */
+.intl-lead { margin: 0 0 0.9rem; color: var(--muted, #6b6560); font-size: 0.92rem; line-height: 1.55; max-width: 100%; overflow-wrap: anywhere; }
+.intl-path-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.85rem; min-width: 0; max-width: 100%; }
+.intl-path { border-top: 1px solid var(--line, #e4e0d8); padding-top: 0.85rem; scroll-margin-top: 5.5rem; min-width: 0; max-width: 100%; }
+.intl-path:first-child { border-top: 0; padding-top: 0.2rem; }
+.intl-path-head { display: flex; flex-wrap: wrap; gap: 0.35rem 0.75rem; align-items: baseline; margin-bottom: 0.45rem; min-width: 0; }
+.intl-path-title { font-weight: 650; min-width: 0; overflow-wrap: anywhere; }
+.intl-path-meta { color: var(--muted, #6b6560); font-size: 0.88rem; min-width: 0; overflow-wrap: anywhere; }
+.intl-path-slots { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+.intl-slot { display: grid; grid-template-columns: 9.6rem minmax(0, 1fr); gap: 0.35rem 0.75rem; min-width: 0; max-width: 100%; }
+.intl-slot-label { color: var(--muted, #6b6560); font-size: 0.86rem; line-height: 1.5; min-width: 0; }
+.intl-slot-text { min-width: 0; max-width: 100%; overflow-wrap: anywhere; line-height: 1.55; font-size: 0.95rem; }
+.intl-more { margin: 0.5rem 0 0; min-width: 0; }
+.intl-more a { font-size: 0.9rem; }
+.co-overseas-jump { margin: 0.35rem 0 0; min-width: 0; }
+a.intl-jump { font-size: 0.86rem; text-decoration: none; border-bottom: 1px dotted currentColor; color: var(--accent, #2f5d50); }
+a.intl-jump:hover { border-bottom-style: solid; }
+@media (max-width: 640px) { .intl-slot { grid-template-columns: 1fr; gap: 0.1rem; } }
