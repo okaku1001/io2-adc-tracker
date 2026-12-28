@@ -5605,3 +5605,7 @@ span.cmp-drug { color: var(--ink); }
   }
   .cmp-name { padding-bottom: 0.35rem !important; border-bottom: 1px solid var(--line) !important; margin-bottom: 0.25rem; }
 }
+
+/* Home: anchors on company panels and drug cards stop below the sticky header. */
+.co-panel,
+.co-drug { scroll-margin-top: 5rem; }

@@ -799,7 +799,7 @@
     loading = fetch(indexUrl, { credentials: "same-origin" })
       .then(function (r) { return r.json(); })
       .then(function (data) { index = data || { products: [], entries: [] }; render(); })
-      .catch(function () { index = { products: [], entries: [] }; render(); });
+      .catch(function () { index = { companies: [], products: [], diseases: [], entries: [] }; render(); });
   };
 
   const render = function () {
@@ -813,34 +813,37 @@
       return;
     }
     const nq = norm(q);
-    const products = (index.products || []).filter(function (p) {
-      return norm(p.search || p.title || "").indexOf(nq) !== -1;
-    }).slice(0, 6);
-    const entries = (index.entries || []).filter(function (e) {
-      return norm(e.search || e.title || "").indexOf(nq) !== -1;
-    }).slice(0, 12);
-    if (!products.length && !entries.length) {
+    const esc = function (t) {
+      return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    };
+    const pick = function (list, limit) {
+      return (list || []).filter(function (item) {
+        return norm(item.search || item.title || "").indexOf(nq) !== -1;
+      }).slice(0, limit);
+    };
+    const companies = pick(index.companies, 21);
+    const products = pick(index.products, 12);
+    const diseases = pick(index.diseases, 12);
+    const entries = pick(index.entries, 12);
+    if (!companies.length && !products.length && !diseases.length && !entries.length) {
       results.innerHTML = '<p class="site-search-empty">没有符合条件的条目。可以换个词，或打开「全部条目」用筛选。</p>';
       return;
     }
     let html = "";
-    if (products.length) {
-      html += '<p class="site-search-group">品种</p><ul class="site-search-list">';
-      products.forEach(function (p) {
-        html += '<li><a role="option" href="' + withBase(p.href) + '"><span class="site-search-title">' +
-          (p.label || p.title) + '</span></a></li>';
+    const group = function (label, list, kicker) {
+      if (!list.length) return;
+      html += '<p class="site-search-group">' + label + '</p><ul class="site-search-list">';
+      list.forEach(function (item) {
+        const k = kicker && item.kicker ? '<span class="site-search-kicker">' + esc(item.kicker) + "</span>" : "";
+        html += '<li><a role="option" href="' + esc(withBase(item.href)) + '">' + k +
+          '<span class="site-search-title">' + esc(kicker ? item.title : (item.label || item.title)) + "</span></a></li>";
       });
       html += "</ul>";
-    }
-    if (entries.length) {
-      html += '<p class="site-search-group">条目</p><ul class="site-search-list">';
-      entries.forEach(function (e) {
-        const k = e.kicker ? '<span class="site-search-kicker">' + e.kicker + "</span>" : "";
-        html += '<li><a role="option" href="' + withBase(e.href) + '">' + k +
-          '<span class="site-search-title">' + e.title + "</span></a></li>";
-      });
-      html += "</ul>";
-    }
+    };
+    group("公司", companies, false);
+    group("品种", products, false);
+    group("疾病", diseases, false);
+    group("条目", entries, true);
     results.innerHTML = html;
   };
 
@@ -1051,4 +1054,29 @@
       });
     });
   }
+})();
+
+/* Home: a link to a company panel or a drug card opens the folded panels around it. */
+(function () {
+  if (!document.querySelector("details.co-panel")) return;
+  function reveal() {
+    var h = (location.hash || "").slice(1);
+    try { h = decodeURIComponent(h); } catch (e) {}
+    if (!h) return;
+    var el = document.getElementById(h);
+    if (!el) return;
+    var node = el;
+    var opened = false;
+    while (node) {
+      if (node.tagName === "DETAILS" && !node.open) { node.open = true; opened = true; }
+      node = node.parentElement;
+    }
+    if (!opened) return;
+    window.requestAnimationFrame(function () {
+      var top = el.getBoundingClientRect().top + window.scrollY - 80;
+      window.scrollTo(0, Math.max(0, top));
+    });
+  }
+  window.addEventListener("hashchange", reveal);
+  reveal();
 })();

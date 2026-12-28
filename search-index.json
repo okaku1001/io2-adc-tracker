@@ -1,53 +1,3809 @@
 {
+  "companies": [
+    {
+      "id": "co-akeso",
+      "title": "康方生物",
+      "label": "康方生物",
+      "href": "index.html#co-akeso",
+      "search": "康方生物 9926.HK"
+    },
+    {
+      "id": "co-innovent",
+      "title": "信达生物",
+      "label": "信达生物",
+      "href": "index.html#co-innovent",
+      "search": "信达生物 1801.HK"
+    },
+    {
+      "id": "co-beigene",
+      "title": "百济神州",
+      "label": "百济神州",
+      "href": "index.html#co-beigene",
+      "search": "百济神州 6160.HK / ONC"
+    },
+    {
+      "id": "co-remegen",
+      "title": "荣昌生物",
+      "label": "荣昌生物",
+      "href": "index.html#co-remegen",
+      "search": "荣昌生物 9995.HK / 688331.SH"
+    },
+    {
+      "id": "co-ascentage",
+      "title": "亚盛医药",
+      "label": "亚盛医药",
+      "href": "index.html#co-ascentage",
+      "search": "亚盛医药 6855.HK / AAPG"
+    },
+    {
+      "id": "co-hengrui",
+      "title": "恒瑞医药",
+      "label": "恒瑞医药",
+      "href": "index.html#co-hengrui",
+      "search": "恒瑞医药 600276.SH / 01276.HK"
+    },
+    {
+      "id": "co-sinobiopharm",
+      "title": "中国生物制药",
+      "label": "中国生物制药",
+      "href": "index.html#co-sinobiopharm",
+      "search": "中国生物制药 01177.HK"
+    },
+    {
+      "id": "co-cspc",
+      "title": "石药集团",
+      "label": "石药集团",
+      "href": "index.html#co-cspc",
+      "search": "石药集团 01093.HK"
+    },
+    {
+      "id": "co-hansoh",
+      "title": "翰森制药",
+      "label": "翰森制药",
+      "href": "index.html#co-hansoh",
+      "search": "翰森制药 03692.HK"
+    },
+    {
+      "id": "co-3sbio",
+      "title": "三生制药",
+      "label": "三生制药",
+      "href": "index.html#co-3sbio",
+      "search": "三生制药 01530.HK"
+    },
+    {
+      "id": "co-baili",
+      "title": "百利天恒",
+      "label": "百利天恒",
+      "href": "index.html#co-baili",
+      "search": "百利天恒 688506.SH"
+    },
+    {
+      "id": "co-changchun",
+      "title": "长春高新",
+      "label": "长春高新",
+      "href": "index.html#co-changchun",
+      "search": "长春高新 000661.SZ"
+    },
+    {
+      "id": "co-haisco",
+      "title": "海思科",
+      "label": "海思科",
+      "href": "index.html#co-haisco",
+      "search": "海思科 002653.SZ"
+    },
+    {
+      "id": "co-kelun-biotech",
+      "title": "科伦博泰",
+      "label": "科伦博泰",
+      "href": "index.html#co-kelun-biotech",
+      "search": "科伦博泰 06990.HK"
+    },
+    {
+      "id": "co-legend",
+      "title": "传奇生物",
+      "label": "传奇生物",
+      "href": "index.html#co-legend",
+      "search": "传奇生物 NASDAQ: LEGN"
+    },
+    {
+      "id": "co-simcere",
+      "title": "先声药业",
+      "label": "先声药业",
+      "href": "index.html#co-simcere",
+      "search": "先声药业 02096.HK"
+    },
+    {
+      "id": "co-allist",
+      "title": "艾力斯",
+      "label": "艾力斯",
+      "href": "index.html#co-allist",
+      "search": "艾力斯 688578.SH"
+    },
+    {
+      "id": "co-henlius",
+      "title": "复宏汉霖",
+      "label": "复宏汉霖",
+      "href": "index.html#co-henlius",
+      "search": "复宏汉霖 02696.HK"
+    },
+    {
+      "id": "co-salubris",
+      "title": "信立泰",
+      "label": "信立泰",
+      "href": "index.html#co-salubris",
+      "search": "信立泰 002294.SZ"
+    },
+    {
+      "id": "co-kanghong",
+      "title": "康弘药业",
+      "label": "康弘药业",
+      "href": "index.html#co-kanghong",
+      "search": "康弘药业 002773.SZ"
+    },
+    {
+      "id": "co-junshi",
+      "title": "君实生物",
+      "label": "君实生物",
+      "href": "index.html#co-junshi",
+      "search": "君实生物 01877.HK / 688180.SH"
+    }
+  ],
   "products": [
     {
-      "id": "product-ivonescimab",
-      "title": "依沃西",
-      "label": "依沃西（管线）",
-      "href": "pipeline.html#product-ivonescimab",
-      "search": "依沃西 product-ivonescimab ivonescimab-china harmoni-fda ivonescimab-china harmoni-a harmoni-2 harmoni-3 harmoni-6 harmoni-7 harmoni-10 harmoni-gi1 ea2251 other-harmoni ivonescimab-perioperative ivonescimab-trials ivonescimab-esmo-2026 smt112-216 harmoni-bc1 harmoni-gu1 harmoni-gi3 summit-az harmoni-gu1 adc-hs20093 adc-sys6043 sone-ve ak146d1 ak138d1 ak157d1 ak158d1 adc-other pumitamig tivunatamig rc148 mk-2010 io-adc-combo-map crescent-cr001 sac-tmt domestic-pd1vegf head-to-head-map summit-az harmoni-gu1 adc-hs20093 adc-sys6043 sone-ve ak146d1 ak138d1 ak157d1 ak158d1 adc-other harmoni-bc1 io-adc-combo-map io-adc-combo-map summit-az adc-hs20093 adc-sys6043 sone-ve adc-other pumitamig rosetta-breast-01 tivunatamig rc148 mk-2010 crescent-cr001 sac-tmt domestic-pd1vegf head-to-head-map"
+      "id": "drug-akeso-1",
+      "title": "依沃西（依达方 / AK112）",
+      "label": "依沃西（依达方 / AK112） · 康方生物",
+      "href": "index.html#drug-akeso-1",
+      "search": "依沃西（依达方 / AK112） 康方生物 PD-1/VEGF 双抗"
     },
     {
-      "id": "product-cadonilimab",
-      "title": "卡度尼利",
-      "label": "卡度尼利（管线）",
-      "href": "pipeline.html#product-cadonilimab",
-      "search": "卡度尼利 product-cadonilimab cadonilimab compassion-37 compassion-40 ql1706 volrustomig cadonilimab ql1706 volrustomig"
+      "id": "drug-akeso-2",
+      "title": "卡度尼利（开坦尼 / AK104）",
+      "label": "卡度尼利（开坦尼 / AK104） · 康方生物",
+      "href": "index.html#drug-akeso-2",
+      "search": "卡度尼利（开坦尼 / AK104） 康方生物 PD-1/CTLA-4 双抗"
     },
     {
-      "id": "company-innovent",
-      "title": "信达生物",
-      "label": "信达生物（管线）",
-      "href": "pipeline.html#company-innovent",
-      "search": "信达生物 Innovent IBI363（TAK-928） 全球 III 期 · PD-1/IL-2 全球 III 期 MarsLight-11 登记为招募中。 PD-1/IL-2α 偏向型双功能融合蛋白。信达 2026 年中期业绩把 IBI363、IBI343、IBI324 列为已进入或即将进入全球 III 期的三项重点资产，并与武田合作。 非小细胞肺癌 结直肠癌 黑色素瘤  IBI343（arcotatug tavatecan） NDA 审评中 · CLDN18.2 ADC 中报写三线胃或胃食管结合部腺癌的 III 期达到主要终点，上市申请已递交国家药监局。 CLDN18.2 抗体偶联药物，通用名 arcotatug tavatecan，与武田合作。信达 2026 年中期业绩把它列为三项全球后期重点资产之一。 胃癌 胃食管结合部腺癌 胰腺癌  IBI324（OLN324） 全球 III 期 · VEGF/ANG2 新生血管性年龄相关性黄斑变性和糖尿病性黄斑水肿的全球 III 期登记为招募中。 VEGF/ANG2 双特异性抗体，合作方为 Ollin Biosciences，登记中的代号为 OLN324。信达 2026 年中期业绩把它列为三项全球后期重点资产之一。 新生血管性年龄相关性黄斑变性 糖尿病性黄斑水肿  信迪利单抗（达伯舒） 已上市 · PD-1 中国第十项适应症已获批；欧洲药品管理局人用药品委员会给出积极意见，这不是欧盟委员会的最终批准。 PD-1 单抗，商品名达伯舒（TYVYT），与礼来在中国合作开发。信达 2026 年中期业绩把信迪利单抗作为肿瘤领域的基石产品。 经典型霍奇金淋巴瘤 非小细胞肺癌 肝细胞癌 食管鳞癌 胃癌 肾细胞癌  玛仕度肽（信尔美） 已上市 · GCG/GLP-1 已在中国获批成人减重和 2 型糖尿病；9mg 减重剂量的上市申请在审评中。 GCG/GLP-1 双受体激动剂，商品名信尔美。中报称其为全球首个获批的 GCG/GLP-1 双受体激动剂，用于成人体重管理和 2 型糖尿病，并把它列为综合产品线的新增长品种。 肥胖 2 型糖尿病 阻塞性睡眠呼吸暂停  托莱西单抗（信必乐） 已上市 · PCSK9 已纳入医保用于高胆固醇血症；一线高胆固醇血症的 III 期在进行，计划 2026 年底递交上市申请。 PCSK9 单抗，商品名信必乐（SINTBILO）。中报称其为中国首个纳入医保的抗 PCSK9 单抗，用于高胆固醇血症，并把它列为综合产品线的新增长品种。 高胆固醇血症  替妥尤单抗 N01（信必敏） 已上市 · IGF-1R 已获批并纳入医保，用于甲状腺眼病；非活动期甲状腺眼病 III 期登记为在研、不再招募。 IGF-1R 单抗，商品名信必敏（SYCUME）。中报称其为中国首个国产 IGF-1R 单抗，已获批并纳入医保，用于甲状腺眼病，并把它列为综合产品线的新增长品种。 甲状腺眼病  匹康奇拜单抗（信美悦） 已上市 · IL-23p19 已在中国获批用于银屑病；IL-17 治疗应答不足的斑块状银屑病 III 期登记为在研、不再招募。 IL-23p19 单抗，商品名信美悦（PECONDLE）。中报称其为中国首个国产 IL-23p19 单抗，用于银屑病，并把它列为综合产品线的新增长品种。 斑块状银屑病 银屑病关节炎  IBI354 III 期 · HER2 ADC 铂耐药卵巢癌和一线 HER2 阳性乳腺癌的 III 期在进行。 HER2 抗体偶联药物。信达 2026 年中期业绩把它列在中国后期临床进展中，没有把它列入三项全球后期重点资产。 卵巢癌 HER2 阳性乳腺癌  IBI3003 III 期 · GPRC5D/BCMA/CD3 中国复发或难治多发性骨髓瘤 III 期于 2026 年 6 月完成首例给药。 GPRC5D/BCMA/CD3 三特异性抗体。信达 2026 年中期业绩把它列在中国后期临床进展中。 多发性骨髓瘤  IBI302（efdamrofusp alfa） III 期 · VEGF/补体 中国新生血管性年龄相关性黄斑变性 III 期在 2026 年上半年达到 52 周主要终点。 VEGF/补体双靶点融合蛋白，通用名 efdamrofusp alfa。信达 2026 年中期业绩把它列在中国后期临床进展中。 新生血管性年龄相关性黄斑变性  替古司他（Tigulixostat） III 期 · 黄嘌呤氧化酶 痛风患者高尿酸血症 III 期于 2026 年 3 月完成首例给药。 黄嘌呤氧化酶抑制剂。信达 2026 年中期业绩把它列在中国后期临床进展中。 痛风  AZD0901、SHR-A1904、RC118 对应 IBI343 · CLDN18.2 ADC AZD0901 和 SHR-A1904 的胃癌 III 期在进行；RC118 联合 RC148 的一线胃癌 II/III 期登记为招募中。 与 IBI343 同为 CLDN18.2 抗体偶联药物的品种：阿斯利康的 AZD0901（sonesitatug vedotin，Sone-Ve）、恒瑞医药的 SHR-A1904、荣昌生物的 RC118。 胃癌 胃食管结合部腺癌  法瑞西单抗、RC28-E 对应 IBI324 · 眼科双靶点 法瑞西单抗是 IBI324 Ib 期的头对头对照药；RC28-E 是荣昌的 VEGF/FGF 双靶点融合蛋白，尚未获批。 罗氏的法瑞西单抗（faricimab）同为 VEGF/ANG2 双靶点眼科用药。荣昌生物的 RC28-E 是 VEGF/FGF 双靶点融合蛋白，属于同类眼科抗血管生成药物。 新生血管性年龄相关性黄斑变性 糖尿病性黄斑水肿  survodutide、替尔泊肽、retatrutide 对应玛仕度肽 · 肠促胰素类 信达中报写，玛仕度肽头对头对比替尔泊肽治疗中重度肥胖的研究在进行。 勃林格殷格翰的 survodutide（BI 456906）同为 GCG/GLP-1 双靶点。礼来的替尔泊肽（tirzepatide）是 GIP/GLP-1 双靶点，已上市。礼来的 retatrutide（LY3437943）是 GIP/GLP-1/GCG 三靶点。 肥胖 2 型糖尿病  帕博利珠单抗、替雷利珠单抗 对应信迪利单抗 · PD-1 帕博利珠单抗是 IBI363 黑色素瘤 II 期的头对头对照药。 默沙东的帕博利珠单抗和百济神州的替雷利珠单抗同为 PD-1 单抗。 黑色素瘤 非小细胞肺癌  德曲妥珠单抗、SHR-A1811、维迪西妥单抗 对应 IBI354 · HER2 ADC SHR-A1811 的乳腺癌新辅助 III 期登记为在研、不再招募。 与 IBI354 同为 HER2 抗体偶联药物的品种：第一三共与阿斯利康的德曲妥珠单抗（trastuzumab deruxtecan，T-DXd）、恒瑞医药的 SHR-A1811、荣昌生物的维迪西妥单抗（RC48）。 乳腺癌 胃癌 尿路上皮癌 "
+      "id": "drug-akeso-3",
+      "title": "派安普利（安尼可 / AK105）",
+      "label": "派安普利（安尼可 / AK105） · 康方生物",
+      "href": "index.html#drug-akeso-3",
+      "search": "派安普利（安尼可 / AK105） 康方生物 PD-1 单抗"
     },
     {
-      "id": "company-beigene",
-      "title": "百济神州",
-      "label": "百济神州（管线）",
-      "href": "pipeline.html#company-beigene",
-      "search": "百济神州 BeOne 泽布替尼（百悦泽） 已上市 · BTK 抑制剂 已在主要市场获批多项 B 细胞恶性肿瘤适应症；初治套细胞淋巴瘤的注册申请在中国和美国处于受理栏。 BTK 抑制剂，商品名百悦泽（BRUKINSA），代号 BGB-3111。百济神州官网管线按已上市、注册受理和 III 期等栏位排列品种。2026 年第三季度 10-Q 写，公司产品收入主要来自自研产品百悦泽和百泽安。 慢性淋巴细胞白血病 华氏巨球蛋白血症 套细胞淋巴瘤 边缘区淋巴瘤 滤泡性淋巴瘤  替雷利珠单抗（百泽安） 已上市 · PD-1 已在主要市场获批多项实体瘤适应症；一线 HER2 阳性胃食管腺癌的中国注册申请处于受理栏。 PD-1 单抗，商品名百泽安（TEVIMBRA），代号 BGB-A317。与百悦泽同为 10-Q 所列的主要自研产品。 非小细胞肺癌 小细胞肺癌 食管鳞癌 胃癌 肝细胞癌 尿路上皮癌  索托克拉（百悦达） 已上市 · BCL-2 公司新闻稿写明中国已批准复发或难治套细胞淋巴瘤，以及既往含 BTK 抑制剂治疗的成人慢性淋巴细胞白血病或小淋巴细胞淋巴瘤。 BCL-2 抑制剂，代号 BGB-11417，欧盟申报商品名 BEQALZI。 套细胞淋巴瘤 慢性淋巴细胞白血病 小淋巴细胞淋巴瘤  泽布替尼、替雷利珠单抗、泽尼达妥单抗的注册申请 注册受理 · 官方管线表 官方管线表的注册受理栏列有泽布替尼的日本和初治套细胞淋巴瘤申请，以及泽尼达妥单抗联合方案的中国一线胃食管腺癌申请。 百济神州官方管线表（截至 2026-11-03）单列注册受理栏，覆盖美国、中国、欧盟、日本等主要市场。 套细胞淋巴瘤 边缘区淋巴瘤 胃食管腺癌  Tacabrutideg（BGB-16673） III 期 · BTK 降解剂 复发或难治慢性淋巴细胞白血病的多项全球 III 期在进行，其中一项头对头对比匹妥布替尼。 BTK 靶向蛋白降解剂（BTK CDAC）。官方管线表把它列在 III 期栏。 慢性淋巴细胞白血病 小淋巴细胞淋巴瘤  BGB-43395 III 期 · CDK4 一线 HR 阳性、HER2 阴性乳腺癌 III 期登记为招募中。 CDK4 选择性抑制剂。官方管线表把它列在 III 期栏。 乳腺癌  BG-C9074 III 期 · B7-H4 ADC 卵巢癌一线维持治疗 III 期登记为招募中。 B7-H4 抗体偶联药物，官方管线表标注为与映恩生物合作。官方管线表把它列在 III 期栏。 卵巢癌  BGB-B2033 III 期 · GPC3/4-1BB 二线及以后肝细胞癌 III 期登记为招募中。 GPC3×4-1BB 双特异性抗体。官方管线表把它列在 III 期栏。 肝细胞癌  泽尼达妥单抗（zanidatamab） 注册受理 · HER2 双抗 一线 HER2 阳性胃食管腺癌的中国注册申请处于官方管线表的受理栏；一线胆道癌 III 期在列。 HER2 双表位双特异性抗体，代号 ZW25。官方管线表标注为 Zymeworks/Jazz 合作。 胃食管腺癌 胆道癌  Tarlatamab III 期 · DLL3/CD3 小细胞肺癌多项 III 期登记为在研、不再招募。 DLL3×CD3 双特异性 T 细胞衔接器，代号 AMG 757，官方管线表标注为安进合作。官网标注二线小细胞肺癌和三线及以后广泛期小细胞肺癌已在至少一个主要市场获批。 小细胞肺癌  阿可替尼、匹妥布替尼、伊布替尼 对应泽布替尼 · BTK 抑制剂 匹妥布替尼是 Tacabrutideg III 期的头对头对照药；阿可替尼出现在索托克拉一线慢性淋巴细胞白血病 III 期的对照方案中。 阿斯利康的阿可替尼（acalabrutinib）和强生、艾伯维的伊布替尼（ibrutinib）是共价 BTK 抑制剂。礼来的匹妥布替尼（pirtobrutinib）是非共价 BTK 抑制剂。 慢性淋巴细胞白血病 华氏巨球蛋白血症  维奈克拉、利生妥 对应索托克拉 · BCL-2 维奈克拉是索托克拉两项初治慢性淋巴细胞白血病 III 期对照方案中的用药。 艾伯维与罗氏的维奈克拉（venetoclax）是已上市的 BCL-2 抑制剂。亚盛医药的利生妥（lisaftoclax，APG-2575）是另一款 BCL-2 抑制剂。 慢性淋巴细胞白血病 套细胞淋巴瘤  bexobrutideg、APG-3288 对应 Tacabrutideg · BTK 降解剂 bexobrutideg 的复发或难治慢性淋巴细胞白血病 III 期头对头对比匹妥布替尼，登记为招募中。 Nurix Therapeutics 的 bexobrutideg（NX-5948）同为 BTK 靶向降解剂，已进入 III 期。亚盛医药的 APG-3288 是 BTK 靶向蛋白降解剂，处于 I 期。 慢性淋巴细胞白血病  atirmociclib 对应 BGB-43395 · CDK4 atirmociclib 联合来曲唑一线治疗 HR 阳性、HER2 阴性乳腺癌的 III 期登记为在研、不再招募。 辉瑞的 atirmociclib（PF-07220060）同为 CDK4 选择性抑制剂。 乳腺癌  信迪利单抗、帕博利珠单抗、依沃西 对应替雷利珠单抗 · PD-1 HARMONi-6 在一线鳞状非小细胞肺癌中以替雷利珠单抗联合化疗为对照，该适应症已于 2026-08-12 在中国获批。 信达生物的信迪利单抗和默沙东的帕博利珠单抗同为 PD-1 单抗。康方生物的依沃西是 PD-1/VEGF 双抗，在 HARMONi-6 中与替雷利珠单抗对照。 非小细胞肺癌 "
+      "id": "drug-akeso-4",
+      "title": "古莫奇（奇佑康 / AK111）",
+      "label": "古莫奇（奇佑康 / AK111） · 康方生物",
+      "href": "index.html#drug-akeso-4",
+      "search": "古莫奇（奇佑康 / AK111） 康方生物 IL-17A 单抗"
     },
     {
-      "id": "company-remegen",
-      "title": "荣昌生物",
-      "label": "荣昌生物（管线）",
-      "href": "pipeline.html#company-remegen",
-      "search": "荣昌生物 RemeGen 泰它西普（泰爱） 已上市 · BLyS/APRIL 中报写中国已批准五项适应症：系统性红斑狼疮、类风湿关节炎、重症肌无力、IgA 肾病和干燥综合征。 BLyS/APRIL 双靶点融合蛋白，代号 RC18，商品名泰爱。荣昌生物 2026 年中期报告的释义把泰它西普、维迪西妥单抗和 RC28-E 列为核心产品。海外权益授权给 Vor Bio。 系统性红斑狼疮 类风湿关节炎 重症肌无力 IgA 肾病 干燥综合征  维迪西妥单抗（爱地希） 已上市 · HER2 ADC 中报写在中国已获批五项适应症；一线 HER2 表达尿路上皮癌的全球 III 期登记为在研、不再招募。 HER2 抗体偶联药物，代号 RC48，商品名爱地希。荣昌 2026 年中期报告的释义把它列为核心产品。海外权益授权给辉瑞。 胃癌 尿路上皮癌 乳腺癌  RC28-E III 期 · VEGF/FGF · 尚未获批 在公司核心产品定义之内，尚未获批；湿性年龄相关性黄斑变性的中国 III 期已完成入组。 VEGF/FGF 双靶点融合蛋白。荣昌 2026 年中期报告的释义把它与泰它西普、维迪西妥单抗一起列为核心产品。RC28-E 尚未获批。大中华区权益授权给参天中国。 湿性年龄相关性黄斑变性 糖尿病性黄斑水肿  RC148（ABBV-1480） 后期授权品种 · PD-1/VEGF 中报把它单列为已授权艾伯维的后期品种，不在核心产品释义名单内。 PD-1/VEGF 双特异性抗体。荣昌 2026 年中期报告的核心产品释义名单是泰它西普、维迪西妥单抗和 RC28-E，RC148 不在其中，而是中报单列的后期授权品种。2026 年 1 月 12 日，荣昌与艾伯维签订 RC148 独家许可协议，艾伯维获得大中华区以外的权益。 非小细胞肺癌 胃癌 结直肠癌  RC118 II/III 期 · CLDN18.2 ADC 联合 RC148 一线治疗胃癌的 II/III 期在推进。 CLDN18.2 抗体偶联药物。荣昌 2026 年中期报告把它列在其他临床阶段候选药物中。 胃癌 胃食管结合部腺癌  RC278、RC288 I/II 期 · ADC 两项实体瘤 I/II 期登记为招募中。 RC278 是 CDCP1 抗体偶联药物。RC288 是 PSMA/B7-H3 双抗抗体偶联药物。荣昌 2026 年中期报告把它们列在其他临床阶段候选药物中。 实体瘤  povetacicept、atacicept 对应泰它西普 · BLyS/APRIL povetacicept 和 atacicept 的 IgA 肾病 III 期登记为在研、不再招募。 Vertex/Alpine 的 povetacicept 和 Vera Therapeutics 的 atacicept 同属 BLyS/APRIL 通路的融合蛋白类药物。 IgA 肾病 膜性肾病  德曲妥珠单抗、SHR-A1811、IBI354 对应维迪西妥单抗 · HER2 ADC IBI354 对比恩美曲妥珠单抗的 HER2 阳性乳腺癌辅助 III 期登记为招募中。 第一三共与阿斯利康的德曲妥珠单抗（T-DXd）、恒瑞医药的 SHR-A1811、信达生物的 IBI354 同为 HER2 抗体偶联药物。 乳腺癌 胃癌  依沃西、SSGJ-707、pumitamig、MK-2010 对应 RC148 · PD-(L)1/VEGF 这几款 PD-(L)1/VEGF 双抗已在依沃西组里分别成条。 与 RC148 同类的 PD-(L)1/VEGF 双抗：康方生物的依沃西、辉瑞与三生制药的 SSGJ-707（PF-08634404，tivunatamig）、BMS 与 BioNTech 的 pumitamig（BNT327）、默沙东与礼新医药的 MK-2010（LM-299）。 非小细胞肺癌  IBI343、AZD0901、SHR-A1904 对应 RC118 · CLDN18.2 ADC IBI343 的三线胃癌 III 期达到主要终点后，上市申请已递交国家药监局。 信达生物与武田的 IBI343、阿斯利康的 AZD0901（sonesitatug vedotin）、恒瑞医药的 SHR-A1904 同为 CLDN18.2 抗体偶联药物。 胃癌  法瑞西单抗、IBI324 对应 RC28-E · 眼科双靶点 IBI324 的全球 III 期登记为招募中。 罗氏的法瑞西单抗和信达生物与 Ollin 的 IBI324（OLN324）同为 VEGF/ANG2 眼科双靶点药物，与 RC28-E 同属眼科抗血管生成的双靶点路径。 新生血管性年龄相关性黄斑变性 糖尿病性黄斑水肿 "
+      "id": "drug-akeso-5",
+      "title": "伊努西（伊喜宁 / AK102）",
+      "label": "伊努西（伊喜宁 / AK102） · 康方生物",
+      "href": "index.html#drug-akeso-5",
+      "search": "伊努西（伊喜宁 / AK102） 康方生物 PCSK9 单抗"
     },
     {
-      "id": "company-ascentage",
-      "title": "亚盛医药",
-      "label": "亚盛医药（管线）",
-      "href": "pipeline.html#company-ascentage",
-      "search": "亚盛医药 Ascentage 奥雷巴替尼（耐立克） 已上市 · BCR-ABL1 中国已上市；三项注册 III 期登记为招募中。 第三代 BCR-ABL1 酪氨酸激酶抑制剂，代号 HQP1351，商品名耐立克。亚盛医药 2026 年中期业绩公告把奥雷巴替尼列为核心产品候选药物（Core Product Candidate）。 慢性髓性白血病 费城染色体阳性急性淋巴细胞白血病 胃肠道间质瘤  利生妥（lisaftoclax） 已上市 · BCL-2 2025 年 7 月获中国附条件批准，用于既往含 BTK 抑制剂治疗的成人慢性淋巴细胞白血病或小淋巴细胞淋巴瘤。 选择性 BCL-2 抑制剂，代号 APG-2575。亚盛 2026 年中期业绩公告把它列在关键产品与管线候选药物（Key Products and Pipeline Candidates）中。 慢性淋巴细胞白血病 小淋巴细胞淋巴瘤 急性髓系白血病 骨髓增生异常综合征  APG-2449 III 期 · FAK/ALK/ROS1 两项经中国药审中心许可的注册 III 期在进行，分别用于二代 ALK 抑制剂耐药或不耐受的非小细胞肺癌，以及初治 ALK 阳性非小细胞肺癌。 FAK/ALK/ROS1 小分子抑制剂。亚盛 2026 年中期业绩公告把它列在关键产品与管线候选药物中。 非小细胞肺癌 卵巢癌  alrizomadlin（APG-115） 临床阶段 · MDM2 在中国、美国和澳大利亚开展多项临床研究，单药或联合免疫治疗、化疗。 MDM2-p53 抑制剂，通用名 alrizomadlin，代号 APG-115。亚盛 2026 年中期业绩公告把它列在关键产品与管线候选药物中。 实体瘤 血液肿瘤  pelcitoclax（APG-1252） Ib/II 期 · BCL-2/BCL-xL 联合奥希替尼用于 EGFR-TKI 耐药非小细胞肺癌的 I 期登记为已完成。 BCL-2/BCL-xL 双靶点抑制剂，代号 APG-1252。亚盛 2026 年中期业绩公告把它列在关键产品与管线候选药物中。美国 FDA 授予其小细胞肺癌孤儿药资格。 小细胞肺癌 非小细胞肺癌  APG-5918 I 期 · EED 晚期实体瘤或淋巴瘤、以及贫血相关适应症的 I 期在进行。 EED 抑制剂。亚盛 2026 年中期业绩公告把它列在关键产品与管线候选药物中。 实体瘤 淋巴瘤 贫血  APG-3288 I 期 · BTK 降解剂 2026 年 1 月获美国 FDA 临床试验许可，2026 年 2 月获中国药审中心许可；复发或难治血液肿瘤 I 期在进行。 BTK 靶向蛋白降解剂。亚盛 2026 年中期业绩公告把它列在关键产品与管线候选药物中。 血液肿瘤  asciminib、ponatinib 对应奥雷巴替尼 · BCR-ABL1 asciminib 一线治疗费城染色体阳性慢性髓性白血病慢性期的 III 期登记为在研、不再招募。 诺华的 asciminib 是 STAMP 抑制剂，已上市。武田的 ponatinib 是第三代 BCR-ABL1 酪氨酸激酶抑制剂，已上市。 慢性髓性白血病 费城染色体阳性急性淋巴细胞白血病  维奈克拉、索托克拉 对应利生妥 · BCL-2 索托克拉的公司新闻稿写明，中国已批准复发或难治套细胞淋巴瘤，以及既往含 BTK 抑制剂治疗的成人慢性淋巴细胞白血病或小淋巴细胞淋巴瘤。 艾伯维与罗氏的维奈克拉是已上市的 BCL-2 抑制剂。百济神州的索托克拉是另一款 BCL-2 抑制剂。 慢性淋巴细胞白血病 小淋巴细胞淋巴瘤  Tacabrutideg、bexobrutideg 对应 APG-3288 · BTK 降解剂 Tacabrutideg 和 bexobrutideg 的慢性淋巴细胞白血病 III 期登记为招募中。 百济神州的 Tacabrutideg（BGB-16673）和 Nurix 的 bexobrutideg（NX-5948）同为 BTK 靶向降解剂，均已进入 III 期。 慢性淋巴细胞白血病 "
+      "id": "drug-akeso-6",
+      "title": "依若奇（爱达罗 / AK101）",
+      "label": "依若奇（爱达罗 / AK101） · 康方生物",
+      "href": "index.html#drug-akeso-6",
+      "search": "依若奇（爱达罗 / AK101） 康方生物 IL-12/IL-23 p40 单抗"
     },
     {
-      "id": "policy",
-      "title": "政策与规则",
-      "label": "政策与规则（管线）",
-      "href": "pipeline.html#policy",
-      "search": "政策与规则 policy coins-outbound-pharma nhc-innovative-drug-use-18"
+      "id": "drug-akeso-7",
+      "title": "曼多奇（AK120）",
+      "label": "曼多奇（AK120） · 康方生物",
+      "href": "index.html#drug-akeso-7",
+      "search": "曼多奇（AK120） 康方生物 IL-4Rα 单抗"
+    },
+    {
+      "id": "drug-akeso-8",
+      "title": "莱法利（AK117）",
+      "label": "莱法利（AK117） · 康方生物",
+      "href": "index.html#drug-akeso-8",
+      "search": "莱法利（AK117） 康方生物 CD47 单抗"
+    },
+    {
+      "id": "drug-akeso-9",
+      "title": "pulocimab（AK109）",
+      "label": "pulocimab（AK109） · 康方生物",
+      "href": "index.html#drug-akeso-9",
+      "search": "pulocimab（AK109） 康方生物 VEGFR-2 单抗"
+    },
+    {
+      "id": "drug-akeso-10",
+      "title": "AK146D1",
+      "label": "AK146D1 · 康方生物",
+      "href": "index.html#drug-akeso-10",
+      "search": "AK146D1 康方生物 TROP2/Nectin-4 双抗 ADC"
+    },
+    {
+      "id": "drug-akeso-11",
+      "title": "AK138D1",
+      "label": "AK138D1 · 康方生物",
+      "href": "index.html#drug-akeso-11",
+      "search": "AK138D1 康方生物 HER3 ADC"
+    },
+    {
+      "id": "drug-akeso-12",
+      "title": "AK130",
+      "label": "AK130 · 康方生物",
+      "href": "index.html#drug-akeso-12",
+      "search": "AK130 康方生物 TIGIT/TGF-β 融合蛋白"
+    },
+    {
+      "id": "drug-akeso-13",
+      "title": "AK139",
+      "label": "AK139 · 康方生物",
+      "href": "index.html#drug-akeso-13",
+      "search": "AK139 康方生物 IL-4Rα/ST2 双抗"
+    },
+    {
+      "id": "drug-akeso-14",
+      "title": "AK157D1 / AK158D1 及早期品种",
+      "label": "AK157D1 / AK158D1 及早期品种 · 康方生物",
+      "href": "index.html#drug-akeso-14",
+      "search": "AK157D1 / AK158D1 及早期品种 康方生物 B7-H3 ADC / EGFR-TROP2 双抗 ADC"
+    },
+    {
+      "id": "drug-innovent-1",
+      "title": "IBI363（TAK-928）",
+      "label": "IBI363（TAK-928） · 信达生物",
+      "href": "index.html#drug-innovent-1",
+      "search": "IBI363（TAK-928） 信达生物 PD-1/IL-2 双抗"
+    },
+    {
+      "id": "drug-innovent-2",
+      "title": "IBI343（arcotatug tavatecan）",
+      "label": "IBI343（arcotatug tavatecan） · 信达生物",
+      "href": "index.html#drug-innovent-2",
+      "search": "IBI343（arcotatug tavatecan） 信达生物 CLDN18.2 ADC"
+    },
+    {
+      "id": "drug-innovent-3",
+      "title": "IBI324（OLN324）",
+      "label": "IBI324（OLN324） · 信达生物",
+      "href": "index.html#drug-innovent-3",
+      "search": "IBI324（OLN324） 信达生物 VEGF/ANG2 双抗"
+    },
+    {
+      "id": "drug-innovent-4",
+      "title": "信迪利单抗（达伯舒）",
+      "label": "信迪利单抗（达伯舒） · 信达生物",
+      "href": "index.html#drug-innovent-4",
+      "search": "信迪利单抗（达伯舒） 信达生物 PD-1 单抗"
+    },
+    {
+      "id": "drug-innovent-5",
+      "title": "玛仕度肽（信尔美）",
+      "label": "玛仕度肽（信尔美） · 信达生物",
+      "href": "index.html#drug-innovent-5",
+      "search": "玛仕度肽（信尔美） 信达生物 GCG/GLP-1 双靶点"
+    },
+    {
+      "id": "drug-innovent-6",
+      "title": "托莱西单抗（信必乐）",
+      "label": "托莱西单抗（信必乐） · 信达生物",
+      "href": "index.html#drug-innovent-6",
+      "search": "托莱西单抗（信必乐） 信达生物 PCSK9 单抗"
+    },
+    {
+      "id": "drug-innovent-7",
+      "title": "替妥尤单抗 N01（信必敏）",
+      "label": "替妥尤单抗 N01（信必敏） · 信达生物",
+      "href": "index.html#drug-innovent-7",
+      "search": "替妥尤单抗 N01（信必敏） 信达生物 IGF-1R 单抗"
+    },
+    {
+      "id": "drug-innovent-8",
+      "title": "匹康奇拜单抗（信美悦）",
+      "label": "匹康奇拜单抗（信美悦） · 信达生物",
+      "href": "index.html#drug-innovent-8",
+      "search": "匹康奇拜单抗（信美悦） 信达生物 IL-23p19 单抗"
+    },
+    {
+      "id": "drug-innovent-9",
+      "title": "IBI354",
+      "label": "IBI354 · 信达生物",
+      "href": "index.html#drug-innovent-9",
+      "search": "IBI354 信达生物 HER2 ADC"
+    },
+    {
+      "id": "drug-innovent-10",
+      "title": "IBI3003",
+      "label": "IBI3003 · 信达生物",
+      "href": "index.html#drug-innovent-10",
+      "search": "IBI3003 信达生物 GPRC5D/BCMA/CD3 三抗"
+    },
+    {
+      "id": "drug-innovent-11",
+      "title": "IBI302（efdamrofusp alfa）",
+      "label": "IBI302（efdamrofusp alfa） · 信达生物",
+      "href": "index.html#drug-innovent-11",
+      "search": "IBI302（efdamrofusp alfa） 信达生物 VEGF/补体双靶点"
+    },
+    {
+      "id": "drug-innovent-12",
+      "title": "替古司他（Tigulixostat）",
+      "label": "替古司他（Tigulixostat） · 信达生物",
+      "href": "index.html#drug-innovent-12",
+      "search": "替古司他（Tigulixostat） 信达生物 黄嘌呤氧化酶抑制剂"
+    },
+    {
+      "id": "drug-innovent-13",
+      "title": "IBI3016",
+      "label": "IBI3016 · 信达生物",
+      "href": "index.html#drug-innovent-13",
+      "search": "IBI3016 信达生物 AGT siRNA"
+    },
+    {
+      "id": "drug-innovent-14",
+      "title": "IBI3032",
+      "label": "IBI3032 · 信达生物",
+      "href": "index.html#drug-innovent-14",
+      "search": "IBI3032 信达生物 口服 GLP-1 日制剂"
+    },
+    {
+      "id": "drug-innovent-15",
+      "title": "IBI3042",
+      "label": "IBI3042 · 信达生物",
+      "href": "index.html#drug-innovent-15",
+      "search": "IBI3042 信达生物 口服 GLP-1 周制剂"
+    },
+    {
+      "id": "drug-innovent-16",
+      "title": "IBI3030",
+      "label": "IBI3030 · 信达生物",
+      "href": "index.html#drug-innovent-16",
+      "search": "IBI3030 信达生物 PCSK9-GGG"
+    },
+    {
+      "id": "drug-innovent-17",
+      "title": "IBI3002",
+      "label": "IBI3002 · 信达生物",
+      "href": "index.html#drug-innovent-17",
+      "search": "IBI3002 信达生物 TSLP / IL-4Rα 双抗"
+    },
+    {
+      "id": "drug-innovent-18",
+      "title": "IBI3011",
+      "label": "IBI3011 · 信达生物",
+      "href": "index.html#drug-innovent-18",
+      "search": "IBI3011 信达生物 IL-1RAP 抑制剂"
+    },
+    {
+      "id": "drug-innovent-19",
+      "title": "IBI3001",
+      "label": "IBI3001 · 信达生物",
+      "href": "index.html#drug-innovent-19",
+      "search": "IBI3001 信达生物 EGFR/B7-H3 双抗 ADC"
+    },
+    {
+      "id": "drug-innovent-20",
+      "title": "IBI3005",
+      "label": "IBI3005 · 信达生物",
+      "href": "index.html#drug-innovent-20",
+      "search": "IBI3005 信达生物 EGFR/HER3 双抗 ADC"
+    },
+    {
+      "id": "drug-innovent-21",
+      "title": "IBI3014",
+      "label": "IBI3014 · 信达生物",
+      "href": "index.html#drug-innovent-21",
+      "search": "IBI3014 信达生物 PD-L1/TROP2 双抗 ADC"
+    },
+    {
+      "id": "drug-innovent-22",
+      "title": "IBI3009",
+      "label": "IBI3009 · 信达生物",
+      "href": "index.html#drug-innovent-22",
+      "search": "IBI3009 信达生物 DLL3 ADC"
+    },
+    {
+      "id": "drug-innovent-23",
+      "title": "IBI3020",
+      "label": "IBI3020 · 信达生物",
+      "href": "index.html#drug-innovent-23",
+      "search": "IBI3020 信达生物 CEACAM5 双载荷 ADC"
+    },
+    {
+      "id": "drug-innovent-24",
+      "title": "IBI115",
+      "label": "IBI115 · 信达生物",
+      "href": "index.html#drug-innovent-24",
+      "search": "IBI115 信达生物 DLL3×CD3 双特异性抗体"
+    },
+    {
+      "id": "drug-innovent-25",
+      "title": "IBI3013",
+      "label": "IBI3013 · 信达生物",
+      "href": "index.html#drug-innovent-25",
+      "search": "IBI3013 信达生物 IL-15 相关分子"
+    },
+    {
+      "id": "drug-innovent-26",
+      "title": "IBI3027",
+      "label": "IBI3027 · 信达生物",
+      "href": "index.html#drug-innovent-26",
+      "search": "IBI3027 信达生物 IL-4Rα 抗体"
+    },
+    {
+      "id": "drug-innovent-27",
+      "title": "IBI3031",
+      "label": "IBI3031 · 信达生物",
+      "href": "index.html#drug-innovent-27",
+      "search": "IBI3031 信达生物 IGF-1R/TSHR 双抗"
+    },
+    {
+      "id": "drug-innovent-28",
+      "title": "IBI3034",
+      "label": "IBI3034 · 信达生物",
+      "href": "index.html#drug-innovent-28",
+      "search": "IBI3034 信达生物 TACI/BCMA 相关自免分子"
+    },
+    {
+      "id": "drug-innovent-29",
+      "title": "IBI3040",
+      "label": "IBI3040 · 信达生物",
+      "href": "index.html#drug-innovent-29",
+      "search": "IBI3040 信达生物 Amylin 类似物"
+    },
+    {
+      "id": "drug-innovent-30",
+      "title": "IBI3046",
+      "label": "IBI3046 · 信达生物",
+      "href": "index.html#drug-innovent-30",
+      "search": "IBI3046 信达生物 INHBE siRNA"
+    },
+    {
+      "id": "drug-innovent-31",
+      "title": "IBI355",
+      "label": "IBI355 · 信达生物",
+      "href": "index.html#drug-innovent-31",
+      "search": "IBI355 信达生物 CD40L 抗体"
+    },
+    {
+      "id": "drug-innovent-32",
+      "title": "IBI3026",
+      "label": "IBI3026 · 信达生物",
+      "href": "index.html#drug-innovent-32",
+      "search": "IBI3026 信达生物"
+    },
+    {
+      "id": "drug-innovent-33",
+      "title": "IBI3043",
+      "label": "IBI3043 · 信达生物",
+      "href": "index.html#drug-innovent-33",
+      "search": "IBI3043 信达生物"
+    },
+    {
+      "id": "drug-beigene-1",
+      "title": "泽布替尼（百悦泽）",
+      "label": "泽布替尼（百悦泽） · 百济神州",
+      "href": "index.html#drug-beigene-1",
+      "search": "泽布替尼（百悦泽） 百济神州 BTK 抑制剂"
+    },
+    {
+      "id": "drug-beigene-2",
+      "title": "替雷利珠单抗（百泽安）",
+      "label": "替雷利珠单抗（百泽安） · 百济神州",
+      "href": "index.html#drug-beigene-2",
+      "search": "替雷利珠单抗（百泽安） 百济神州 PD-1 单抗"
+    },
+    {
+      "id": "drug-beigene-3",
+      "title": "索托克拉（百悦达）",
+      "label": "索托克拉（百悦达） · 百济神州",
+      "href": "index.html#drug-beigene-3",
+      "search": "索托克拉（百悦达） 百济神州 BCL-2 抑制剂"
+    },
+    {
+      "id": "drug-beigene-4",
+      "title": "泽尼达妥单抗（zanidatamab）",
+      "label": "泽尼达妥单抗（zanidatamab） · 百济神州",
+      "href": "index.html#drug-beigene-4",
+      "search": "泽尼达妥单抗（zanidatamab） 百济神州 HER2 双抗"
+    },
+    {
+      "id": "drug-beigene-5",
+      "title": "泽布替尼 / 替雷利珠单抗新增适应症申请",
+      "label": "泽布替尼 / 替雷利珠单抗新增适应症申请 · 百济神州",
+      "href": "index.html#drug-beigene-5",
+      "search": "泽布替尼 / 替雷利珠单抗新增适应症申请 百济神州 注册受理栏位"
+    },
+    {
+      "id": "drug-beigene-6",
+      "title": "Tacabrutideg（BGB-16673）",
+      "label": "Tacabrutideg（BGB-16673） · 百济神州",
+      "href": "index.html#drug-beigene-6",
+      "search": "Tacabrutideg（BGB-16673） 百济神州 BTK 降解剂"
+    },
+    {
+      "id": "drug-beigene-7",
+      "title": "BGB-43395",
+      "label": "BGB-43395 · 百济神州",
+      "href": "index.html#drug-beigene-7",
+      "search": "BGB-43395 百济神州 CDK4 抑制剂"
+    },
+    {
+      "id": "drug-beigene-8",
+      "title": "BG-C9074",
+      "label": "BG-C9074 · 百济神州",
+      "href": "index.html#drug-beigene-8",
+      "search": "BG-C9074 百济神州 B7-H4 ADC"
+    },
+    {
+      "id": "drug-beigene-9",
+      "title": "BGB-B2033",
+      "label": "BGB-B2033 · 百济神州",
+      "href": "index.html#drug-beigene-9",
+      "search": "BGB-B2033 百济神州 GPC3/4-1BB 双抗"
+    },
+    {
+      "id": "drug-beigene-10",
+      "title": "Tarlatamab",
+      "label": "Tarlatamab · 百济神州",
+      "href": "index.html#drug-beigene-10",
+      "search": "Tarlatamab 百济神州 DLL3/CD3 双抗"
+    },
+    {
+      "id": "drug-beigene-11",
+      "title": "BGB-B2033",
+      "label": "BGB-B2033 · 百济神州",
+      "href": "index.html#drug-beigene-11",
+      "search": "BGB-B2033 百济神州 GPC3 × 4-1BB 双抗"
+    },
+    {
+      "id": "drug-beigene-12",
+      "title": "BGB-21447",
+      "label": "BGB-21447 · 百济神州",
+      "href": "index.html#drug-beigene-12",
+      "search": "BGB-21447 百济神州 BCL2 抑制剂"
+    },
+    {
+      "id": "drug-beigene-13",
+      "title": "BGB-26808",
+      "label": "BGB-26808 · 百济神州",
+      "href": "index.html#drug-beigene-13",
+      "search": "BGB-26808 百济神州 HPK1 抑制剂"
+    },
+    {
+      "id": "drug-beigene-14",
+      "title": "BG-75202",
+      "label": "BG-75202 · 百济神州",
+      "href": "index.html#drug-beigene-14",
+      "search": "BG-75202 百济神州 KAT6A/B 抑制剂"
+    },
+    {
+      "id": "drug-beigene-15",
+      "title": "BG-75098",
+      "label": "BG-75098 · 百济神州",
+      "href": "index.html#drug-beigene-15",
+      "search": "BG-75098 百济神州 CDK2 CDAC 降解剂"
+    },
+    {
+      "id": "drug-beigene-16",
+      "title": "BG-85738",
+      "label": "BG-85738 · 百济神州",
+      "href": "index.html#drug-beigene-16",
+      "search": "BG-85738 百济神州 Pan-RAS(ON) 抑制剂"
+    },
+    {
+      "id": "drug-beigene-17",
+      "title": "BG-C0979",
+      "label": "BG-C0979 · 百济神州",
+      "href": "index.html#drug-beigene-17",
+      "search": "BG-C0979 百济神州 ADAM9 ADC"
+    },
+    {
+      "id": "drug-beigene-18",
+      "title": "BG-C477",
+      "label": "BG-C477 · 百济神州",
+      "href": "index.html#drug-beigene-18",
+      "search": "BG-C477 百济神州 CEA（CEACAM5）ADC"
+    },
+    {
+      "id": "drug-beigene-19",
+      "title": "BG-C0902",
+      "label": "BG-C0902 · 百济神州",
+      "href": "index.html#drug-beigene-19",
+      "search": "BG-C0902 百济神州 EGFR×MET×MET 三抗 ADC"
+    },
+    {
+      "id": "drug-beigene-20",
+      "title": "BG-T187",
+      "label": "BG-T187 · 百济神州",
+      "href": "index.html#drug-beigene-20",
+      "search": "BG-T187 百济神州 EGFR×MET×MET 三特异性抗体"
+    },
+    {
+      "id": "drug-beigene-21",
+      "title": "BG-T0920",
+      "label": "BG-T0920 · 百济神州",
+      "href": "index.html#drug-beigene-21",
+      "search": "BG-T0920 百济神州 BAFFR×CD22×CD3 三特异性抗体"
+    },
+    {
+      "id": "drug-beigene-22",
+      "title": "BG-T0050",
+      "label": "BG-T0050 · 百济神州",
+      "href": "index.html#drug-beigene-22",
+      "search": "BG-T0050 百济神州 CD19×CD20×CD3 三特异性抗体"
+    },
+    {
+      "id": "drug-beigene-23",
+      "title": "BGB-58067",
+      "label": "BGB-58067 · 百济神州",
+      "href": "index.html#drug-beigene-23",
+      "search": "BGB-58067 百济神州 小分子"
+    },
+    {
+      "id": "drug-beigene-24",
+      "title": "BG-C137",
+      "label": "BG-C137 · 百济神州",
+      "href": "index.html#drug-beigene-24",
+      "search": "BG-C137 百济神州"
+    },
+    {
+      "id": "drug-beigene-25",
+      "title": "BG-68501",
+      "label": "BG-68501 · 百济神州",
+      "href": "index.html#drug-beigene-25",
+      "search": "BG-68501 百济神州"
+    },
+    {
+      "id": "drug-beigene-26",
+      "title": "BG-A3004",
+      "label": "BG-A3004 · 百济神州",
+      "href": "index.html#drug-beigene-26",
+      "search": "BG-A3004 百济神州"
+    },
+    {
+      "id": "drug-beigene-27",
+      "title": "BG-92505",
+      "label": "BG-92505 · 百济神州",
+      "href": "index.html#drug-beigene-27",
+      "search": "BG-92505 百济神州"
+    },
+    {
+      "id": "drug-beigene-28",
+      "title": "BGB-45035",
+      "label": "BGB-45035 · 百济神州",
+      "href": "index.html#drug-beigene-28",
+      "search": "BGB-45035 百济神州"
+    },
+    {
+      "id": "drug-remegen-1",
+      "title": "泰它西普（泰爱）",
+      "label": "泰它西普（泰爱） · 荣昌生物",
+      "href": "index.html#drug-remegen-1",
+      "search": "泰它西普（泰爱） 荣昌生物 BLyS/APRIL 双靶点融合蛋白"
+    },
+    {
+      "id": "drug-remegen-2",
+      "title": "维迪西妥单抗（爱地希）",
+      "label": "维迪西妥单抗（爱地希） · 荣昌生物",
+      "href": "index.html#drug-remegen-2",
+      "search": "维迪西妥单抗（爱地希） 荣昌生物 HER2 ADC"
+    },
+    {
+      "id": "drug-remegen-3",
+      "title": "RC28-E",
+      "label": "RC28-E · 荣昌生物",
+      "href": "index.html#drug-remegen-3",
+      "search": "RC28-E 荣昌生物 VEGF/FGF 双靶点融合蛋白"
+    },
+    {
+      "id": "drug-remegen-4",
+      "title": "RC148（ABBV-1480）",
+      "label": "RC148（ABBV-1480） · 荣昌生物",
+      "href": "index.html#drug-remegen-4",
+      "search": "RC148（ABBV-1480） 荣昌生物 PD-1/VEGF 双抗"
+    },
+    {
+      "id": "drug-remegen-5",
+      "title": "RC118",
+      "label": "RC118 · 荣昌生物",
+      "href": "index.html#drug-remegen-5",
+      "search": "RC118 荣昌生物 CLDN18.2 ADC"
+    },
+    {
+      "id": "drug-remegen-6",
+      "title": "RC278",
+      "label": "RC278 · 荣昌生物",
+      "href": "index.html#drug-remegen-6",
+      "search": "RC278 荣昌生物 CDCP1 ADC"
+    },
+    {
+      "id": "drug-remegen-7",
+      "title": "RC288",
+      "label": "RC288 · 荣昌生物",
+      "href": "index.html#drug-remegen-7",
+      "search": "RC288 荣昌生物 PSMA / B7-H3 双抗 ADC"
+    },
+    {
+      "id": "drug-ascentage-1",
+      "title": "奥雷巴替尼（耐立克 / HQP1351）",
+      "label": "奥雷巴替尼（耐立克 / HQP1351） · 亚盛医药",
+      "href": "index.html#drug-ascentage-1",
+      "search": "奥雷巴替尼（耐立克 / HQP1351） 亚盛医药 三代 BCR-ABL1 TKI"
+    },
+    {
+      "id": "drug-ascentage-2",
+      "title": "利生妥（lisaftoclax / APG-2575）",
+      "label": "利生妥（lisaftoclax / APG-2575） · 亚盛医药",
+      "href": "index.html#drug-ascentage-2",
+      "search": "利生妥（lisaftoclax / APG-2575） 亚盛医药 BCL-2 抑制剂"
+    },
+    {
+      "id": "drug-ascentage-3",
+      "title": "APG-2449",
+      "label": "APG-2449 · 亚盛医药",
+      "href": "index.html#drug-ascentage-3",
+      "search": "APG-2449 亚盛医药 FAK/ALK/ROS1 抑制剂"
+    },
+    {
+      "id": "drug-ascentage-4",
+      "title": "alrizomadlin（APG-115）",
+      "label": "alrizomadlin（APG-115） · 亚盛医药",
+      "href": "index.html#drug-ascentage-4",
+      "search": "alrizomadlin（APG-115） 亚盛医药 MDM2-p53 抑制剂"
+    },
+    {
+      "id": "drug-ascentage-5",
+      "title": "pelcitoclax（APG-1252）",
+      "label": "pelcitoclax（APG-1252） · 亚盛医药",
+      "href": "index.html#drug-ascentage-5",
+      "search": "pelcitoclax（APG-1252） 亚盛医药 BCL-2/BCL-xL 双抑制剂"
+    },
+    {
+      "id": "drug-ascentage-6",
+      "title": "APG-5918",
+      "label": "APG-5918 · 亚盛医药",
+      "href": "index.html#drug-ascentage-6",
+      "search": "APG-5918 亚盛医药 EED 抑制剂"
+    },
+    {
+      "id": "drug-ascentage-7",
+      "title": "APG-3288",
+      "label": "APG-3288 · 亚盛医药",
+      "href": "index.html#drug-ascentage-7",
+      "search": "APG-3288 亚盛医药 BTK 降解剂"
+    },
+    {
+      "id": "drug-hengrui-1",
+      "title": "瑞康曲妥珠单抗（艾维达 / SHR-A1811）",
+      "label": "瑞康曲妥珠单抗（艾维达 / SHR-A1811） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-1",
+      "search": "瑞康曲妥珠单抗（艾维达 / SHR-A1811） 恒瑞医药 HER2 ADC"
+    },
+    {
+      "id": "drug-hengrui-2",
+      "title": "卡瑞利珠单抗（艾瑞卡 / SHR-1210）",
+      "label": "卡瑞利珠单抗（艾瑞卡 / SHR-1210） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-2",
+      "search": "卡瑞利珠单抗（艾瑞卡 / SHR-1210） 恒瑞医药 PD-1 单抗"
+    },
+    {
+      "id": "drug-hengrui-3",
+      "title": "阿帕替尼（艾坦）",
+      "label": "阿帕替尼（艾坦） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-3",
+      "search": "阿帕替尼（艾坦） 恒瑞医药 VEGFR-2 TKI"
+    },
+    {
+      "id": "drug-hengrui-4",
+      "title": "吡咯替尼（艾瑞妮）",
+      "label": "吡咯替尼（艾瑞妮） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-4",
+      "search": "吡咯替尼（艾瑞妮） 恒瑞医药 EGFR/HER2/HER4 TKI"
+    },
+    {
+      "id": "drug-hengrui-5",
+      "title": "达尔西利（艾瑞康 / SHR6390）",
+      "label": "达尔西利（艾瑞康 / SHR6390） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-5",
+      "search": "达尔西利（艾瑞康 / SHR6390） 恒瑞医药 CDK4/6 抑制剂"
+    },
+    {
+      "id": "drug-hengrui-6",
+      "title": "瑞维鲁胺（艾瑞恩 / SHR3680）",
+      "label": "瑞维鲁胺（艾瑞恩 / SHR3680） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-6",
+      "search": "瑞维鲁胺（艾瑞恩 / SHR3680） 恒瑞医药 二代 AR 拮抗剂"
+    },
+    {
+      "id": "drug-hengrui-7",
+      "title": "阿得贝利单抗（艾瑞利 / SHR-1316）",
+      "label": "阿得贝利单抗（艾瑞利 / SHR-1316） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-7",
+      "search": "阿得贝利单抗（艾瑞利 / SHR-1316） 恒瑞医药 PD-L1 单抗"
+    },
+    {
+      "id": "drug-hengrui-8",
+      "title": "瑞拉芙普 α（艾泽利 / SHR-1701）",
+      "label": "瑞拉芙普 α（艾泽利 / SHR-1701） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-8",
+      "search": "瑞拉芙普 α（艾泽利 / SHR-1701） 恒瑞医药 PD-L1/TGF-βRII 双功能融合蛋白"
+    },
+    {
+      "id": "drug-hengrui-9",
+      "title": "海曲泊帕（恒曲）",
+      "label": "海曲泊帕（恒曲） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-9",
+      "search": "海曲泊帕（恒曲） 恒瑞医药 TPO 受体激动剂"
+    },
+    {
+      "id": "drug-hengrui-10",
+      "title": "夫那奇珠单抗（SHR-1314）",
+      "label": "夫那奇珠单抗（SHR-1314） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-10",
+      "search": "夫那奇珠单抗（SHR-1314） 恒瑞医药 IL-17A 单抗"
+    },
+    {
+      "id": "drug-hengrui-11",
+      "title": "艾玛昔替尼（SHR0302）",
+      "label": "艾玛昔替尼（SHR0302） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-11",
+      "search": "艾玛昔替尼（SHR0302） 恒瑞医药 JAK1 抑制剂"
+    },
+    {
+      "id": "drug-hengrui-12",
+      "title": "HRS-4357",
+      "label": "HRS-4357 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-12",
+      "search": "HRS-4357 恒瑞医药 PSMA 靶向核药"
+    },
+    {
+      "id": "drug-hengrui-13",
+      "title": "瑞普泊肽（HRS-9531）",
+      "label": "瑞普泊肽（HRS-9531） · 恒瑞医药",
+      "href": "index.html#drug-hengrui-13",
+      "search": "瑞普泊肽（HRS-9531） 恒瑞医药 GLP-1/GIP 双受体激动剂"
+    },
+    {
+      "id": "drug-hengrui-14",
+      "title": "SHR-A2102",
+      "label": "SHR-A2102 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-14",
+      "search": "SHR-A2102 恒瑞医药 Nectin-4 ADC"
+    },
+    {
+      "id": "drug-hengrui-15",
+      "title": "SHR-A1904",
+      "label": "SHR-A1904 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-15",
+      "search": "SHR-A1904 恒瑞医药 CLDN18.2 ADC"
+    },
+    {
+      "id": "drug-hengrui-16",
+      "title": "HRS-4642",
+      "label": "HRS-4642 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-16",
+      "search": "HRS-4642 恒瑞医药 KRAS G12D 抑制剂"
+    },
+    {
+      "id": "drug-hengrui-17",
+      "title": "HRS-6209",
+      "label": "HRS-6209 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-17",
+      "search": "HRS-6209 恒瑞医药 CDK4 抑制剂"
+    },
+    {
+      "id": "drug-hengrui-18",
+      "title": "HRS-8080",
+      "label": "HRS-8080 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-18",
+      "search": "HRS-8080 恒瑞医药 口服 SERD"
+    },
+    {
+      "id": "drug-hengrui-19",
+      "title": "HRS-5041",
+      "label": "HRS-5041 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-19",
+      "search": "HRS-5041 恒瑞医药 AR PROTAC"
+    },
+    {
+      "id": "drug-hengrui-20",
+      "title": "HRS-2189",
+      "label": "HRS-2189 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-20",
+      "search": "HRS-2189 恒瑞医药 KAT6 抑制剂"
+    },
+    {
+      "id": "drug-hengrui-21",
+      "title": "HRS-9821",
+      "label": "HRS-9821 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-21",
+      "search": "HRS-9821 恒瑞医药 PDE3/4 抑制剂"
+    },
+    {
+      "id": "drug-hengrui-22",
+      "title": "SHR-1819",
+      "label": "SHR-1819 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-22",
+      "search": "SHR-1819 恒瑞医药 IL-4Rα 单抗"
+    },
+    {
+      "id": "drug-hengrui-23",
+      "title": "HRS-8427",
+      "label": "HRS-8427 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-23",
+      "search": "HRS-8427 恒瑞医药 头孢地尔衍生物抗菌药"
+    },
+    {
+      "id": "drug-hengrui-24",
+      "title": "SHR-2173",
+      "label": "SHR-2173 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-24",
+      "search": "SHR-2173 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-25",
+      "title": "SHR-1139",
+      "label": "SHR-1139 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-25",
+      "search": "SHR-1139 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-26",
+      "title": "HRS-9813",
+      "label": "HRS-9813 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-26",
+      "search": "HRS-9813 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-27",
+      "title": "HRS-6093",
+      "label": "HRS-6093 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-27",
+      "search": "HRS-6093 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-28",
+      "title": "HRS-7172",
+      "label": "HRS-7172 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-28",
+      "search": "HRS-7172 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-29",
+      "title": "HRS-7525",
+      "label": "HRS-7525 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-29",
+      "search": "HRS-7525 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-30",
+      "title": "SHR-3836",
+      "label": "SHR-3836 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-30",
+      "search": "SHR-3836 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-31",
+      "title": "SHR-7787",
+      "label": "SHR-7787 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-31",
+      "search": "SHR-7787 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-32",
+      "title": "SHR-4610",
+      "label": "SHR-4610 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-32",
+      "search": "SHR-4610 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-33",
+      "title": "SHR-9839",
+      "label": "SHR-9839 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-33",
+      "search": "SHR-9839 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-34",
+      "title": "HRS-4508",
+      "label": "HRS-4508 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-34",
+      "search": "HRS-4508 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-35",
+      "title": "HRS-3005",
+      "label": "HRS-3005 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-35",
+      "search": "HRS-3005 恒瑞医药"
+    },
+    {
+      "id": "drug-hengrui-36",
+      "title": "HRS-7085",
+      "label": "HRS-7085 · 恒瑞医药",
+      "href": "index.html#drug-hengrui-36",
+      "search": "HRS-7085 恒瑞医药"
+    },
+    {
+      "id": "drug-sinobiopharm-1",
+      "title": "安罗替尼（福可维）",
+      "label": "安罗替尼（福可维） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-1",
+      "search": "安罗替尼（福可维） 中国生物制药 多靶点 TKI"
+    },
+    {
+      "id": "drug-sinobiopharm-2",
+      "title": "贝莫苏拜单抗（安得卫 / TQB2450）",
+      "label": "贝莫苏拜单抗（安得卫 / TQB2450） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-2",
+      "search": "贝莫苏拜单抗（安得卫 / TQB2450） 中国生物制药 PD-L1 单抗"
+    },
+    {
+      "id": "drug-sinobiopharm-3",
+      "title": "库莫西利（赛坦欣 / TQB3616）",
+      "label": "库莫西利（赛坦欣 / TQB3616） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-3",
+      "search": "库莫西利（赛坦欣 / TQB3616） 中国生物制药 CDK2/4/6 抑制剂"
+    },
+    {
+      "id": "drug-sinobiopharm-4",
+      "title": "罗伐昔替尼（安煦 / TQ05105）",
+      "label": "罗伐昔替尼（安煦 / TQ05105） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-4",
+      "search": "罗伐昔替尼（安煦 / TQ05105） 中国生物制药 JAK/ROCK 双重抑制剂"
+    },
+    {
+      "id": "drug-sinobiopharm-5",
+      "title": "宗艾替尼（圣赫途）",
+      "label": "宗艾替尼（圣赫途） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-5",
+      "search": "宗艾替尼（圣赫途） 中国生物制药 HER2 选择性 TKI"
+    },
+    {
+      "id": "drug-sinobiopharm-6",
+      "title": "派安普利单抗（安尼可 / AK105）",
+      "label": "派安普利单抗（安尼可 / AK105） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-6",
+      "search": "派安普利单抗（安尼可 / AK105） 中国生物制药 PD-1 单抗"
+    },
+    {
+      "id": "drug-sinobiopharm-7",
+      "title": "依奉阿克（安洛晴）",
+      "label": "依奉阿克（安洛晴） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-7",
+      "search": "依奉阿克（安洛晴） 中国生物制药 二代 ALK TKI"
+    },
+    {
+      "id": "drug-sinobiopharm-8",
+      "title": "安奈克替尼（安柏尼）",
+      "label": "安奈克替尼（安柏尼） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-8",
+      "search": "安奈克替尼（安柏尼） 中国生物制药 ROS1 / ALK / c-MET TKI"
+    },
+    {
+      "id": "drug-sinobiopharm-9",
+      "title": "格索雷塞（安方宁）",
+      "label": "格索雷塞（安方宁） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-9",
+      "search": "格索雷塞（安方宁） 中国生物制药 KRAS G12C 抑制剂"
+    },
+    {
+      "id": "drug-sinobiopharm-10",
+      "title": "TQB2102",
+      "label": "TQB2102 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-10",
+      "search": "TQB2102 中国生物制药 HER2 双表位双抗 ADC"
+    },
+    {
+      "id": "drug-sinobiopharm-11",
+      "title": "维特柯妥拜单抗（LM-302）",
+      "label": "维特柯妥拜单抗（LM-302） · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-11",
+      "search": "维特柯妥拜单抗（LM-302） 中国生物制药 CLDN18.2 ADC"
+    },
+    {
+      "id": "drug-sinobiopharm-12",
+      "title": "M701",
+      "label": "M701 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-12",
+      "search": "M701 中国生物制药 CD3/EpCAM 双抗"
+    },
+    {
+      "id": "drug-sinobiopharm-13",
+      "title": "TQC3721",
+      "label": "TQC3721 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-13",
+      "search": "TQC3721 中国生物制药 吸入 PDE3/4 双重抑制剂"
+    },
+    {
+      "id": "drug-sinobiopharm-14",
+      "title": "TQC2731",
+      "label": "TQC2731 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-14",
+      "search": "TQC2731 中国生物制药 TSLP 单抗"
+    },
+    {
+      "id": "drug-sinobiopharm-15",
+      "title": "TQH3906",
+      "label": "TQH3906 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-15",
+      "search": "TQH3906 中国生物制药 TYK2 抑制剂"
+    },
+    {
+      "id": "drug-sinobiopharm-16",
+      "title": "TQB3019",
+      "label": "TQB3019 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-16",
+      "search": "TQB3019 中国生物制药 BTK OAPD 口服蛋白降解剂"
+    },
+    {
+      "id": "drug-sinobiopharm-17",
+      "title": "LM-108",
+      "label": "LM-108 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-17",
+      "search": "LM-108 中国生物制药 ADCC 增强型 CCR8 单抗"
+    },
+    {
+      "id": "drug-sinobiopharm-18",
+      "title": "TQB6411",
+      "label": "TQB6411 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-18",
+      "search": "TQB6411 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-19",
+      "title": "TQB2922",
+      "label": "TQB2922 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-19",
+      "search": "TQB2922 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-20",
+      "title": "TQB2930",
+      "label": "TQB2930 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-20",
+      "search": "TQB2930 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-21",
+      "title": "TQB3126",
+      "label": "TQB3126 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-21",
+      "search": "TQB3126 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-22",
+      "title": "TQB6426",
+      "label": "TQB6426 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-22",
+      "search": "TQB6426 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-23",
+      "title": "TQB2934",
+      "label": "TQB2934 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-23",
+      "search": "TQB2934 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-24",
+      "title": "TQB2825",
+      "label": "TQB2825 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-24",
+      "search": "TQB2825 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-25",
+      "title": "TQB3107",
+      "label": "TQB3107 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-25",
+      "search": "TQB3107 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-26",
+      "title": "TQB3142",
+      "label": "TQB3142 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-26",
+      "search": "TQB3142 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-27",
+      "title": "TQB3205",
+      "label": "TQB3205 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-27",
+      "search": "TQB3205 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-28",
+      "title": "TQB3454",
+      "label": "TQB3454 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-28",
+      "search": "TQB3454 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-29",
+      "title": "TQC2938",
+      "label": "TQC2938 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-29",
+      "search": "TQC2938 中国生物制药"
+    },
+    {
+      "id": "drug-sinobiopharm-30",
+      "title": "TQB3617",
+      "label": "TQB3617 · 中国生物制药",
+      "href": "index.html#drug-sinobiopharm-30",
+      "search": "TQB3617 中国生物制药"
+    },
+    {
+      "id": "drug-cspc-1",
+      "title": "丁苯酞（恩必普）",
+      "label": "丁苯酞（恩必普） · 石药集团",
+      "href": "index.html#drug-cspc-1",
+      "search": "丁苯酞（恩必普） 石药集团 脑血管化学 1 类创新药"
+    },
+    {
+      "id": "drug-cspc-2",
+      "title": "重组人 TNK 组织型纤溶酶原激活剂（明复乐）",
+      "label": "重组人 TNK 组织型纤溶酶原激活剂（明复乐） · 石药集团",
+      "href": "index.html#drug-cspc-2",
+      "search": "重组人 TNK 组织型纤溶酶原激活剂（明复乐） 石药集团 替奈普酶溶栓药"
+    },
+    {
+      "id": "drug-cspc-3",
+      "title": "恩朗苏拜单抗（恩舒幸）",
+      "label": "恩朗苏拜单抗（恩舒幸） · 石药集团",
+      "href": "index.html#drug-cspc-3",
+      "search": "恩朗苏拜单抗（恩舒幸） 石药集团 PD-1 单抗"
+    },
+    {
+      "id": "drug-cspc-4",
+      "title": "安尼妥单抗（恩尼妥 / KN026）",
+      "label": "安尼妥单抗（恩尼妥 / KN026） · 石药集团",
+      "href": "index.html#drug-cspc-4",
+      "search": "安尼妥单抗（恩尼妥 / KN026） 石药集团 HER2 双表位双抗"
+    },
+    {
+      "id": "drug-cspc-5",
+      "title": "聚乙二醇化重组人粒细胞刺激因子（津优力）",
+      "label": "聚乙二醇化重组人粒细胞刺激因子（津优力） · 石药集团",
+      "href": "index.html#drug-cspc-5",
+      "search": "聚乙二醇化重组人粒细胞刺激因子（津优力） 石药集团 长效 G-CSF"
+    },
+    {
+      "id": "drug-cspc-6",
+      "title": "盐酸米托蒽醌脂质体（多恩达）",
+      "label": "盐酸米托蒽醌脂质体（多恩达） · 石药集团",
+      "href": "index.html#drug-cspc-6",
+      "search": "盐酸米托蒽醌脂质体（多恩达） 石药集团 脂质体化疗剂型"
+    },
+    {
+      "id": "drug-cspc-7",
+      "title": "纳鲁索拜单抗（津立泰）",
+      "label": "纳鲁索拜单抗（津立泰） · 石药集团",
+      "href": "index.html#drug-cspc-7",
+      "search": "纳鲁索拜单抗（津立泰） 石药集团 RANKL 单抗"
+    },
+    {
+      "id": "drug-cspc-8",
+      "title": "SYS6010（CPO301）",
+      "label": "SYS6010（CPO301） · 石药集团",
+      "href": "index.html#drug-cspc-8",
+      "search": "SYS6010（CPO301） 石药集团 EGFR ADC"
+    },
+    {
+      "id": "drug-cspc-9",
+      "title": "SYS6002（CRB-701）",
+      "label": "SYS6002（CRB-701） · 石药集团",
+      "href": "index.html#drug-cspc-9",
+      "search": "SYS6002（CRB-701） 石药集团 Nectin-4 ADC"
+    },
+    {
+      "id": "drug-cspc-10",
+      "title": "SYS6043",
+      "label": "SYS6043 · 石药集团",
+      "href": "index.html#drug-cspc-10",
+      "search": "SYS6043 石药集团 B7-H3 ADC"
+    },
+    {
+      "id": "drug-cspc-11",
+      "title": "SYH2053",
+      "label": "SYH2053 · 石药集团",
+      "href": "index.html#drug-cspc-11",
+      "search": "SYH2053 石药集团 PCSK9 siRNA"
+    },
+    {
+      "id": "drug-cspc-12",
+      "title": "SYS6023",
+      "label": "SYS6023 · 石药集团",
+      "href": "index.html#drug-cspc-12",
+      "search": "SYS6023 石药集团 HER3 ADC"
+    },
+    {
+      "id": "drug-cspc-13",
+      "title": "SYS6051",
+      "label": "SYS6051 · 石药集团",
+      "href": "index.html#drug-cspc-13",
+      "search": "SYS6051 石药集团 TF ADC"
+    },
+    {
+      "id": "drug-cspc-14",
+      "title": "SYS6090",
+      "label": "SYS6090 · 石药集团",
+      "href": "index.html#drug-cspc-14",
+      "search": "SYS6090 石药集团 PD-1/IL-15 双功能融合蛋白/双抗"
+    },
+    {
+      "id": "drug-cspc-15",
+      "title": "SYH2082",
+      "label": "SYH2082 · 石药集团",
+      "href": "index.html#drug-cspc-15",
+      "search": "SYH2082 石药集团 GLP-1/GIP 受体双偏向性激动多肽长效注射液"
+    },
+    {
+      "id": "drug-cspc-16",
+      "title": "SYH2069",
+      "label": "SYH2069 · 石药集团",
+      "href": "index.html#drug-cspc-16",
+      "search": "SYH2069 石药集团 GLP-1/GIP 受体双偏向激动剂"
+    },
+    {
+      "id": "drug-cspc-17",
+      "title": "SYS6052",
+      "label": "SYS6052 · 石药集团",
+      "href": "index.html#drug-cspc-17",
+      "search": "SYS6052 石药集团 重组带状疱疹疫苗"
+    },
+    {
+      "id": "drug-cspc-18",
+      "title": "SYS6041",
+      "label": "SYS6041 · 石药集团",
+      "href": "index.html#drug-cspc-18",
+      "search": "SYS6041 石药集团 卵巢癌在研注射剂"
+    },
+    {
+      "id": "drug-cspc-19",
+      "title": "SYS6020",
+      "label": "SYS6020 · 石药集团",
+      "href": "index.html#drug-cspc-19",
+      "search": "SYS6020 石药集团"
+    },
+    {
+      "id": "drug-cspc-20",
+      "title": "SYS6069",
+      "label": "SYS6069 · 石药集团",
+      "href": "index.html#drug-cspc-20",
+      "search": "SYS6069 石药集团"
+    },
+    {
+      "id": "drug-cspc-21",
+      "title": "SYS6062",
+      "label": "SYS6062 · 石药集团",
+      "href": "index.html#drug-cspc-21",
+      "search": "SYS6062 石药集团"
+    },
+    {
+      "id": "drug-cspc-22",
+      "title": "SYS6088",
+      "label": "SYS6088 · 石药集团",
+      "href": "index.html#drug-cspc-22",
+      "search": "SYS6088 石药集团"
+    },
+    {
+      "id": "drug-cspc-23",
+      "title": "SYH2051",
+      "label": "SYH2051 · 石药集团",
+      "href": "index.html#drug-cspc-23",
+      "search": "SYH2051 石药集团 晚期实体瘤联合在研分子"
+    },
+    {
+      "id": "drug-cspc-24",
+      "title": "SYH2062",
+      "label": "SYH2062 · 石药集团",
+      "href": "index.html#drug-cspc-24",
+      "search": "SYH2062 石药集团"
+    },
+    {
+      "id": "drug-cspc-25",
+      "title": "SYH2068",
+      "label": "SYH2068 · 石药集团",
+      "href": "index.html#drug-cspc-25",
+      "search": "SYH2068 石药集团"
+    },
+    {
+      "id": "drug-cspc-26",
+      "title": "SYH2070",
+      "label": "SYH2070 · 石药集团",
+      "href": "index.html#drug-cspc-26",
+      "search": "SYH2070 石药集团"
+    },
+    {
+      "id": "drug-cspc-27",
+      "title": "SYH9061",
+      "label": "SYH9061 · 石药集团",
+      "href": "index.html#drug-cspc-27",
+      "search": "SYH9061 石药集团"
+    },
+    {
+      "id": "drug-hansoh-1",
+      "title": "阿美替尼（阿美乐 / Aumseqa）",
+      "label": "阿美替尼（阿美乐 / Aumseqa） · 翰森制药",
+      "href": "index.html#drug-hansoh-1",
+      "search": "阿美替尼（阿美乐 / Aumseqa） 翰森制药 三代 EGFR-TKI"
+    },
+    {
+      "id": "drug-hansoh-2",
+      "title": "氟马替尼（豪森昕福）",
+      "label": "氟马替尼（豪森昕福） · 翰森制药",
+      "href": "index.html#drug-hansoh-2",
+      "search": "氟马替尼（豪森昕福） 翰森制药 二代 BCR-ABL TKI"
+    },
+    {
+      "id": "drug-hansoh-3",
+      "title": "伊奈利珠单抗（昕越）",
+      "label": "伊奈利珠单抗（昕越） · 翰森制药",
+      "href": "index.html#drug-hansoh-3",
+      "search": "伊奈利珠单抗（昕越） 翰森制药 CD19 单抗"
+    },
+    {
+      "id": "drug-hansoh-4",
+      "title": "艾米替诺福韦（恒沐）",
+      "label": "艾米替诺福韦（恒沐） · 翰森制药",
+      "href": "index.html#drug-hansoh-4",
+      "search": "艾米替诺福韦（恒沐） 翰森制药 核苷酸类逆转录酶抑制剂"
+    },
+    {
+      "id": "drug-hansoh-5",
+      "title": "聚乙二醇洛塞那肽（孚来美）",
+      "label": "聚乙二醇洛塞那肽（孚来美） · 翰森制药",
+      "href": "index.html#drug-hansoh-5",
+      "search": "聚乙二醇洛塞那肽（孚来美） 翰森制药 长效 GLP-1 受体激动剂"
+    },
+    {
+      "id": "drug-hansoh-6",
+      "title": "培莫沙肽（圣罗莱）",
+      "label": "培莫沙肽（圣罗莱） · 翰森制药",
+      "href": "index.html#drug-hansoh-6",
+      "search": "培莫沙肽（圣罗莱） 翰森制药 长效 EPO 模拟肽"
+    },
+    {
+      "id": "drug-hansoh-7",
+      "title": "瑞康立伏妥塔单抗（HS-20093 / GSK5764227）",
+      "label": "瑞康立伏妥塔单抗（HS-20093 / GSK5764227） · 翰森制药",
+      "href": "index.html#drug-hansoh-7",
+      "search": "瑞康立伏妥塔单抗（HS-20093 / GSK5764227） 翰森制药 B7-H3 ADC"
+    },
+    {
+      "id": "drug-hansoh-8",
+      "title": "HS-20089（GSK5733584）",
+      "label": "HS-20089（GSK5733584） · 翰森制药",
+      "href": "index.html#drug-hansoh-8",
+      "search": "HS-20089（GSK5733584） 翰森制药 B7-H4 ADC"
+    },
+    {
+      "id": "drug-hansoh-9",
+      "title": "奥莱泊肽（HS-20094）",
+      "label": "奥莱泊肽（HS-20094） · 翰森制药",
+      "href": "index.html#drug-hansoh-9",
+      "search": "奥莱泊肽（HS-20094） 翰森制药 GLP-1/GIP 双受体激动剂"
+    },
+    {
+      "id": "drug-hansoh-10",
+      "title": "HS-10504",
+      "label": "HS-10504 · 翰森制药",
+      "href": "index.html#drug-hansoh-10",
+      "search": "HS-10504 翰森制药 四代 EGFR-TKI"
+    },
+    {
+      "id": "drug-hansoh-11",
+      "title": "HS-10382",
+      "label": "HS-10382 · 翰森制药",
+      "href": "index.html#drug-hansoh-11",
+      "search": "HS-10382 翰森制药 BCR-ABL 变构抑制剂（STAMP）"
+    },
+    {
+      "id": "drug-hansoh-12",
+      "title": "HS-20117",
+      "label": "HS-20117 · 翰森制药",
+      "href": "index.html#drug-hansoh-12",
+      "search": "HS-20117 翰森制药 EGFR/c-MET 双特异性抗体"
+    },
+    {
+      "id": "drug-hansoh-13",
+      "title": "HS-20122",
+      "label": "HS-20122 · 翰森制药",
+      "href": "index.html#drug-hansoh-13",
+      "search": "HS-20122 翰森制药 EGFR/c-MET 双抗 ADC"
+    },
+    {
+      "id": "drug-hansoh-14",
+      "title": "HS-20118",
+      "label": "HS-20118 · 翰森制药",
+      "href": "index.html#drug-hansoh-14",
+      "search": "HS-20118 翰森制药 环肽类 IL-23 受体拮抗剂"
+    },
+    {
+      "id": "drug-hansoh-15",
+      "title": "HS-10542",
+      "label": "HS-10542 · 翰森制药",
+      "href": "index.html#drug-hansoh-15",
+      "search": "HS-10542 翰森制药 补体因子 B 小分子抑制剂"
+    },
+    {
+      "id": "drug-hansoh-16",
+      "title": "HS-10506",
+      "label": "HS-10506 · 翰森制药",
+      "href": "index.html#drug-hansoh-16",
+      "search": "HS-10506 翰森制药 食欲素受体（OXR）小分子"
+    },
+    {
+      "id": "drug-hansoh-17",
+      "title": "HS-10541",
+      "label": "HS-10541 · 翰森制药",
+      "href": "index.html#drug-hansoh-17",
+      "search": "HS-10541 翰森制药 KRAS G12C 突变晚期实体瘤 1 类新药"
+    },
+    {
+      "id": "drug-hansoh-18",
+      "title": "HS-10587",
+      "label": "HS-10587 · 翰森制药",
+      "href": "index.html#drug-hansoh-18",
+      "search": "HS-10587 翰森制药 MTAP 缺失晚期实体瘤 1 类新药"
+    },
+    {
+      "id": "drug-hansoh-19",
+      "title": "HS-10522",
+      "label": "HS-10522 · 翰森制药",
+      "href": "index.html#drug-hansoh-19",
+      "search": "HS-10522 翰森制药 未控制高血压/原发性醛固酮增多症 1 类新药"
+    },
+    {
+      "id": "drug-hansoh-20",
+      "title": "HS-10582",
+      "label": "HS-10582 · 翰森制药",
+      "href": "index.html#drug-hansoh-20",
+      "search": "HS-10582 翰森制药 原发性高胆固醇血症/混合型血脂异常 1 类新药"
+    },
+    {
+      "id": "drug-hansoh-21",
+      "title": "HS-20136",
+      "label": "HS-20136 · 翰森制药",
+      "href": "index.html#drug-hansoh-21",
+      "search": "HS-20136 翰森制药 T2DM 及体重管理 1 类新药"
+    },
+    {
+      "id": "drug-hansoh-22",
+      "title": "HS-20110",
+      "label": "HS-20110 · 翰森制药",
+      "href": "index.html#drug-hansoh-22",
+      "search": "HS-20110 翰森制药"
+    },
+    {
+      "id": "drug-hansoh-23",
+      "title": "HS-20137",
+      "label": "HS-20137 · 翰森制药",
+      "href": "index.html#drug-hansoh-23",
+      "search": "HS-20137 翰森制药"
+    },
+    {
+      "id": "drug-hansoh-24",
+      "title": "HS-10561",
+      "label": "HS-10561 · 翰森制药",
+      "href": "index.html#drug-hansoh-24",
+      "search": "HS-10561 翰森制药"
+    },
+    {
+      "id": "drug-hansoh-25",
+      "title": "HS-10566",
+      "label": "HS-10566 · 翰森制药",
+      "href": "index.html#drug-hansoh-25",
+      "search": "HS-10566 翰森制药"
+    },
+    {
+      "id": "drug-hansoh-26",
+      "title": "HS-10390",
+      "label": "HS-10390 · 翰森制药",
+      "href": "index.html#drug-hansoh-26",
+      "search": "HS-10390 翰森制药"
+    },
+    {
+      "id": "drug-3sbio-1",
+      "title": "重组人血小板生成素（特比澳）",
+      "label": "重组人血小板生成素（特比澳） · 三生制药",
+      "href": "index.html#drug-3sbio-1",
+      "search": "重组人血小板生成素（特比澳） 三生制药 rhTPO"
+    },
+    {
+      "id": "drug-3sbio-2",
+      "title": "益比奥 / 赛博尔",
+      "label": "益比奥 / 赛博尔 · 三生制药",
+      "href": "index.html#drug-3sbio-2",
+      "search": "益比奥 / 赛博尔 三生制药 重组人促红素"
+    },
+    {
+      "id": "drug-3sbio-3",
+      "title": "益赛普",
+      "label": "益赛普 · 三生制药",
+      "href": "index.html#drug-3sbio-3",
+      "search": "益赛普 三生制药 TNF 受体-抗体融合蛋白"
+    },
+    {
+      "id": "drug-3sbio-4",
+      "title": "伊尼妥单抗（赛普汀）",
+      "label": "伊尼妥单抗（赛普汀） · 三生制药",
+      "href": "index.html#drug-3sbio-4",
+      "search": "伊尼妥单抗（赛普汀） 三生制药 HER2 单抗"
+    },
+    {
+      "id": "drug-3sbio-5",
+      "title": "蔓迪（米诺地尔）",
+      "label": "蔓迪（米诺地尔） · 三生制药",
+      "href": "index.html#drug-3sbio-5",
+      "search": "蔓迪（米诺地尔） 三生制药 外用脱发用药"
+    },
+    {
+      "id": "drug-3sbio-6",
+      "title": "SSGJ-707（PF-08634404）",
+      "label": "SSGJ-707（PF-08634404） · 三生制药",
+      "href": "index.html#drug-3sbio-6",
+      "search": "SSGJ-707（PF-08634404） 三生制药 PD-1/VEGF 双抗"
+    },
+    {
+      "id": "drug-3sbio-7",
+      "title": "安沐奇塔单抗（益赛拓 / SSGJ-608）",
+      "label": "安沐奇塔单抗（益赛拓 / SSGJ-608） · 三生制药",
+      "href": "index.html#drug-3sbio-7",
+      "search": "安沐奇塔单抗（益赛拓 / SSGJ-608） 三生制药 IL-17A 单抗"
+    },
+    {
+      "id": "drug-3sbio-8",
+      "title": "SSGJ-613",
+      "label": "SSGJ-613 · 三生制药",
+      "href": "index.html#drug-3sbio-8",
+      "search": "SSGJ-613 三生制药 IL-1β 单抗"
+    },
+    {
+      "id": "drug-3sbio-9",
+      "title": "SSGJ-611",
+      "label": "SSGJ-611 · 三生制药",
+      "href": "index.html#drug-3sbio-9",
+      "search": "SSGJ-611 三生制药 IL-4Rα 单抗"
+    },
+    {
+      "id": "drug-3sbio-10",
+      "title": "SSGJ-610",
+      "label": "SSGJ-610 · 三生制药",
+      "href": "index.html#drug-3sbio-10",
+      "search": "SSGJ-610 三生制药 IL-5 单抗"
+    },
+    {
+      "id": "drug-3sbio-11",
+      "title": "601A",
+      "label": "601A · 三生制药",
+      "href": "index.html#drug-3sbio-11",
+      "search": "601A 三生制药 VEGF 单抗"
+    },
+    {
+      "id": "drug-3sbio-12",
+      "title": "DB1303",
+      "label": "DB1303 · 三生制药",
+      "href": "index.html#drug-3sbio-12",
+      "search": "DB1303 三生制药 HER2 ADC"
+    },
+    {
+      "id": "drug-3sbio-13",
+      "title": "627",
+      "label": "627 · 三生制药",
+      "href": "index.html#drug-3sbio-13",
+      "search": "627 三生制药 抗 TL1A 单抗"
+    },
+    {
+      "id": "drug-3sbio-14",
+      "title": "SSGJ-716",
+      "label": "SSGJ-716 · 三生制药",
+      "href": "index.html#drug-3sbio-14",
+      "search": "SSGJ-716 三生制药 抗 OX40L / IL-31RA 双抗"
+    },
+    {
+      "id": "drug-3sbio-15",
+      "title": "SSGJ-705",
+      "label": "SSGJ-705 · 三生制药",
+      "href": "index.html#drug-3sbio-15",
+      "search": "SSGJ-705 三生制药 抗 HER2/PD-1 双特异性抗体"
+    },
+    {
+      "id": "drug-3sbio-16",
+      "title": "SSGJ-706",
+      "label": "SSGJ-706 · 三生制药",
+      "href": "index.html#drug-3sbio-16",
+      "search": "SSGJ-706 三生制药 抗 PD-1/PD-L1 双特异性抗体"
+    },
+    {
+      "id": "drug-baili-1",
+      "title": "伦康依隆妥单抗（宜泽康® / BL-B01D1 / iza-bren）",
+      "label": "伦康依隆妥单抗（宜泽康® / BL-B01D1 / iza-bren） · 百利天恒",
+      "href": "index.html#drug-baili-1",
+      "search": "伦康依隆妥单抗（宜泽康® / BL-B01D1 / iza-bren） 百利天恒 EGFR×HER3 双特异性 ADC"
+    },
+    {
+      "id": "drug-baili-2",
+      "title": "BL-M07D1（T-Bren）",
+      "label": "BL-M07D1（T-Bren） · 百利天恒",
+      "href": "index.html#drug-baili-2",
+      "search": "BL-M07D1（T-Bren） 百利天恒 HER2 ADC"
+    },
+    {
+      "id": "drug-baili-3",
+      "title": "BL-M05D1",
+      "label": "BL-M05D1 · 百利天恒",
+      "href": "index.html#drug-baili-3",
+      "search": "BL-M05D1 百利天恒 Claudin 18.2 ADC"
+    },
+    {
+      "id": "drug-baili-4",
+      "title": "BL-M11D1",
+      "label": "BL-M11D1 · 百利天恒",
+      "href": "index.html#drug-baili-4",
+      "search": "BL-M11D1 百利天恒 CD33 ADC"
+    },
+    {
+      "id": "drug-baili-5",
+      "title": "BL-M08D1",
+      "label": "BL-M08D1 · 百利天恒",
+      "href": "index.html#drug-baili-5",
+      "search": "BL-M08D1 百利天恒 实体瘤 ADC"
+    },
+    {
+      "id": "drug-baili-6",
+      "title": "BL-M09D1",
+      "label": "BL-M09D1 · 百利天恒",
+      "href": "index.html#drug-baili-6",
+      "search": "BL-M09D1 百利天恒 实体瘤 ADC"
+    },
+    {
+      "id": "drug-baili-7",
+      "title": "GNC-077",
+      "label": "GNC-077 · 百利天恒",
+      "href": "index.html#drug-baili-7",
+      "search": "GNC-077 百利天恒 多特异性抗体"
+    },
+    {
+      "id": "drug-baili-8",
+      "title": "BL-M14D1",
+      "label": "BL-M14D1 · 百利天恒",
+      "href": "index.html#drug-baili-8",
+      "search": "BL-M14D1 百利天恒 DLL3 ADC"
+    },
+    {
+      "id": "drug-baili-9",
+      "title": "BL-M24D1",
+      "label": "BL-M24D1 · 百利天恒",
+      "href": "index.html#drug-baili-9",
+      "search": "BL-M24D1 百利天恒 ADC"
+    },
+    {
+      "id": "drug-baili-10",
+      "title": "BL-ARC001",
+      "label": "BL-ARC001 · 百利天恒",
+      "href": "index.html#drug-baili-10",
+      "search": "BL-ARC001 百利天恒 核药偶联物 ARC"
+    },
+    {
+      "id": "drug-baili-11",
+      "title": "BL-ARC002",
+      "label": "BL-ARC002 · 百利天恒",
+      "href": "index.html#drug-baili-11",
+      "search": "BL-ARC002 百利天恒 核药偶联物 ARC"
+    },
+    {
+      "id": "drug-baili-12",
+      "title": "SI-B003",
+      "label": "SI-B003 · 百利天恒",
+      "href": "index.html#drug-baili-12",
+      "search": "SI-B003 百利天恒 PD-1×CTLA-4 双特异性抗体"
+    },
+    {
+      "id": "drug-baili-13",
+      "title": "SI-B036",
+      "label": "SI-B036 · 百利天恒",
+      "href": "index.html#drug-baili-13",
+      "search": "SI-B036 百利天恒"
+    },
+    {
+      "id": "drug-baili-14",
+      "title": "SI-B037",
+      "label": "SI-B037 · 百利天恒",
+      "href": "index.html#drug-baili-14",
+      "search": "SI-B037 百利天恒"
+    },
+    {
+      "id": "drug-baili-15",
+      "title": "GNC-038",
+      "label": "GNC-038 · 百利天恒",
+      "href": "index.html#drug-baili-15",
+      "search": "GNC-038 百利天恒 CD3×4-1BB×PD-L1×CD19 四特异性抗体"
+    },
+    {
+      "id": "drug-baili-16",
+      "title": "GNC-035",
+      "label": "GNC-035 · 百利天恒",
+      "href": "index.html#drug-baili-16",
+      "search": "GNC-035 百利天恒 多特异性抗体"
+    },
+    {
+      "id": "drug-baili-17",
+      "title": "GNC-039",
+      "label": "GNC-039 · 百利天恒",
+      "href": "index.html#drug-baili-17",
+      "search": "GNC-039 百利天恒 多特异性抗体"
+    },
+    {
+      "id": "drug-baili-18",
+      "title": "BL-M17D1",
+      "label": "BL-M17D1 · 百利天恒",
+      "href": "index.html#drug-baili-18",
+      "search": "BL-M17D1 百利天恒 ADC"
+    },
+    {
+      "id": "drug-changchun-1",
+      "title": "重组人生长激素系列（金赛增® / 赛增®）",
+      "label": "重组人生长激素系列（金赛增® / 赛增®） · 长春高新",
+      "href": "index.html#drug-changchun-1",
+      "search": "重组人生长激素系列（金赛增® / 赛增®） 长春高新 长效 / 短效 rhGH"
+    },
+    {
+      "id": "drug-changchun-2",
+      "title": "伏欣奇拜单抗（金蓓欣®）",
+      "label": "伏欣奇拜单抗（金蓓欣®） · 长春高新",
+      "href": "index.html#drug-changchun-2",
+      "search": "伏欣奇拜单抗（金蓓欣®） 长春高新 IL-1β 单抗"
+    },
+    {
+      "id": "drug-changchun-3",
+      "title": "亮丙瑞林缓释制剂（甲磺酸亮丙瑞林 / 微球）",
+      "label": "亮丙瑞林缓释制剂（甲磺酸亮丙瑞林 / 微球） · 长春高新",
+      "href": "index.html#drug-changchun-3",
+      "search": "亮丙瑞林缓释制剂（甲磺酸亮丙瑞林 / 微球） 长春高新 GnRH 激动剂（长效缓释）"
+    },
+    {
+      "id": "drug-changchun-4",
+      "title": "醋酸甲地孕酮口服混悬液（美适亚®）",
+      "label": "醋酸甲地孕酮口服混悬液（美适亚®） · 长春高新",
+      "href": "index.html#drug-changchun-4",
+      "search": "醋酸甲地孕酮口服混悬液（美适亚®） 长春高新 纳米晶恶病质用药"
+    },
+    {
+      "id": "drug-changchun-5",
+      "title": "促卵泡激素系列",
+      "label": "促卵泡激素系列 · 长春高新",
+      "href": "index.html#drug-changchun-5",
+      "search": "促卵泡激素系列 长春高新 辅助生殖促排卵用药"
+    },
+    {
+      "id": "drug-changchun-6",
+      "title": "安脱达®（屋尘螨变应原制剂）",
+      "label": "安脱达®（屋尘螨变应原制剂） · 长春高新",
+      "href": "index.html#drug-changchun-6",
+      "search": "安脱达®（屋尘螨变应原制剂） 长春高新 尘螨过敏脱敏制剂"
+    },
+    {
+      "id": "drug-changchun-7",
+      "title": "带状疱疹减毒活疫苗",
+      "label": "带状疱疹减毒活疫苗 · 长春高新",
+      "href": "index.html#drug-changchun-7",
+      "search": "带状疱疹减毒活疫苗 长春高新 人用疫苗"
+    },
+    {
+      "id": "drug-changchun-8",
+      "title": "水痘减毒活疫苗",
+      "label": "水痘减毒活疫苗 · 长春高新",
+      "href": "index.html#drug-changchun-8",
+      "search": "水痘减毒活疫苗 长春高新 人用疫苗"
+    },
+    {
+      "id": "drug-changchun-9",
+      "title": "鼻喷流感减毒活疫苗",
+      "label": "鼻喷流感减毒活疫苗 · 长春高新",
+      "href": "index.html#drug-changchun-9",
+      "search": "鼻喷流感减毒活疫苗 长春高新 人用疫苗"
+    },
+    {
+      "id": "drug-changchun-10",
+      "title": "GenSci098",
+      "label": "GenSci098 · 长春高新",
+      "href": "index.html#drug-changchun-10",
+      "search": "GenSci098 长春高新 人源化 TSHR 拮抗型单克隆抗体"
+    },
+    {
+      "id": "drug-changchun-11",
+      "title": "GenSci120",
+      "label": "GenSci120 · 长春高新",
+      "href": "index.html#drug-changchun-11",
+      "search": "GenSci120 长春高新 人源化抗 PD-1 阳性 T 细胞清除剂"
+    },
+    {
+      "id": "drug-changchun-12",
+      "title": "GenSci128",
+      "label": "GenSci128 · 长春高新",
+      "href": "index.html#drug-changchun-12",
+      "search": "GenSci128 长春高新 TP53 Y220C 突变选择性重激活剂"
+    },
+    {
+      "id": "drug-changchun-13",
+      "title": "GenSci136",
+      "label": "GenSci136 · 长春高新",
+      "href": "index.html#drug-changchun-13",
+      "search": "GenSci136 长春高新 BCMA 三聚体融合蛋白 / BAFF/APRIL 双靶点拮抗剂"
+    },
+    {
+      "id": "drug-changchun-14",
+      "title": "GenSci139",
+      "label": "GenSci139 · 长春高新",
+      "href": "index.html#drug-changchun-14",
+      "search": "GenSci139 长春高新 EGFR×HER2 双特异性抗体偶联药物"
+    },
+    {
+      "id": "drug-changchun-15",
+      "title": "GenSci140",
+      "label": "GenSci140 · 长春高新",
+      "href": "index.html#drug-changchun-15",
+      "search": "GenSci140 长春高新 FRα 双表位 ADC"
+    },
+    {
+      "id": "drug-changchun-16",
+      "title": "GenSci143",
+      "label": "GenSci143 · 长春高新",
+      "href": "index.html#drug-changchun-16",
+      "search": "GenSci143 长春高新 B7-H3×PSMA 双特异性 ADC"
+    },
+    {
+      "id": "drug-changchun-17",
+      "title": "GenSci144",
+      "label": "GenSci144 · 长春高新",
+      "href": "index.html#drug-changchun-17",
+      "search": "GenSci144 长春高新 SLC6A19 小分子抑制剂"
+    },
+    {
+      "id": "drug-changchun-18",
+      "title": "GenSci145",
+      "label": "GenSci145 · 长春高新",
+      "href": "index.html#drug-changchun-18",
+      "search": "GenSci145 长春高新 突变选择性 PI3Kα 抑制剂"
+    },
+    {
+      "id": "drug-changchun-19",
+      "title": "GenSci148",
+      "label": "GenSci148 · 长春高新",
+      "href": "index.html#drug-changchun-19",
+      "search": "GenSci148 长春高新 眼科生物药 1 类"
+    },
+    {
+      "id": "drug-changchun-20",
+      "title": "GenSci161",
+      "label": "GenSci161 · 长春高新",
+      "href": "index.html#drug-changchun-20",
+      "search": "GenSci161 长春高新 全人源 IgG1 型 IL-1α×IL-1β 双特异性抗体"
+    },
+    {
+      "id": "drug-changchun-21",
+      "title": "GenSci134",
+      "label": "GenSci134 · 长春高新",
+      "href": "index.html#drug-changchun-21",
+      "search": "GenSci134 长春高新 生长激素缺乏症（PGHD/ISS）生物制品 1 类"
+    },
+    {
+      "id": "drug-changchun-22",
+      "title": "GenSci155",
+      "label": "GenSci155 · 长春高新",
+      "href": "index.html#drug-changchun-22",
+      "search": "GenSci155 长春高新"
+    },
+    {
+      "id": "drug-changchun-23",
+      "title": "GenSci164",
+      "label": "GenSci164 · 长春高新",
+      "href": "index.html#drug-changchun-23",
+      "search": "GenSci164 长春高新"
+    },
+    {
+      "id": "drug-haisco-1",
+      "title": "环泊酚注射液（思舒宁® / HSK3486）",
+      "label": "环泊酚注射液（思舒宁® / HSK3486） · 海思科",
+      "href": "index.html#drug-haisco-1",
+      "search": "环泊酚注射液（思舒宁® / HSK3486） 海思科 GABA-A 受体激动剂（1 类静脉麻醉药）"
+    },
+    {
+      "id": "drug-haisco-2",
+      "title": "苯磺酸克利加巴林胶囊（思美宁® / HSK16149）",
+      "label": "苯磺酸克利加巴林胶囊（思美宁® / HSK16149） · 海思科",
+      "href": "index.html#drug-haisco-2",
+      "search": "苯磺酸克利加巴林胶囊（思美宁® / HSK16149） 海思科 第三代中枢钙离子通道调节剂（α2δ 配体）"
+    },
+    {
+      "id": "drug-haisco-3",
+      "title": "考格列汀片（倍长平® / HSK7653）",
+      "label": "考格列汀片（倍长平® / HSK7653） · 海思科",
+      "href": "index.html#drug-haisco-3",
+      "search": "考格列汀片（倍长平® / HSK7653） 海思科 双周口服超长效 DPP-4 抑制剂"
+    },
+    {
+      "id": "drug-haisco-4",
+      "title": "安瑞克芬注射液（思舒静® / HSK21542）",
+      "label": "安瑞克芬注射液（思舒静® / HSK21542） · 海思科",
+      "href": "index.html#drug-haisco-4",
+      "search": "安瑞克芬注射液（思舒静® / HSK21542） 海思科 外周选择性 κ 阿片受体激动剂（KOR）"
+    },
+    {
+      "id": "drug-haisco-5",
+      "title": "琥珀酸思普可泮片（优可盼®）",
+      "label": "琥珀酸思普可泮片（优可盼®） · 海思科",
+      "href": "index.html#drug-haisco-5",
+      "search": "琥珀酸思普可泮片（优可盼®） 海思科 1 类创新药"
+    },
+    {
+      "id": "drug-haisco-6",
+      "title": "HSK31679",
+      "label": "HSK31679 · 海思科",
+      "href": "index.html#drug-haisco-6",
+      "search": "HSK31679 海思科 THR-β 激动剂"
+    },
+    {
+      "id": "drug-haisco-7",
+      "title": "HSK44459",
+      "label": "HSK44459 · 海思科",
+      "href": "index.html#drug-haisco-7",
+      "search": "HSK44459 海思科 PDE4B 抑制剂"
+    },
+    {
+      "id": "drug-haisco-8",
+      "title": "HSK47388",
+      "label": "HSK47388 · 海思科",
+      "href": "index.html#drug-haisco-8",
+      "search": "HSK47388 海思科 自免创新药"
+    },
+    {
+      "id": "drug-haisco-9",
+      "title": "HSK39004",
+      "label": "HSK39004 · 海思科",
+      "href": "index.html#drug-haisco-9",
+      "search": "HSK39004 海思科 COPD 在研创新药"
+    },
+    {
+      "id": "drug-haisco-10",
+      "title": "HSK55718",
+      "label": "HSK55718 · 海思科",
+      "href": "index.html#drug-haisco-10",
+      "search": "HSK55718 海思科 选择性 Nav1.8 抑制剂注射剂"
+    },
+    {
+      "id": "drug-haisco-11",
+      "title": "HSK42360",
+      "label": "HSK42360 · 海思科",
+      "href": "index.html#drug-haisco-11",
+      "search": "HSK42360 海思科 BRAF V600 突变结直肠癌在研小分子"
+    },
+    {
+      "id": "drug-haisco-12",
+      "title": "HSK41959",
+      "label": "HSK41959 · 海思科",
+      "href": "index.html#drug-haisco-12",
+      "search": "HSK41959 海思科 MTAP 缺失晚期实体瘤小分子"
+    },
+    {
+      "id": "drug-haisco-13",
+      "title": "HSK46575",
+      "label": "HSK46575 · 海思科",
+      "href": "index.html#drug-haisco-13",
+      "search": "HSK46575 海思科 前列腺癌联合在研小分子片剂"
+    },
+    {
+      "id": "drug-haisco-14",
+      "title": "HSK50042",
+      "label": "HSK50042 · 海思科",
+      "href": "index.html#drug-haisco-14",
+      "search": "HSK50042 海思科 特发性/进展性肺纤维化在研小分子片剂"
+    },
+    {
+      "id": "drug-haisco-15",
+      "title": "HSK55879",
+      "label": "HSK55879 · 海思科",
+      "href": "index.html#drug-haisco-15",
+      "search": "HSK55879 海思科 T2DM/体重管理在研小分子片剂"
+    },
+    {
+      "id": "drug-haisco-16",
+      "title": "HSK60002",
+      "label": "HSK60002 · 海思科",
+      "href": "index.html#drug-haisco-16",
+      "search": "HSK60002 海思科 特应性皮炎在研小分子片剂"
+    },
+    {
+      "id": "drug-haisco-17",
+      "title": "HSK46256",
+      "label": "HSK46256 · 海思科",
+      "href": "index.html#drug-haisco-17",
+      "search": "HSK46256 海思科 晚期实体瘤在研小分子片剂"
+    },
+    {
+      "id": "drug-haisco-18",
+      "title": "HSK47977",
+      "label": "HSK47977 · 海思科",
+      "href": "index.html#drug-haisco-18",
+      "search": "HSK47977 海思科 非霍奇金淋巴瘤（NHL）在研小分子片剂"
+    },
+    {
+      "id": "drug-haisco-19",
+      "title": "HSK39775",
+      "label": "HSK39775 · 海思科",
+      "href": "index.html#drug-haisco-19",
+      "search": "HSK39775 海思科"
+    },
+    {
+      "id": "drug-haisco-20",
+      "title": "HSK40118",
+      "label": "HSK40118 · 海思科",
+      "href": "index.html#drug-haisco-20",
+      "search": "HSK40118 海思科"
+    },
+    {
+      "id": "drug-kelun-biotech-1",
+      "title": "芦康沙妥珠单抗（佳泰莱® / sac-TMT / SKB264 / MK-2870）",
+      "label": "芦康沙妥珠单抗（佳泰莱® / sac-TMT / SKB264 / MK-2870） · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-1",
+      "search": "芦康沙妥珠单抗（佳泰莱® / sac-TMT / SKB264 / MK-2870） 科伦博泰 TROP2 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-2",
+      "title": "博度曲妥珠单抗（舒泰莱® / A166）",
+      "label": "博度曲妥珠单抗（舒泰莱® / A166） · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-2",
+      "search": "博度曲妥珠单抗（舒泰莱® / A166） 科伦博泰 HER2 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-3",
+      "title": "富马酸仑博替尼（宁泰莱® / A400 / EP0031）",
+      "label": "富马酸仑博替尼（宁泰莱® / A400 / EP0031） · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-3",
+      "search": "富马酸仑博替尼（宁泰莱® / A400 / EP0031） 科伦博泰 选择性 RET 抑制剂"
+    },
+    {
+      "id": "drug-kelun-biotech-4",
+      "title": "塔戈利单抗（科泰莱® / A167）",
+      "label": "塔戈利单抗（科泰莱® / A167） · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-4",
+      "search": "塔戈利单抗（科泰莱® / A167） 科伦博泰 PD-L1 单抗"
+    },
+    {
+      "id": "drug-kelun-biotech-5",
+      "title": "西妥昔单抗 N01（达泰莱® / A140）",
+      "label": "西妥昔单抗 N01（达泰莱® / A140） · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-5",
+      "search": "西妥昔单抗 N01（达泰莱® / A140） 科伦博泰 EGFR 单抗（生物类似药）"
+    },
+    {
+      "id": "drug-kelun-biotech-6",
+      "title": "SKB315",
+      "label": "SKB315 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-6",
+      "search": "SKB315 科伦博泰 Claudin 18.2 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-7",
+      "title": "SKB410（MK-3120）",
+      "label": "SKB410（MK-3120） · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-7",
+      "search": "SKB410（MK-3120） 科伦博泰 Nectin-4 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-8",
+      "title": "SKB571（MK-2750）",
+      "label": "SKB571（MK-2750） · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-8",
+      "search": "SKB571（MK-2750） 科伦博泰 双特异性 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-9",
+      "title": "SKB518",
+      "label": "SKB518 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-9",
+      "search": "SKB518 科伦博泰 实体瘤 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-10",
+      "title": "SKB565",
+      "label": "SKB565 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-10",
+      "search": "SKB565 科伦博泰 双载荷 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-11",
+      "title": "SKB118",
+      "label": "SKB118 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-11",
+      "search": "SKB118 科伦博泰 PD-1/VEGF 双特异性抗体"
+    },
+    {
+      "id": "drug-kelun-biotech-12",
+      "title": "SKB500",
+      "label": "SKB500 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-12",
+      "search": "SKB500 科伦博泰 B7-H3 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-13",
+      "title": "SKB103",
+      "label": "SKB103 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-13",
+      "search": "SKB103 科伦博泰 TAA-IO 双特异性 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-14",
+      "title": "SKB575",
+      "label": "SKB575 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-14",
+      "search": "SKB575 科伦博泰 TSLP 双特异性抗体"
+    },
+    {
+      "id": "drug-kelun-biotech-15",
+      "title": "SKB105",
+      "label": "SKB105 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-15",
+      "search": "SKB105 科伦博泰 ITGB6 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-16",
+      "title": "SKB535",
+      "label": "SKB535 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-16",
+      "search": "SKB535 科伦博泰 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-17",
+      "title": "SKB445",
+      "label": "SKB445 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-17",
+      "search": "SKB445 科伦博泰 ADC"
+    },
+    {
+      "id": "drug-kelun-biotech-18",
+      "title": "SKB107",
+      "label": "SKB107 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-18",
+      "search": "SKB107 科伦博泰 核素偶联药物 RDC"
+    },
+    {
+      "id": "drug-kelun-biotech-19",
+      "title": "KL340399",
+      "label": "KL340399 · 科伦博泰",
+      "href": "index.html#drug-kelun-biotech-19",
+      "search": "KL340399 科伦博泰"
+    },
+    {
+      "id": "drug-legend-1",
+      "title": "西达基奥仑赛（CARVYKTI® / cilta-cel）",
+      "label": "西达基奥仑赛（CARVYKTI® / cilta-cel） · 传奇生物",
+      "href": "index.html#drug-legend-1",
+      "search": "西达基奥仑赛（CARVYKTI® / cilta-cel） 传奇生物 BCMA 靶向自体 CAR-T"
+    },
+    {
+      "id": "drug-legend-2",
+      "title": "LB2501",
+      "label": "LB2501 · 传奇生物",
+      "href": "index.html#drug-legend-2",
+      "search": "LB2501 传奇生物 CD19/CD20 双靶点体内（in vivo）CAR-T"
+    },
+    {
+      "id": "drug-legend-3",
+      "title": "LB1908",
+      "label": "LB1908 · 传奇生物",
+      "href": "index.html#drug-legend-3",
+      "search": "LB1908 传奇生物 Claudin 18.2 靶向自体 CAR-T"
+    },
+    {
+      "id": "drug-legend-4",
+      "title": "LB2102",
+      "label": "LB2102 · 传奇生物",
+      "href": "index.html#drug-legend-4",
+      "search": "LB2102 传奇生物 DLL3 靶向自体 CAR-T"
+    },
+    {
+      "id": "drug-legend-5",
+      "title": "LCAR-AIO",
+      "label": "LCAR-AIO · 传奇生物",
+      "href": "index.html#drug-legend-5",
+      "search": "LCAR-AIO 传奇生物 早期细胞治疗"
+    },
+    {
+      "id": "drug-legend-6",
+      "title": "LCAR-BCDR",
+      "label": "LCAR-BCDR · 传奇生物",
+      "href": "index.html#drug-legend-6",
+      "search": "LCAR-BCDR 传奇生物 复发/难治多发性骨髓瘤 CAR-T"
+    },
+    {
+      "id": "drug-legend-7",
+      "title": "LB2505",
+      "label": "LB2505 · 传奇生物",
+      "href": "index.html#drug-legend-7",
+      "search": "LB2505 传奇生物 早期细胞治疗"
+    },
+    {
+      "id": "drug-legend-8",
+      "title": "LCAR-HL30",
+      "label": "LCAR-HL30 · 传奇生物",
+      "href": "index.html#drug-legend-8",
+      "search": "LCAR-HL30 传奇生物 霍奇金淋巴瘤/ALCL 细胞治疗"
+    },
+    {
+      "id": "drug-simcere-1",
+      "title": "依达拉奉右莰醇（先必新®注射液 / 舌下片）",
+      "label": "依达拉奉右莰醇（先必新®注射液 / 舌下片） · 先声药业",
+      "href": "index.html#drug-simcere-1",
+      "search": "依达拉奉右莰醇（先必新®注射液 / 舌下片） 先声药业 自由基清除剂 + 抗炎复方"
+    },
+    {
+      "id": "drug-simcere-2",
+      "title": "盐酸达利雷生（科唯可®）",
+      "label": "盐酸达利雷生（科唯可®） · 先声药业",
+      "href": "index.html#drug-simcere-2",
+      "search": "盐酸达利雷生（科唯可®） 先声药业 双重食欲素受体拮抗剂（DORA）"
+    },
+    {
+      "id": "drug-simcere-3",
+      "title": "恩沃利单抗（恩维达®）",
+      "label": "恩沃利单抗（恩维达®） · 先声药业",
+      "href": "index.html#drug-simcere-3",
+      "search": "恩沃利单抗（恩维达®） 先声药业 皮下注射 PD-L1 单域抗体"
+    },
+    {
+      "id": "drug-simcere-4",
+      "title": "注射用盐酸曲拉西利（科赛拉®）",
+      "label": "注射用盐酸曲拉西利（科赛拉®） · 先声药业",
+      "href": "index.html#drug-simcere-4",
+      "search": "注射用盐酸曲拉西利（科赛拉®） 先声药业 CDK4/6 抑制剂（骨髓保护）"
+    },
+    {
+      "id": "drug-simcere-5",
+      "title": "西妥昔单抗 β（恩立妥®）",
+      "label": "西妥昔单抗 β（恩立妥®） · 先声药业",
+      "href": "index.html#drug-simcere-5",
+      "search": "西妥昔单抗 β（恩立妥®） 先声药业 EGFR 单抗"
+    },
+    {
+      "id": "drug-simcere-6",
+      "title": "苏维西塔单抗（恩泽舒®）",
+      "label": "苏维西塔单抗（恩泽舒®） · 先声药业",
+      "href": "index.html#drug-simcere-6",
+      "search": "苏维西塔单抗（恩泽舒®） 先声药业 VEGF 单抗"
+    },
+    {
+      "id": "drug-simcere-7",
+      "title": "先诺特韦/利托那韦（先诺欣®）",
+      "label": "先诺特韦/利托那韦（先诺欣®） · 先声药业",
+      "href": "index.html#drug-simcere-7",
+      "search": "先诺特韦/利托那韦（先诺欣®） 先声药业 3CL 蛋白酶抑制剂"
+    },
+    {
+      "id": "drug-simcere-8",
+      "title": "SIM0270",
+      "label": "SIM0270 · 先声药业",
+      "href": "index.html#drug-simcere-8",
+      "search": "SIM0270 先声药业 口服脑穿透 SERD"
+    },
+    {
+      "id": "drug-simcere-9",
+      "title": "SIM0811",
+      "label": "SIM0811 · 先声药业",
+      "href": "index.html#drug-simcere-9",
+      "search": "SIM0811 先声药业 PLG 神经保护创新药"
+    },
+    {
+      "id": "drug-simcere-10",
+      "title": "泽普昔替尼",
+      "label": "泽普昔替尼 · 先声药业",
+      "href": "index.html#drug-simcere-10",
+      "search": "泽普昔替尼 先声药业 JAK1 抑制剂"
+    },
+    {
+      "id": "drug-simcere-11",
+      "title": "SIM0500",
+      "label": "SIM0500 · 先声药业",
+      "href": "index.html#drug-simcere-11",
+      "search": "SIM0500 先声药业 GPRC5D/BCMA/CD3 三抗"
+    },
+    {
+      "id": "drug-simcere-12",
+      "title": "SIM0709",
+      "label": "SIM0709 · 先声药业",
+      "href": "index.html#drug-simcere-12",
+      "search": "SIM0709 先声药业 TL1A/IL-23p19 双特异性抗体"
+    },
+    {
+      "id": "drug-simcere-13",
+      "title": "SIM0689",
+      "label": "SIM0689 · 先声药业",
+      "href": "index.html#drug-simcere-13",
+      "search": "SIM0689 先声药业 PD-1/VEGF 双特异性抗体"
+    },
+    {
+      "id": "drug-simcere-14",
+      "title": "SIM0688",
+      "label": "SIM0688 · 先声药业",
+      "href": "index.html#drug-simcere-14",
+      "search": "SIM0688 先声药业 B7-H3/c-MET 双抗 ADC"
+    },
+    {
+      "id": "drug-simcere-15",
+      "title": "SIM0610",
+      "label": "SIM0610 · 先声药业",
+      "href": "index.html#drug-simcere-15",
+      "search": "SIM0610 先声药业 EGFR/c-MET 双抗 ADC"
+    },
+    {
+      "id": "drug-simcere-16",
+      "title": "SIM0505",
+      "label": "SIM0505 · 先声药业",
+      "href": "index.html#drug-simcere-16",
+      "search": "SIM0505 先声药业 CDH6 ADC"
+    },
+    {
+      "id": "drug-simcere-17",
+      "title": "SIM0609",
+      "label": "SIM0609 · 先声药业",
+      "href": "index.html#drug-simcere-17",
+      "search": "SIM0609 先声药业 CDH17 ADC"
+    },
+    {
+      "id": "drug-simcere-18",
+      "title": "SIM0613",
+      "label": "SIM0613 · 先声药业",
+      "href": "index.html#drug-simcere-18",
+      "search": "SIM0613 先声药业 LRRC15 ADC"
+    },
+    {
+      "id": "drug-simcere-19",
+      "title": "SIM0686",
+      "label": "SIM0686 · 先声药业",
+      "href": "index.html#drug-simcere-19",
+      "search": "SIM0686 先声药业 FGFR2b ADC"
+    },
+    {
+      "id": "drug-simcere-20",
+      "title": "SIM0532",
+      "label": "SIM0532 · 先声药业",
+      "href": "index.html#drug-simcere-20",
+      "search": "SIM0532 先声药业 Pan-RAS 抑制剂"
+    },
+    {
+      "id": "drug-simcere-21",
+      "title": "SIM0518",
+      "label": "SIM0518 · 先声药业",
+      "href": "index.html#drug-simcere-21",
+      "search": "SIM0518 先声药业 第四代 ALK 抑制剂"
+    },
+    {
+      "id": "drug-simcere-22",
+      "title": "SIM0508",
+      "label": "SIM0508 · 先声药业",
+      "href": "index.html#drug-simcere-22",
+      "search": "SIM0508 先声药业 Polθ 抑制剂"
+    },
+    {
+      "id": "drug-simcere-23",
+      "title": "SIM0712",
+      "label": "SIM0712 · 先声药业",
+      "href": "index.html#drug-simcere-23",
+      "search": "SIM0712 先声药业 STAT6 PROTAC"
+    },
+    {
+      "id": "drug-simcere-24",
+      "title": "SIM0725",
+      "label": "SIM0725 · 先声药业",
+      "href": "index.html#drug-simcere-24",
+      "search": "SIM0725 先声药业 CD122 靶向分子"
+    },
+    {
+      "id": "drug-simcere-25",
+      "title": "SIM0278",
+      "label": "SIM0278 · 先声药业",
+      "href": "index.html#drug-simcere-25",
+      "search": "SIM0278 先声药业 IL-2mu-Fc 融合蛋白"
+    },
+    {
+      "id": "drug-simcere-26",
+      "title": "SIM0237",
+      "label": "SIM0237 · 先声药业",
+      "href": "index.html#drug-simcere-26",
+      "search": "SIM0237 先声药业 PD-L1/IL-15v 双功能抗体"
+    },
+    {
+      "id": "drug-simcere-27",
+      "title": "SIM0388",
+      "label": "SIM0388 · 先声药业",
+      "href": "index.html#drug-simcere-27",
+      "search": "SIM0388 先声药业"
+    },
+    {
+      "id": "drug-allist-1",
+      "title": "甲磺酸伏美替尼片（艾弗沙® / AST2818）",
+      "label": "甲磺酸伏美替尼片（艾弗沙® / AST2818） · 艾力斯",
+      "href": "index.html#drug-allist-1",
+      "search": "甲磺酸伏美替尼片（艾弗沙® / AST2818） 艾力斯 三代 EGFR-TKI"
+    },
+    {
+      "id": "drug-allist-2",
+      "title": "枸橼酸戈来雷塞片（艾瑞自® / JAB-21822）",
+      "label": "枸橼酸戈来雷塞片（艾瑞自® / JAB-21822） · 艾力斯",
+      "href": "index.html#drug-allist-2",
+      "search": "枸橼酸戈来雷塞片（艾瑞自® / JAB-21822） 艾力斯 KRAS G12C 抑制剂"
+    },
+    {
+      "id": "drug-allist-3",
+      "title": "普拉替尼胶囊（普吉华®）",
+      "label": "普拉替尼胶囊（普吉华®） · 艾力斯",
+      "href": "index.html#drug-allist-3",
+      "search": "普拉替尼胶囊（普吉华®） 艾力斯 选择性 RET 抑制剂"
+    },
+    {
+      "id": "drug-allist-4",
+      "title": "AST2303",
+      "label": "AST2303 · 艾力斯",
+      "href": "index.html#drug-allist-4",
+      "search": "AST2303 艾力斯 肿瘤靶向小分子"
+    },
+    {
+      "id": "drug-allist-5",
+      "title": "AST1001",
+      "label": "AST1001 · 艾力斯",
+      "href": "index.html#drug-allist-5",
+      "search": "AST1001 艾力斯"
+    },
+    {
+      "id": "drug-henlius-1",
+      "title": "斯鲁利单抗（汉斯状® / Hetronifly® / HLX10）",
+      "label": "斯鲁利单抗（汉斯状® / Hetronifly® / HLX10） · 复宏汉霖",
+      "href": "index.html#drug-henlius-1",
+      "search": "斯鲁利单抗（汉斯状® / Hetronifly® / HLX10） 复宏汉霖 PD-1 单抗"
+    },
+    {
+      "id": "drug-henlius-2",
+      "title": "曲妥珠单抗（汉曲优® / HLX02）",
+      "label": "曲妥珠单抗（汉曲优® / HLX02） · 复宏汉霖",
+      "href": "index.html#drug-henlius-2",
+      "search": "曲妥珠单抗（汉曲优® / HLX02） 复宏汉霖 HER2 单抗（生物类似药）"
+    },
+    {
+      "id": "drug-henlius-3",
+      "title": "利妥昔单抗（汉利康® / HLX01）",
+      "label": "利妥昔单抗（汉利康® / HLX01） · 复宏汉霖",
+      "href": "index.html#drug-henlius-3",
+      "search": "利妥昔单抗（汉利康® / HLX01） 复宏汉霖 CD20 单抗（生物类似药）"
+    },
+    {
+      "id": "drug-henlius-4",
+      "title": "帕妥珠单抗（HLX11 / POHERDY®）",
+      "label": "帕妥珠单抗（HLX11 / POHERDY®） · 复宏汉霖",
+      "href": "index.html#drug-henlius-4",
+      "search": "帕妥珠单抗（HLX11 / POHERDY®） 复宏汉霖 HER2 单抗（生物类似药）"
+    },
+    {
+      "id": "drug-henlius-5",
+      "title": "地舒单抗（HLX14 / BILDYOS®、TUZEMTY®）",
+      "label": "地舒单抗（HLX14 / BILDYOS®、TUZEMTY®） · 复宏汉霖",
+      "href": "index.html#drug-henlius-5",
+      "search": "地舒单抗（HLX14 / BILDYOS®、TUZEMTY®） 复宏汉霖 RANKL 单抗（生物类似药）"
+    },
+    {
+      "id": "drug-henlius-6",
+      "title": "HLX22",
+      "label": "HLX22 · 复宏汉霖",
+      "href": "index.html#drug-henlius-6",
+      "search": "HLX22 复宏汉霖 抗 HER2 创新单抗（新表位）"
+    },
+    {
+      "id": "drug-henlius-7",
+      "title": "HLX07",
+      "label": "HLX07 · 复宏汉霖",
+      "href": "index.html#drug-henlius-7",
+      "search": "HLX07 复宏汉霖 重组抗 EGFR 单抗"
+    },
+    {
+      "id": "drug-henlius-8",
+      "title": "HLX37",
+      "label": "HLX37 · 复宏汉霖",
+      "href": "index.html#drug-henlius-8",
+      "search": "HLX37 复宏汉霖 PD-L1×VEGF 双特异性抗体"
+    },
+    {
+      "id": "drug-henlius-9",
+      "title": "HLX43",
+      "label": "HLX43 · 复宏汉霖",
+      "href": "index.html#drug-henlius-9",
+      "search": "HLX43 复宏汉霖 PD-L1 ADC"
+    },
+    {
+      "id": "drug-henlius-10",
+      "title": "HLX87",
+      "label": "HLX87 · 复宏汉霖",
+      "href": "index.html#drug-henlius-10",
+      "search": "HLX87 复宏汉霖 HER2 ADC"
+    },
+    {
+      "id": "drug-henlius-11",
+      "title": "HLX48",
+      "label": "HLX48 · 复宏汉霖",
+      "href": "index.html#drug-henlius-11",
+      "search": "HLX48 复宏汉霖 c-MET×EGFR 双抗 ADC"
+    },
+    {
+      "id": "drug-henlius-12",
+      "title": "HLX42",
+      "label": "HLX42 · 复宏汉霖",
+      "href": "index.html#drug-henlius-12",
+      "search": "HLX42 复宏汉霖 EGFR ADC"
+    },
+    {
+      "id": "drug-henlius-13",
+      "title": "HLX105",
+      "label": "HLX105 · 复宏汉霖",
+      "href": "index.html#drug-henlius-13",
+      "search": "HLX105 复宏汉霖 PD-1 抗体融合 IL-2 变体融合蛋白"
+    },
+    {
+      "id": "drug-henlius-14",
+      "title": "HLX109",
+      "label": "HLX109 · 复宏汉霖",
+      "href": "index.html#drug-henlius-14",
+      "search": "HLX109 复宏汉霖 IL-1RAP 单克隆抗体"
+    },
+    {
+      "id": "drug-henlius-15",
+      "title": "HLX3901",
+      "label": "HLX3901 · 复宏汉霖",
+      "href": "index.html#drug-henlius-15",
+      "search": "HLX3901 复宏汉霖 DLL3 双表位×CD3×CD28 四特异性抗体"
+    },
+    {
+      "id": "drug-henlius-16",
+      "title": "HLX3902",
+      "label": "HLX3902 · 复宏汉霖",
+      "href": "index.html#drug-henlius-16",
+      "search": "HLX3902 复宏汉霖 STEAP1×CD3×CD28 三特异性抗体"
+    },
+    {
+      "id": "drug-henlius-17",
+      "title": "HLX316",
+      "label": "HLX316 · 复宏汉霖",
+      "href": "index.html#drug-henlius-17",
+      "search": "HLX316 复宏汉霖 B7-H3 唾液酸酶 Fc 融合蛋白"
+    },
+    {
+      "id": "drug-henlius-18",
+      "title": "HLX97",
+      "label": "HLX97 · 复宏汉霖",
+      "href": "index.html#drug-henlius-18",
+      "search": "HLX97 复宏汉霖 KAT6A/B 小分子抑制剂"
+    },
+    {
+      "id": "drug-henlius-19",
+      "title": "HLX49",
+      "label": "HLX49 · 复宏汉霖",
+      "href": "index.html#drug-henlius-19",
+      "search": "HLX49 复宏汉霖 晚期/转移性实体瘤在研分子"
+    },
+    {
+      "id": "drug-henlius-20",
+      "title": "HLX79",
+      "label": "HLX79 · 复宏汉霖",
+      "href": "index.html#drug-henlius-20",
+      "search": "HLX79 复宏汉霖 膜性肾病/狼疮肾炎在研生物药"
+    },
+    {
+      "id": "drug-henlius-21",
+      "title": "HLX6018",
+      "label": "HLX6018 · 复宏汉霖",
+      "href": "index.html#drug-henlius-21",
+      "search": "HLX6018 复宏汉霖 IPF 在研分子"
+    },
+    {
+      "id": "drug-henlius-22",
+      "title": "HLX17",
+      "label": "HLX17 · 复宏汉霖",
+      "href": "index.html#drug-henlius-22",
+      "search": "HLX17 复宏汉霖 帕博利珠单抗生物类似药"
+    },
+    {
+      "id": "drug-henlius-23",
+      "title": "HLX18",
+      "label": "HLX18 · 复宏汉霖",
+      "href": "index.html#drug-henlius-23",
+      "search": "HLX18 复宏汉霖 纳武利尤单抗生物类似药"
+    },
+    {
+      "id": "drug-henlius-24",
+      "title": "HLX13",
+      "label": "HLX13 · 复宏汉霖",
+      "href": "index.html#drug-henlius-24",
+      "search": "HLX13 复宏汉霖 伊匹木单抗生物类似药"
+    },
+    {
+      "id": "drug-henlius-25",
+      "title": "HLX319",
+      "label": "HLX319 · 复宏汉霖",
+      "href": "index.html#drug-henlius-25",
+      "search": "HLX319 复宏汉霖 帕妥珠曲妥珠单抗皮下注射生物类似药"
+    },
+    {
+      "id": "drug-salubris-1",
+      "title": "阿利沙坦酯片（信立坦®）及复方（复立坦® / 复立安®）",
+      "label": "阿利沙坦酯片（信立坦®）及复方（复立坦® / 复立安®） · 信立泰",
+      "href": "index.html#drug-salubris-1",
+      "search": "阿利沙坦酯片（信立坦®）及复方（复立坦® / 复立安®） 信立泰 ARB 及单片复方"
+    },
+    {
+      "id": "drug-salubris-2",
+      "title": "沙库巴曲阿利沙坦钙片（信超妥® / S086）",
+      "label": "沙库巴曲阿利沙坦钙片（信超妥® / S086） · 信立泰",
+      "href": "index.html#drug-salubris-2",
+      "search": "沙库巴曲阿利沙坦钙片（信超妥® / S086） 信立泰 ARNi 小分子共晶"
+    },
+    {
+      "id": "drug-salubris-3",
+      "title": "恩那度司他片（恩那罗®）",
+      "label": "恩那度司他片（恩那罗®） · 信立泰",
+      "href": "index.html#drug-salubris-3",
+      "search": "恩那度司他片（恩那罗®） 信立泰 口服 HIF-PHI"
+    },
+    {
+      "id": "drug-salubris-4",
+      "title": "苯甲酸复格列汀片（信立汀®）",
+      "label": "苯甲酸复格列汀片（信立汀®） · 信立泰",
+      "href": "index.html#drug-salubris-4",
+      "search": "苯甲酸复格列汀片（信立汀®） 信立泰 口服 DPP-4 抑制剂"
+    },
+    {
+      "id": "drug-salubris-5",
+      "title": "注射用重组特立帕肽（欣复泰® / 欣复泰 Plus®）",
+      "label": "注射用重组特立帕肽（欣复泰® / 欣复泰 Plus®） · 信立泰",
+      "href": "index.html#drug-salubris-5",
+      "search": "注射用重组特立帕肽（欣复泰® / 欣复泰 Plus®） 信立泰 PTH 类似物"
+    },
+    {
+      "id": "drug-salubris-6",
+      "title": "SAL003",
+      "label": "SAL003 · 信立泰",
+      "href": "index.html#drug-salubris-6",
+      "search": "SAL003 信立泰 PCSK9 单抗"
+    },
+    {
+      "id": "drug-salubris-7",
+      "title": "SAL0130",
+      "label": "SAL0130 · 信立泰",
+      "href": "index.html#drug-salubris-7",
+      "search": "SAL0130 信立泰 沙库巴曲阿利沙坦氨氯地平三联复方"
+    },
+    {
+      "id": "drug-salubris-8",
+      "title": "JK07（SAL007）",
+      "label": "JK07（SAL007） · 信立泰",
+      "href": "index.html#drug-salubris-8",
+      "search": "JK07（SAL007） 信立泰 重组人 NRG-1-抗 HER3 融合蛋白"
+    },
+    {
+      "id": "drug-salubris-9",
+      "title": "SAL0120",
+      "label": "SAL0120 · 信立泰",
+      "href": "index.html#drug-salubris-9",
+      "search": "SAL0120 信立泰 ETAR 小分子拮抗剂"
+    },
+    {
+      "id": "drug-salubris-10",
+      "title": "SAL0140",
+      "label": "SAL0140 · 信立泰",
+      "href": "index.html#drug-salubris-10",
+      "search": "SAL0140 信立泰 口服小分子醛固酮合成酶抑制剂（ASI）"
+    },
+    {
+      "id": "drug-salubris-11",
+      "title": "SAL0132",
+      "label": "SAL0132 · 信立泰",
+      "href": "index.html#drug-salubris-11",
+      "search": "SAL0132 信立泰 AGT siRNA"
+    },
+    {
+      "id": "drug-salubris-12",
+      "title": "SAL0139",
+      "label": "SAL0139 · 信立泰",
+      "href": "index.html#drug-salubris-12",
+      "search": "SAL0139 信立泰 口服小分子 PCSK9 抑制剂"
+    },
+    {
+      "id": "drug-salubris-13",
+      "title": "JK08",
+      "label": "JK08 · 信立泰",
+      "href": "index.html#drug-salubris-13",
+      "search": "JK08 信立泰 肿瘤创新药"
+    },
+    {
+      "id": "drug-salubris-14",
+      "title": "JK06",
+      "label": "JK06 · 信立泰",
+      "href": "index.html#drug-salubris-14",
+      "search": "JK06 信立泰 抗肿瘤 ADC 药物"
+    },
+    {
+      "id": "drug-salubris-15",
+      "title": "SAL0137",
+      "label": "SAL0137 · 信立泰",
+      "href": "index.html#drug-salubris-15",
+      "search": "SAL0137 信立泰 口服小分子 Lp(a) 抑制剂"
+    },
+    {
+      "id": "drug-salubris-16",
+      "title": "SAL0150",
+      "label": "SAL0150 · 信立泰",
+      "href": "index.html#drug-salubris-16",
+      "search": "SAL0150 信立泰"
+    },
+    {
+      "id": "drug-salubris-17",
+      "title": "SAL0167",
+      "label": "SAL0167 · 信立泰",
+      "href": "index.html#drug-salubris-17",
+      "search": "SAL0167 信立泰"
+    },
+    {
+      "id": "drug-salubris-18",
+      "title": "SAL0195",
+      "label": "SAL0195 · 信立泰",
+      "href": "index.html#drug-salubris-18",
+      "search": "SAL0195 信立泰"
+    },
+    {
+      "id": "drug-salubris-19",
+      "title": "SAL0123",
+      "label": "SAL0123 · 信立泰",
+      "href": "index.html#drug-salubris-19",
+      "search": "SAL0123 信立泰"
+    },
+    {
+      "id": "drug-kanghong-1",
+      "title": "康柏西普眼用注射液（朗沐® / KH902）",
+      "label": "康柏西普眼用注射液（朗沐® / KH902） · 康弘药业",
+      "href": "index.html#drug-kanghong-1",
+      "search": "康柏西普眼用注射液（朗沐® / KH902） 康弘药业 抗 VEGF 融合蛋白（生物 1 类）"
+    },
+    {
+      "id": "drug-kanghong-2",
+      "title": "舒肝解郁胶囊",
+      "label": "舒肝解郁胶囊 · 康弘药业",
+      "href": "index.html#drug-kanghong-2",
+      "search": "舒肝解郁胶囊 康弘药业 中成药（精神神经）"
+    },
+    {
+      "id": "drug-kanghong-3",
+      "title": "松龄血脉康胶囊",
+      "label": "松龄血脉康胶囊 · 康弘药业",
+      "href": "index.html#drug-kanghong-3",
+      "search": "松龄血脉康胶囊 康弘药业 中成药（心脑血管）"
+    },
+    {
+      "id": "drug-kanghong-4",
+      "title": "阿立哌唑（博思清®）",
+      "label": "阿立哌唑（博思清®） · 康弘药业",
+      "href": "index.html#drug-kanghong-4",
+      "search": "阿立哌唑（博思清®） 康弘药业 精神科化药"
+    },
+    {
+      "id": "drug-kanghong-5",
+      "title": "KH607",
+      "label": "KH607 · 康弘药业",
+      "href": "index.html#drug-kanghong-5",
+      "search": "KH607 康弘药业 中枢神经创新药"
+    },
+    {
+      "id": "drug-kanghong-6",
+      "title": "KH631 眼用注射液",
+      "label": "KH631 眼用注射液 · 康弘药业",
+      "href": "index.html#drug-kanghong-6",
+      "search": "KH631 眼用注射液 康弘药业 AAV 基因治疗（抗 VEGF）"
+    },
+    {
+      "id": "drug-kanghong-7",
+      "title": "KH658 眼用注射液",
+      "label": "KH658 眼用注射液 · 康弘药业",
+      "href": "index.html#drug-kanghong-7",
+      "search": "KH658 眼用注射液 康弘药业 AAV 基因治疗（抗 VEGF）"
+    },
+    {
+      "id": "drug-kanghong-8",
+      "title": "KH617",
+      "label": "KH617 · 康弘药业",
+      "href": "index.html#drug-kanghong-8",
+      "search": "KH617 康弘药业 肿瘤创新药"
+    },
+    {
+      "id": "drug-kanghong-9",
+      "title": "KHN702",
+      "label": "KHN702 · 康弘药业",
+      "href": "index.html#drug-kanghong-9",
+      "search": "KHN702 康弘药业 镇痛创新药"
+    },
+    {
+      "id": "drug-kanghong-10",
+      "title": "KH815",
+      "label": "KH815 · 康弘药业",
+      "href": "index.html#drug-kanghong-10",
+      "search": "KH815 康弘药业 肿瘤生物药"
+    },
+    {
+      "id": "drug-kanghong-11",
+      "title": "KH801",
+      "label": "KH801 · 康弘药业",
+      "href": "index.html#drug-kanghong-11",
+      "search": "KH801 康弘药业"
+    },
+    {
+      "id": "drug-junshi-1",
+      "title": "特瑞普利单抗（拓益® / LOQTORZI® / JS001）",
+      "label": "特瑞普利单抗（拓益® / LOQTORZI® / JS001） · 君实生物",
+      "href": "index.html#drug-junshi-1",
+      "search": "特瑞普利单抗（拓益® / LOQTORZI® / JS001） 君实生物 PD-1 单抗"
+    },
+    {
+      "id": "drug-junshi-2",
+      "title": "昂戈瑞西单抗（君适达® / JS002）",
+      "label": "昂戈瑞西单抗（君适达® / JS002） · 君实生物",
+      "href": "index.html#drug-junshi-2",
+      "search": "昂戈瑞西单抗（君适达® / JS002） 君实生物 PCSK9 单抗"
+    },
+    {
+      "id": "drug-junshi-3",
+      "title": "氢溴酸氘瑞米德韦（民得维® / VV116）",
+      "label": "氢溴酸氘瑞米德韦（民得维® / VV116） · 君实生物",
+      "href": "index.html#drug-junshi-3",
+      "search": "氢溴酸氘瑞米德韦（民得维® / VV116） 君实生物 口服核苷类抗病毒药"
+    },
+    {
+      "id": "drug-junshi-4",
+      "title": "阿达木单抗（君迈康® / UBP1211）",
+      "label": "阿达木单抗（君迈康® / UBP1211） · 君实生物",
+      "href": "index.html#drug-junshi-4",
+      "search": "阿达木单抗（君迈康® / UBP1211） 君实生物 TNF-α 单抗（生物类似药）"
+    },
+    {
+      "id": "drug-junshi-5",
+      "title": "蒂法西利单抗（tifcemalimab / JS004）",
+      "label": "蒂法西利单抗（tifcemalimab / JS004） · 君实生物",
+      "href": "index.html#drug-junshi-5",
+      "search": "蒂法西利单抗（tifcemalimab / JS004） 君实生物 BTLA 单抗"
+    },
+    {
+      "id": "drug-junshi-6",
+      "title": "JS207",
+      "label": "JS207 · 君实生物",
+      "href": "index.html#drug-junshi-6",
+      "search": "JS207 君实生物 PD-1×VEGF 双特异性抗体"
+    },
+    {
+      "id": "drug-junshi-7",
+      "title": "JS203",
+      "label": "JS203 · 君实生物",
+      "href": "index.html#drug-junshi-7",
+      "search": "JS203 君实生物 CD20×CD3 双特异性抗体"
+    },
+    {
+      "id": "drug-junshi-8",
+      "title": "JS212",
+      "label": "JS212 · 君实生物",
+      "href": "index.html#drug-junshi-8",
+      "search": "JS212 君实生物 EGFR×HER3 双特异性 ADC"
+    },
+    {
+      "id": "drug-junshi-9",
+      "title": "JS213",
+      "label": "JS213 · 君实生物",
+      "href": "index.html#drug-junshi-9",
+      "search": "JS213 君实生物 PD-1/IL-2 双功能融合蛋白"
+    },
+    {
+      "id": "drug-junshi-10",
+      "title": "JS015",
+      "label": "JS015 · 君实生物",
+      "href": "index.html#drug-junshi-10",
+      "search": "JS015 君实生物 DKK1 单克隆抗体"
+    },
+    {
+      "id": "drug-junshi-11",
+      "title": "JS107",
+      "label": "JS107 · 君实生物",
+      "href": "index.html#drug-junshi-11",
+      "search": "JS107 君实生物 Claudin 18.2 ADC"
+    },
+    {
+      "id": "drug-junshi-12",
+      "title": "JS007",
+      "label": "JS007 · 君实生物",
+      "href": "index.html#drug-junshi-12",
+      "search": "JS007 君实生物 CTLA-4 单克隆抗体"
+    },
+    {
+      "id": "drug-junshi-13",
+      "title": "JS111",
+      "label": "JS111 · 君实生物",
+      "href": "index.html#drug-junshi-13",
+      "search": "JS111 君实生物 第三代 EGFR 抑制剂"
+    },
+    {
+      "id": "drug-junshi-14",
+      "title": "JS010",
+      "label": "JS010 · 君实生物",
+      "href": "index.html#drug-junshi-14",
+      "search": "JS010 君实生物"
+    },
+    {
+      "id": "drug-junshi-15",
+      "title": "JS006",
+      "label": "JS006 · 君实生物",
+      "href": "index.html#drug-junshi-15",
+      "search": "JS006 君实生物"
+    },
+    {
+      "id": "drug-junshi-16",
+      "title": "JS014",
+      "label": "JS014 · 君实生物",
+      "href": "index.html#drug-junshi-16",
+      "search": "JS014 君实生物"
+    },
+    {
+      "id": "drug-junshi-17",
+      "title": "WJ47156",
+      "label": "WJ47156 · 君实生物",
+      "href": "index.html#drug-junshi-17",
+      "search": "WJ47156 君实生物"
+    },
+    {
+      "id": "pipeline-pumitamig",
+      "title": "pumitamig（BNT327 / BMS-986545）",
+      "label": "pumitamig（BNT327 / BMS-986545）（管线与竞争）",
+      "href": "pipeline.html#pumitamig",
+      "search": "pumitamig（BNT327 / BMS-986545）"
+    },
+    {
+      "id": "pipeline-mk-2010",
+      "title": "MK-2010（LM-299）",
+      "label": "MK-2010（LM-299）（管线与竞争）",
+      "href": "pipeline.html#mk-2010",
+      "search": "MK-2010（LM-299）"
+    },
+    {
+      "id": "pipeline-ql1706",
+      "title": "QL1706（齐倍安）",
+      "label": "QL1706（齐倍安）（管线与竞争）",
+      "href": "pipeline.html#ql1706",
+      "search": "QL1706（齐倍安）"
+    },
+    {
+      "id": "pipeline-volrustomig",
+      "title": "volrustomig（MEDI5752）",
+      "label": "volrustomig（MEDI5752）（管线与竞争）",
+      "href": "pipeline.html#volrustomig",
+      "search": "volrustomig（MEDI5752）"
+    },
+    {
+      "id": "pipeline-tivunatamig",
+      "title": "tivunatamig（PF-08634404 / SSGJ-707）",
+      "label": "tivunatamig（PF-08634404 / SSGJ-707）（管线与竞争）",
+      "href": "pipeline.html#tivunatamig",
+      "search": "tivunatamig（PF-08634404 / SSGJ-707）"
+    },
+    {
+      "id": "pipeline-crescent-cr001",
+      "title": "Crescent CR-001（SKB118）与 CR-002",
+      "label": "Crescent CR-001（SKB118）与 CR-002（管线与竞争）",
+      "href": "pipeline.html#crescent-cr001",
+      "search": "Crescent CR-001（SKB118）与 CR-002"
+    }
+  ],
+  "diseases": [
+    {
+      "id": "acute-postop-pain",
+      "title": "术后疼痛与急性疼痛",
+      "label": "术后疼痛与急性疼痛",
+      "href": "diseases/indications/acute-postop-pain.html",
+      "search": "术后疼痛与急性疼痛"
+    },
+    {
+      "id": "ad",
+      "title": "特应性皮炎（AD）",
+      "label": "特应性皮炎（AD）",
+      "href": "diseases/indications/ad.html",
+      "search": "特应性皮炎（AD）"
+    },
+    {
+      "id": "al-amyloidosis",
+      "title": "系统性轻链型淀粉样变性（AL）",
+      "label": "系统性轻链型淀粉样变性（AL）",
+      "href": "diseases/indications/al-amyloidosis.html",
+      "search": "系统性轻链型淀粉样变性（AL）"
+    },
+    {
+      "id": "all",
+      "title": "急性淋巴细胞白血病（ALL）",
+      "label": "急性淋巴细胞白血病（ALL）",
+      "href": "diseases/indications/all.html",
+      "search": "急性淋巴细胞白血病（ALL）"
+    },
+    {
+      "id": "allergic-rhinitis",
+      "title": "变应性鼻炎 / 过敏性鼻炎",
+      "label": "变应性鼻炎 / 过敏性鼻炎",
+      "href": "diseases/indications/allergic-rhinitis.html",
+      "search": "变应性鼻炎 / 过敏性鼻炎"
+    },
+    {
+      "id": "alopecia",
+      "title": "斑秃 / 脱发",
+      "label": "斑秃 / 脱发",
+      "href": "diseases/indications/alopecia.html",
+      "search": "斑秃 / 脱发"
+    },
+    {
+      "id": "ami",
+      "title": "急性心肌梗死（AMI）",
+      "label": "急性心肌梗死（AMI）",
+      "href": "diseases/indications/ami.html",
+      "search": "急性心肌梗死（AMI）"
+    },
+    {
+      "id": "aml-mds",
+      "title": "急性髓系白血病（AML）与骨髓增生异常综合征（MDS）",
+      "label": "急性髓系白血病（AML）与骨髓增生异常综合征（MDS）",
+      "href": "diseases/indications/aml-mds.html",
+      "search": "急性髓系白血病（AML）与骨髓增生异常综合征（MDS）"
+    },
+    {
+      "id": "anesthesia-sedation",
+      "title": "全身麻醉与临床镇静（含 ICU 镇静）",
+      "label": "全身麻醉与临床镇静（含 ICU 镇静）",
+      "href": "diseases/indications/anesthesia-sedation.html",
+      "search": "全身麻醉与临床镇静（含 ICU 镇静）"
+    },
+    {
+      "id": "aplastic-anemia",
+      "title": "重型再生障碍性贫血 / 贫血相关适应症",
+      "label": "重型再生障碍性贫血 / 贫血相关适应症",
+      "href": "diseases/indications/aplastic-anemia.html",
+      "search": "重型再生障碍性贫血 / 贫血相关适应症"
+    },
+    {
+      "id": "art-ovulation",
+      "title": "辅助生殖促排卵",
+      "label": "辅助生殖促排卵",
+      "href": "diseases/indications/art-ovulation.html",
+      "search": "辅助生殖促排卵"
+    },
+    {
+      "id": "as-spa",
+      "title": "强直性脊柱炎 / 中轴型脊柱关节炎",
+      "label": "强直性脊柱炎 / 中轴型脊柱关节炎",
+      "href": "diseases/indications/as-spa.html",
+      "search": "强直性脊柱炎 / 中轴型脊柱关节炎"
+    },
+    {
+      "id": "asthma",
+      "title": "哮喘",
+      "label": "哮喘",
+      "href": "diseases/indications/asthma.html",
+      "search": "哮喘"
+    },
+    {
+      "id": "breast",
+      "title": "乳腺癌",
+      "label": "乳腺癌",
+      "href": "diseases/indications/breast.html",
+      "search": "乳腺癌"
+    },
+    {
+      "id": "btc",
+      "title": "胆道癌（BTC）",
+      "label": "胆道癌（BTC）",
+      "href": "diseases/indications/btc.html",
+      "search": "胆道癌（BTC）"
+    },
+    {
+      "id": "cachexia",
+      "title": "肿瘤/艾滋病相关性厌食及恶病质",
+      "label": "肿瘤/艾滋病相关性厌食及恶病质",
+      "href": "diseases/indications/cachexia.html",
+      "search": "肿瘤/艾滋病相关性厌食及恶病质"
+    },
+    {
+      "id": "cervical",
+      "title": "宫颈癌",
+      "label": "宫颈癌",
+      "href": "diseases/indications/cervical.html",
+      "search": "宫颈癌"
+    },
+    {
+      "id": "cgvhd",
+      "title": "慢性移植物抗宿主病（cGVHD）",
+      "label": "慢性移植物抗宿主病（cGVHD）",
+      "href": "diseases/indications/cgvhd.html",
+      "search": "慢性移植物抗宿主病（cGVHD）"
+    },
+    {
+      "id": "ckd-anemia",
+      "title": "慢性肾脏病（CKD）及肾性贫血 / 透析相关瘙痒",
+      "label": "慢性肾脏病（CKD）及肾性贫血 / 透析相关瘙痒",
+      "href": "diseases/indications/ckd-anemia.html",
+      "search": "慢性肾脏病（CKD）及肾性贫血 / 透析相关瘙痒"
+    },
+    {
+      "id": "cll-sll",
+      "title": "慢性淋巴细胞白血病 / 小淋巴细胞淋巴瘤（CLL/SLL）",
+      "label": "慢性淋巴细胞白血病 / 小淋巴细胞淋巴瘤（CLL/SLL）",
+      "href": "diseases/indications/cll-sll.html",
+      "search": "慢性淋巴细胞白血病 / 小淋巴细胞淋巴瘤（CLL/SLL）"
+    },
+    {
+      "id": "cml",
+      "title": "慢性髓性白血病（CML）",
+      "label": "慢性髓性白血病（CML）",
+      "href": "diseases/indications/cml.html",
+      "search": "慢性髓性白血病（CML）"
+    },
+    {
+      "id": "copd",
+      "title": "慢性阻塞性肺疾病（COPD）",
+      "label": "慢性阻塞性肺疾病（COPD）",
+      "href": "diseases/indications/copd.html",
+      "search": "慢性阻塞性肺疾病（COPD）"
+    },
+    {
+      "id": "covid19",
+      "title": "新型冠状病毒感染（COVID-19）",
+      "label": "新型冠状病毒感染（COVID-19）",
+      "href": "diseases/indications/covid19.html",
+      "search": "新型冠状病毒感染（COVID-19）"
+    },
+    {
+      "id": "crc",
+      "title": "结直肠癌（CRC）",
+      "label": "结直肠癌（CRC）",
+      "href": "diseases/indications/crc.html",
+      "search": "结直肠癌（CRC）"
+    },
+    {
+      "id": "crswnp",
+      "title": "慢性鼻窦炎伴鼻息肉（CRSwNP）",
+      "label": "慢性鼻窦炎伴鼻息肉（CRSwNP）",
+      "href": "diseases/indications/crswnp.html",
+      "search": "慢性鼻窦炎伴鼻息肉（CRSwNP）"
+    },
+    {
+      "id": "depression-anxiety",
+      "title": "抑郁症与焦虑症（含 MDD / 产后抑郁）",
+      "label": "抑郁症与焦虑症（含 MDD / 产后抑郁）",
+      "href": "diseases/indications/depression-anxiety.html",
+      "search": "抑郁症与焦虑症（含 MDD / 产后抑郁）"
+    },
+    {
+      "id": "dlbcl",
+      "title": "弥漫大 B 细胞淋巴瘤（DLBCL）",
+      "label": "弥漫大 B 细胞淋巴瘤（DLBCL）",
+      "href": "diseases/indications/dlbcl.html",
+      "search": "弥漫大 B 细胞淋巴瘤（DLBCL）"
+    },
+    {
+      "id": "dme",
+      "title": "糖尿病性黄斑水肿（DME）",
+      "label": "糖尿病性黄斑水肿（DME）",
+      "href": "diseases/indications/dme.html",
+      "search": "糖尿病性黄斑水肿（DME）"
+    },
+    {
+      "id": "dyslipidemia",
+      "title": "高胆固醇血症 / 血脂异常 / 高 Lp(a)",
+      "label": "高胆固醇血症 / 血脂异常 / 高 Lp(a)",
+      "href": "diseases/indications/dyslipidemia.html",
+      "search": "高胆固醇血症 / 血脂异常 / 高 Lp(a)"
+    },
+    {
+      "id": "endometrial",
+      "title": "子宫内膜癌",
+      "label": "子宫内膜癌",
+      "href": "diseases/indications/endometrial.html",
+      "search": "子宫内膜癌"
+    },
+    {
+      "id": "endometriosis",
+      "title": "子宫内膜异位症相关疼痛",
+      "label": "子宫内膜异位症相关疼痛",
+      "href": "diseases/indications/endometriosis.html",
+      "search": "子宫内膜异位症相关疼痛"
+    },
+    {
+      "id": "escc",
+      "title": "食管癌 / 食管鳞癌（ESCC）",
+      "label": "食管癌 / 食管鳞癌（ESCC）",
+      "href": "diseases/indications/escc.html",
+      "search": "食管癌 / 食管鳞癌（ESCC）"
+    },
+    {
+      "id": "fl",
+      "title": "滤泡性淋巴瘤（FL）",
+      "label": "滤泡性淋巴瘤（FL）",
+      "href": "diseases/indications/fl.html",
+      "search": "滤泡性淋巴瘤（FL）"
+    },
+    {
+      "id": "gastric",
+      "title": "胃癌及胃食管结合部腺癌",
+      "label": "胃癌及胃食管结合部腺癌",
+      "href": "diseases/indications/gastric.html",
+      "search": "胃癌及胃食管结合部腺癌"
+    },
+    {
+      "id": "ghd",
+      "title": "生长激素缺乏症 / 矮小症",
+      "label": "生长激素缺乏症 / 矮小症",
+      "href": "diseases/indications/ghd.html",
+      "search": "生长激素缺乏症 / 矮小症"
+    },
+    {
+      "id": "gist",
+      "title": "胃肠道间质瘤（GIST）",
+      "label": "胃肠道间质瘤（GIST）",
+      "href": "diseases/indications/gist.html",
+      "search": "胃肠道间质瘤（GIST）"
+    },
+    {
+      "id": "glioma",
+      "title": "脑胶质瘤 / 胶质母细胞瘤",
+      "label": "脑胶质瘤 / 胶质母细胞瘤",
+      "href": "diseases/indications/glioma.html",
+      "search": "脑胶质瘤 / 胶质母细胞瘤"
+    },
+    {
+      "id": "gout",
+      "title": "痛风 / 急性痛风性关节炎 / 高尿酸血症",
+      "label": "痛风 / 急性痛风性关节炎 / 高尿酸血症",
+      "href": "diseases/indications/gout.html",
+      "search": "痛风 / 急性痛风性关节炎 / 高尿酸血症"
+    },
+    {
+      "id": "hbv",
+      "title": "慢性乙型肝炎（HBV）",
+      "label": "慢性乙型肝炎（HBV）",
+      "href": "diseases/indications/hbv.html",
+      "search": "慢性乙型肝炎（HBV）"
+    },
+    {
+      "id": "hcc",
+      "title": "肝细胞癌（HCC）",
+      "label": "肝细胞癌（HCC）",
+      "href": "diseases/indications/hcc.html",
+      "search": "肝细胞癌（HCC）"
+    },
+    {
+      "id": "heart-failure",
+      "title": "心力衰竭（HF）",
+      "label": "心力衰竭（HF）",
+      "href": "diseases/indications/heart-failure.html",
+      "search": "心力衰竭（HF）"
+    },
+    {
+      "id": "herpes-zoster",
+      "title": "带状疱疹 / 水痘（VZV 预防与相关神经痛）",
+      "label": "带状疱疹 / 水痘（VZV 预防与相关神经痛）",
+      "href": "diseases/indications/herpes-zoster.html",
+      "search": "带状疱疹 / 水痘（VZV 预防与相关神经痛）"
+    },
+    {
+      "id": "hl",
+      "title": "霍奇金淋巴瘤（HL）",
+      "label": "霍奇金淋巴瘤（HL）",
+      "href": "diseases/indications/hl.html",
+      "search": "霍奇金淋巴瘤（HL）"
+    },
+    {
+      "id": "hnscc",
+      "title": "头颈鳞癌（HNSCC）",
+      "label": "头颈鳞癌（HNSCC）",
+      "href": "diseases/indications/hnscc.html",
+      "search": "头颈鳞癌（HNSCC）"
+    },
+    {
+      "id": "hypertension",
+      "title": "高血压（原发性高血压）",
+      "label": "高血压（原发性高血压）",
+      "href": "diseases/indications/hypertension.html",
+      "search": "高血压（原发性高血压）"
+    },
+    {
+      "id": "ibd-uc",
+      "title": "溃疡性结肠炎（UC）",
+      "label": "溃疡性结肠炎（UC）",
+      "href": "diseases/indications/ibd-uc.html",
+      "search": "溃疡性结肠炎（UC）"
+    },
+    {
+      "id": "iga-nephropathy",
+      "title": "IgA 肾病",
+      "label": "IgA 肾病",
+      "href": "diseases/indications/iga-nephropathy.html",
+      "search": "IgA 肾病"
+    },
+    {
+      "id": "igg4-rd",
+      "title": "IgG4 相关性疾病",
+      "label": "IgG4 相关性疾病",
+      "href": "diseases/indications/igg4-rd.html",
+      "search": "IgG4 相关性疾病"
+    },
+    {
+      "id": "influenza",
+      "title": "流行性感冒（流感）",
+      "label": "流行性感冒（流感）",
+      "href": "diseases/indications/influenza.html",
+      "search": "流行性感冒（流感）"
+    },
+    {
+      "id": "insomnia",
+      "title": "失眠症",
+      "label": "失眠症",
+      "href": "diseases/indications/insomnia.html",
+      "search": "失眠症"
+    },
+    {
+      "id": "itp",
+      "title": "免疫性血小板减少症（ITP）",
+      "label": "免疫性血小板减少症（ITP）",
+      "href": "diseases/indications/itp.html",
+      "search": "免疫性血小板减少症（ITP）"
+    },
+    {
+      "id": "malignant-ascites",
+      "title": "恶性腹水",
+      "label": "恶性腹水",
+      "href": "diseases/indications/malignant-ascites.html",
+      "search": "恶性腹水"
+    },
+    {
+      "id": "mash",
+      "title": "代谢相关脂肪性肝炎（MASH / NASH）",
+      "label": "代谢相关脂肪性肝炎（MASH / NASH）",
+      "href": "diseases/indications/mash.html",
+      "search": "代谢相关脂肪性肝炎（MASH / NASH）"
+    },
+    {
+      "id": "mcl",
+      "title": "套细胞淋巴瘤（MCL）",
+      "label": "套细胞淋巴瘤（MCL）",
+      "href": "diseases/indications/mcl.html",
+      "search": "套细胞淋巴瘤（MCL）"
+    },
+    {
+      "id": "melanoma",
+      "title": "黑色素瘤",
+      "label": "黑色素瘤",
+      "href": "diseases/indications/melanoma.html",
+      "search": "黑色素瘤"
+    },
+    {
+      "id": "membranous-nephropathy",
+      "title": "膜性肾病",
+      "label": "膜性肾病",
+      "href": "diseases/indications/membranous-nephropathy.html",
+      "search": "膜性肾病"
+    },
+    {
+      "id": "mg",
+      "title": "重症肌无力（MG）",
+      "label": "重症肌无力（MG）",
+      "href": "diseases/indications/mg.html",
+      "search": "重症肌无力（MG）"
+    },
+    {
+      "id": "migraine",
+      "title": "偏头痛（Migraine）",
+      "label": "偏头痛（Migraine）",
+      "href": "diseases/indications/migraine.html",
+      "search": "偏头痛（Migraine）"
+    },
+    {
+      "id": "mm",
+      "title": "多发性骨髓瘤（MM）",
+      "label": "多发性骨髓瘤（MM）",
+      "href": "diseases/indications/mm.html",
+      "search": "多发性骨髓瘤（MM）"
+    },
+    {
+      "id": "ms-nmosd",
+      "title": "多发性硬化（MS）/ 视神经脊髓炎谱系疾病（NMOSD）/ MOGAD",
+      "label": "多发性硬化（MS）/ 视神经脊髓炎谱系疾病（NMOSD）/ MOGAD",
+      "href": "diseases/indications/ms-nmosd.html",
+      "search": "多发性硬化（MS）/ 视神经脊髓炎谱系疾病（NMOSD）/ MOGAD"
+    },
+    {
+      "id": "myelofibrosis",
+      "title": "骨髓纤维化（MF）",
+      "label": "骨髓纤维化（MF）",
+      "href": "diseases/indications/myelofibrosis.html",
+      "search": "骨髓纤维化（MF）"
+    },
+    {
+      "id": "mzl",
+      "title": "边缘区淋巴瘤（MZL）",
+      "label": "边缘区淋巴瘤（MZL）",
+      "href": "diseases/indications/mzl.html",
+      "search": "边缘区淋巴瘤（MZL）"
+    },
+    {
+      "id": "net",
+      "title": "神经内分泌肿瘤（NET / NEC）",
+      "label": "神经内分泌肿瘤（NET / NEC）",
+      "href": "diseases/indications/net.html",
+      "search": "神经内分泌肿瘤（NET / NEC）"
+    },
+    {
+      "id": "neuropathic-pain",
+      "title": "神经病理性疼痛（DPNP / PHN / 中枢痛）与纤维肌痛",
+      "label": "神经病理性疼痛（DPNP / PHN / 中枢痛）与纤维肌痛",
+      "href": "diseases/indications/neuropathic-pain.html",
+      "search": "神经病理性疼痛（DPNP / PHN / 中枢痛）与纤维肌痛"
+    },
+    {
+      "id": "neutropenia",
+      "title": "化疗后中性粒细胞减少症",
+      "label": "化疗后中性粒细胞减少症",
+      "href": "diseases/indications/neutropenia.html",
+      "search": "化疗后中性粒细胞减少症"
+    },
+    {
+      "id": "npc",
+      "title": "鼻咽癌（NPC）",
+      "label": "鼻咽癌（NPC）",
+      "href": "diseases/indications/npc.html",
+      "search": "鼻咽癌（NPC）"
+    },
+    {
+      "id": "nsclc",
+      "title": "非小细胞肺癌（NSCLC）",
+      "label": "非小细胞肺癌（NSCLC）",
+      "href": "diseases/indications/nsclc.html",
+      "search": "非小细胞肺癌（NSCLC）"
+    },
+    {
+      "id": "obesity",
+      "title": "肥胖症 / 超重减重",
+      "label": "肥胖症 / 超重减重",
+      "href": "diseases/indications/obesity.html",
+      "search": "肥胖症 / 超重减重"
+    },
+    {
+      "id": "osteoporosis",
+      "title": "骨质疏松症",
+      "label": "骨质疏松症",
+      "href": "diseases/indications/osteoporosis.html",
+      "search": "骨质疏松症"
+    },
+    {
+      "id": "other-nhl",
+      "title": "非霍奇金淋巴瘤 / B 细胞淋巴瘤（未细分子型）",
+      "label": "非霍奇金淋巴瘤 / B 细胞淋巴瘤（未细分子型）",
+      "href": "diseases/indications/other-nhl.html",
+      "search": "非霍奇金淋巴瘤 / B 细胞淋巴瘤（未细分子型）"
+    },
+    {
+      "id": "ovarian",
+      "title": "卵巢癌",
+      "label": "卵巢癌",
+      "href": "diseases/indications/ovarian.html",
+      "search": "卵巢癌"
+    },
+    {
+      "id": "pancreatic",
+      "title": "胰腺癌",
+      "label": "胰腺癌",
+      "href": "diseases/indications/pancreatic.html",
+      "search": "胰腺癌"
+    },
+    {
+      "id": "pku",
+      "title": "苯丙酮尿症（PKU）",
+      "label": "苯丙酮尿症（PKU）",
+      "href": "diseases/indications/pku.html",
+      "search": "苯丙酮尿症（PKU）"
+    },
+    {
+      "id": "pneumonia-habp",
+      "title": "医院获得性/呼吸机相关性细菌性肺炎（HABP / VABP）",
+      "label": "医院获得性/呼吸机相关性细菌性肺炎（HABP / VABP）",
+      "href": "diseases/indications/pneumonia-habp.html",
+      "search": "医院获得性/呼吸机相关性细菌性肺炎（HABP / VABP）"
+    },
+    {
+      "id": "precocious-puberty",
+      "title": "中枢性性早熟",
+      "label": "中枢性性早熟",
+      "href": "diseases/indications/precocious-puberty.html",
+      "search": "中枢性性早熟"
+    },
+    {
+      "id": "primary-aldosteronism",
+      "title": "原发性醛固酮增多症",
+      "label": "原发性醛固酮增多症",
+      "href": "diseases/indications/primary-aldosteronism.html",
+      "search": "原发性醛固酮增多症"
+    },
+    {
+      "id": "prostate",
+      "title": "前列腺癌",
+      "label": "前列腺癌",
+      "href": "diseases/indications/prostate.html",
+      "search": "前列腺癌"
+    },
+    {
+      "id": "psa",
+      "title": "银屑病关节炎（PsA）",
+      "label": "银屑病关节炎（PsA）",
+      "href": "diseases/indications/psa.html",
+      "search": "银屑病关节炎（PsA）"
+    },
+    {
+      "id": "psoriasis",
+      "title": "银屑病（斑块状银屑病）",
+      "label": "银屑病（斑块状银屑病）",
+      "href": "diseases/indications/psoriasis.html",
+      "search": "银屑病（斑块状银屑病）"
+    },
+    {
+      "id": "ptcl-alcl",
+      "title": "外周 T 细胞淋巴瘤（PTCL）与间变性大细胞淋巴瘤（ALCL）",
+      "label": "外周 T 细胞淋巴瘤（PTCL）与间变性大细胞淋巴瘤（ALCL）",
+      "href": "diseases/indications/ptcl-alcl.html",
+      "search": "外周 T 细胞淋巴瘤（PTCL）与间变性大细胞淋巴瘤（ALCL）"
+    },
+    {
+      "id": "pulm-fibrosis",
+      "title": "肺纤维化（IPF / PPF）",
+      "label": "肺纤维化（IPF / PPF）",
+      "href": "diseases/indications/pulm-fibrosis.html",
+      "search": "肺纤维化（IPF / PPF）"
+    },
+    {
+      "id": "ra",
+      "title": "类风湿关节炎（RA）",
+      "label": "类风湿关节炎（RA）",
+      "href": "diseases/indications/ra.html",
+      "search": "类风湿关节炎（RA）"
+    },
+    {
+      "id": "rcc",
+      "title": "肾细胞癌（RCC）",
+      "label": "肾细胞癌（RCC）",
+      "href": "diseases/indications/rcc.html",
+      "search": "肾细胞癌（RCC）"
+    },
+    {
+      "id": "rvo",
+      "title": "视网膜静脉阻塞（RVO / BRVO / CRVO）与脉络膜新生血管",
+      "label": "视网膜静脉阻塞（RVO / BRVO / CRVO）与脉络膜新生血管",
+      "href": "diseases/indications/rvo.html",
+      "search": "视网膜静脉阻塞（RVO / BRVO / CRVO）与脉络膜新生血管"
+    },
+    {
+      "id": "sarcoma",
+      "title": "软组织肉瘤 / 骨肉瘤",
+      "label": "软组织肉瘤 / 骨肉瘤",
+      "href": "diseases/indications/sarcoma.html",
+      "search": "软组织肉瘤 / 骨肉瘤"
+    },
+    {
+      "id": "schizophrenia",
+      "title": "精神分裂症",
+      "label": "精神分裂症",
+      "href": "diseases/indications/schizophrenia.html",
+      "search": "精神分裂症"
+    },
+    {
+      "id": "sclc",
+      "title": "小细胞肺癌（SCLC）",
+      "label": "小细胞肺癌（SCLC）",
+      "href": "diseases/indications/sclc.html",
+      "search": "小细胞肺癌（SCLC）"
+    },
+    {
+      "id": "sjia",
+      "title": "全身型幼年特发性关节炎（sJIA）",
+      "label": "全身型幼年特发性关节炎（sJIA）",
+      "href": "diseases/indications/sjia.html",
+      "search": "全身型幼年特发性关节炎（sJIA）"
+    },
+    {
+      "id": "sjogren",
+      "title": "干燥综合征（Sjögren）",
+      "label": "干燥综合征（Sjögren）",
+      "href": "diseases/indications/sjogren.html",
+      "search": "干燥综合征（Sjögren）"
+    },
+    {
+      "id": "sle",
+      "title": "系统性红斑狼疮（SLE）及狼疮性肾炎",
+      "label": "系统性红斑狼疮（SLE）及狼疮性肾炎",
+      "href": "diseases/indications/sle.html",
+      "search": "系统性红斑狼疮（SLE）及狼疮性肾炎"
+    },
+    {
+      "id": "stroke",
+      "title": "急性缺血性脑卒中（AIS）",
+      "label": "急性缺血性脑卒中（AIS）",
+      "href": "diseases/indications/stroke.html",
+      "search": "急性缺血性脑卒中（AIS）"
+    },
+    {
+      "id": "t2dm",
+      "title": "2 型糖尿病（T2DM）",
+      "label": "2 型糖尿病（T2DM）",
+      "href": "diseases/indications/t2dm.html",
+      "search": "2 型糖尿病（T2DM）"
+    },
+    {
+      "id": "ted",
+      "title": "甲状腺眼病（TED）",
+      "label": "甲状腺眼病（TED）",
+      "href": "diseases/indications/ted.html",
+      "search": "甲状腺眼病（TED）"
+    },
+    {
+      "id": "thyroid-cancer",
+      "title": "甲状腺癌（含甲状腺髓样癌）",
+      "label": "甲状腺癌（含甲状腺髓样癌）",
+      "href": "diseases/indications/thyroid-cancer.html",
+      "search": "甲状腺癌（含甲状腺髓样癌）"
+    },
+    {
+      "id": "urothelial",
+      "title": "尿路上皮癌（膀胱癌）",
+      "label": "尿路上皮癌（膀胱癌）",
+      "href": "diseases/indications/urothelial.html",
+      "search": "尿路上皮癌（膀胱癌）"
+    },
+    {
+      "id": "urticaria",
+      "title": "慢性自发性荨麻疹（CSU）",
+      "label": "慢性自发性荨麻疹（CSU）",
+      "href": "diseases/indications/urticaria.html",
+      "search": "慢性自发性荨麻疹（CSU）"
+    },
+    {
+      "id": "uveitis",
+      "title": "葡萄膜炎（Uveitis）",
+      "label": "葡萄膜炎（Uveitis）",
+      "href": "diseases/indications/uveitis.html",
+      "search": "葡萄膜炎（Uveitis）"
+    },
+    {
+      "id": "vitiligo",
+      "title": "白癜风",
+      "label": "白癜风",
+      "href": "diseases/indications/vitiligo.html",
+      "search": "白癜风"
+    },
+    {
+      "id": "wamd",
+      "title": "湿性年龄相关性黄斑变性（wAMD）",
+      "label": "湿性年龄相关性黄斑变性（wAMD）",
+      "href": "diseases/indications/wamd.html",
+      "search": "湿性年龄相关性黄斑变性（wAMD）"
+    },
+    {
+      "id": "wm",
+      "title": "华氏巨球蛋白血症（WM）",
+      "label": "华氏巨球蛋白血症（WM）",
+      "href": "diseases/indications/wm.html",
+      "search": "华氏巨球蛋白血症（WM）"
     }
   ],
   "entries": [
@@ -435,6 +4191,20 @@
       "kicker": "I 期 · 双抗 ADC",
       "href": "entries/ak158d1.html",
       "search": "AK158D1（EGFR/TROP2 双抗 ADC） EGFR/TROP2 双抗 ADC。2026 年 7 月递交临床试验申请，9 月获批 I 期的标题。首次人体 I 期 NCT07939919 尚未招募。 AK158D1 是 EGFR/TROP2 双抗 ADC。首次人体 I 期尚未招募，尚无可以拿来讨论疗效的随机数据。 AK158D1 是 EGFR/TROP2 双抗 ADC，2026 年 7 月递交临床试验申请，9 月获批 I 期的标题。首次人体 I 期 NCT07939919（方案号 AK158D1-101）于 2026-11-16 首次发布，状态为尚未招募，计划入组 349 例（估计），未见结果。 I 期 · 双抗 ADC 康方生物 AK158D1 晚期实体瘤 AK158D1 NCT07939919 AK158D1-101 "
+    },
+    {
+      "slug": "bispecific-adc-intl-compare",
+      "title": "双抗与 ADC 国际对照",
+      "kicker": "同靶点对照",
+      "href": "entries/bispecific-adc-intl-compare.html",
+      "search": "双抗与 ADC 国际对照 同靶点对照 双抗与 ADC 国际对照 按靶点列出各家品种的当前阶段、全球试验和试验对照药。这里只列阶段与登记，不比较疗效优劣。 PD-(L)1 / VEGF 双抗 HER2 ADC B7-H3 ADC TROP2 / EGFR / Nectin-4 ADC PD-(L)1 / VEGF 双抗 回到首页同靶点一节 品种与公司 靶点类型 当前阶段 海外或全球试验 试验对照药 海外权益或合作方 依沃西（AK112） 康方生物 PD-1/VEGF 双抗 中国已上市 / 全球 III 期 Summit 主导多项全球 III 期，包括 HARMONi-3。 全球 HARMONi-3：依沃西联合化疗，对照帕博利珠单抗联合化疗。 海外核心市场权益授予 Summit Therapeutics。 SSGJ-707（PF-08634404） 三生制药 / 辉瑞 PD-1/VEGF 双抗 全球 III 期 全球多中心 III 期由辉瑞主导，覆盖非小细胞肺癌、结直肠癌、子宫内膜癌、胃食管癌、小细胞肺癌等。 Symbiotic-Lung-01（NCT07222566，一线 NSCLC）：对照帕博利珠单抗联合化疗。SYMBIOTIC-GI-03（NCT07222800，初治转移性结直肠癌）：对照贝伐珠单抗联合化疗。Symbiotic-GYN-18（NCT07578649，晚期或复发 MMR 完善型子宫内膜癌）：对照帕博利珠单抗联合化疗。Symbiotic-GU-07（NCT07954882，一线尿路上皮癌，联合维恩妥尤单抗）：对照维恩妥尤单抗联合帕博利珠单抗。 2025 年达成全球独家许可，三生保留中国区供应及商业化协作权益；合作方为辉瑞（Pfizer）。 RC148（ABBV-1480） 荣昌生物 / 艾伯维 PD-1/VEGF 双抗 II/III 期 艾伯维申办的全球鳞状 NSCLC III 期 NCT07756645 登记为招募中。 全球鳞状 NSCLC III 期 NCT07756645：ABBV-1480 联合卡铂与紫杉醇或白蛋白紫杉醇，对照帕博利珠单抗联合相同化疗。 艾伯维获得 RC148 在大中华区以外的独家权益。 JS207 君实生物 PD-1×VEGF 双特异性抗体 III 期 / II-III 期 联合 JS007 一线晚期肝癌 III 期（NCT07823348）：对照特瑞普利单抗联合贝伐珠单抗。 HLX37 复宏汉霖 PD-L1/VEGF 双抗 II/III 期 pumitamig（BNT327） 国际对照 · BMS / BioNTech PD-L1/VEGF 双抗 全球 III 期 覆盖 NSCLC、SCLC、TNBC 等多项全球 III 期。 ROSETTA Lung-02（一线 NSCLC）：pumitamig 联合化疗，对照帕博利珠单抗联合化疗。ROSETTA Lung-01（一线广泛期 SCLC）：对照阿替利珠单抗联合依托泊苷/卡铂。ROSETTA Lung-202（一线 NSCLC、PD-L1≥50%）：单药对照帕博利珠单抗单药。 MK-2010（LM-299） 国际对照 · 默沙东 / 礼新 PD-1/VEGF 双抗 II 期 HER2 ADC 回到首页同靶点一节 品种与公司 靶点类型 当前阶段 海外或全球试验 试验对照药 海外权益或合作方 维迪西妥单抗（RC48） 荣昌生物 HER2 ADC 中国已上市 / 全球 III 期 海外合作推进一线尿路上皮癌全球 III 期（DV-001）；一线 HER2 表达尿路上皮癌全球 III 期在研、不再招募。 DV-001（NCT05911295，一线 HER2 表达尿路上皮癌）：维迪西妥单抗联合帕博利珠单抗，对比化疗。 海外合作方为 Seagen（辉瑞）。 瑞康曲妥珠单抗（SHR-A1811） 恒瑞医药 HER2 ADC 中国已上市 / III 期 HER2 阳性早期或局部晚期乳腺癌新辅助 III 期（NCT07196774）：对照其他抗肿瘤治疗。 博度曲妥珠单抗（A166） 科伦博泰 HER2 ADC 中国已上市 DB1303 三生制药 / 映恩生物 HER2 ADC 上市申请阶段 IBI354 信达生物 HER2 ADC 中国 III 期 HER2 阳性乳腺癌术后辅助 III 期：对比恩美曲妥珠单抗。 TQB2102 中国生物制药 HER2 双表位双抗 ADC III 期 BL-M07D1（T-Bren） 百利天恒 HER2 ADC II/III 期 中美同步推进。 HER2 阳性乳腺癌新辅助及晚期 II/III 期（NCT06891833）：单药或联合帕妥珠单抗，对照 TCbHP。 B7-H3 ADC 回到首页同靶点一节 品种与公司 靶点类型 当前阶段 海外或全球试验 试验对照药 海外权益或合作方 瑞康立伏妥塔单抗（HS-20093） 翰森制药 / GSK B7-H3 ADC 上市申请受理 / III 期 一线非鳞 NSCLC III 期 NCT07996521（HS-20093-312）：HS-20093 联合阿得贝利单抗，对照替雷利珠单抗联合化疗。 海外独家许可授予葛兰素史克（GSK）。 SYS6043 石药集团 B7-H3 ADC III 期 铂耐药晚期卵巢癌、输卵管癌或原发性腹膜癌 III 期：对照研究者选择化疗。 AK157D1 康方生物 B7-H3 ADC I 期 RC288 荣昌生物 PSMA/B7-H3 双抗 ADC I/IIa 期 TROP2 / EGFR / Nectin-4 ADC 回到首页同靶点一节 品种与公司 靶点类型 当前阶段 海外或全球试验 试验对照药 海外权益或合作方 芦康沙妥珠单抗（sac-TMT） 科伦博泰 / 默沙东 TROP2 ADC 中国已上市 / 全球 III 期 默沙东主导大中华区以外全球临床与商业化（TroFuse 系列 III 期）。 TroFuse-015（NCT06356311，既往治疗的局部晚期不可切除或转移性胃食管腺癌）：sac-TMT 对照研究者选择化疗（TPC）。 大中华区以外独家许可予默沙东（MSD）。 伦康依隆妥单抗（iza-bren） 百利天恒 / BMS EGFR×HER3 双抗 ADC 中国已上市 / 全球 III 期 与百时美施贵宝（BMS）合作推进 4 项全球关键注册 III 期。 经治晚期 NSCLC 中国 III 期（NCT06382129）：对照多西他赛。 中国以外全球与百时美施贵宝（BMS）联合开发与商业化。 SYS6010（CPO301） 石药集团 EGFR ADC III 期 经治 EGFR 野生型 NSCLC III 期（NCT07442565）：对照多西他赛。一线鼻咽癌联合恩朗苏拜单抗 III 期（NCT07925021）：对照替雷利珠单抗联合化疗。二线食管鳞癌 III 期：对照研究者选择化疗。 SYS6002（CRB-701） 石药集团 / Corbus Nectin-4 ADC III 期 局部晚期或转移性尿路上皮癌 III 期（NCT07526792）：对照化疗。 海外权益授予 Corbus Pharmaceuticals。 AK146D1 康方生物 TROP2/Nectin-4 双抗 ADC II 期 SKB410（MK-3120） 科伦博泰 / 默沙东 Nectin-4 ADC I/II 期 由默沙东申办全球 I/II 期临床研究。 与默沙东（MSD）合作。 AK158D1 康方生物 EGFR/TROP2 双抗 ADC I 期 相关对照： 依沃西的头对头地图 IO+ADC 联合战略对照 海外获批与对外授权"
+    },
+    {
+      "slug": "policy",
+      "title": "政策与规则",
+      "kicker": "管线与竞争",
+      "href": "pipeline.html#policy",
+      "search": "政策与规则 policy coins-outbound-pharma nhc-innovative-drug-use-18"
     }
   ]
 }
