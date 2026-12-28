@@ -5609,3 +5609,33 @@ span.cmp-drug { color: var(--ink); }
 /* Home: anchors on company panels and drug cards stop below the sticky header. */
 .co-panel,
 .co-drug { scroll-margin-top: 5rem; }
+
+
+/* Line-level direct competitors under each indication */
+.co-ind-comp {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.55rem;
+  margin-top: 0.4rem;
+  min-width: 0;
+}
+.co-ind-comp-label {
+  flex: 0 0 auto;
+  font-size: 0.76rem;
+  font-weight: 650;
+  color: var(--ink-soft);
+}
+.co-ind-comp-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem 0.55rem;
+  font-size: 0.8rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.co-ind-comp-links a,
+.co-ind-comp-links .co-tag {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
